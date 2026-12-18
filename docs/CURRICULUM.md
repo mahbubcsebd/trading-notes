@@ -11,7 +11,7 @@ Chapter title: Foundations
 | # | Lesson | Level | Status | URL |
 |---|---|---|---|---|
 | 00 | Foundations: Forex-এর ভাষা ও ভিত্তি (চ্যাপ্টার পরিচিতি) | beginner | done | `/bn/learn/01-foundations/00-overview` |
-| 01 | Forex কী: মুদ্রার জোড়া, market ও ঝুঁকি | beginner | done | `/bn/learn/01-foundations/01-what-is-forex` |
+| 01 | Forex কী: মুদ্রার জোড়া, market ও risk | beginner | done | `/bn/learn/01-foundations/01-what-is-forex` |
 | 02 | Market Participants: কারা Forex market-এ লেনদেন করে | beginner | done | `/bn/learn/01-foundations/02-market-participants` |
 | 03 | Pips, Lots, Leverage ও Margin: দূরত্ব, আকার ও ঋণের হিসাব | beginner | done | `/bn/learn/01-foundations/03-pips-lots-leverage-margin` |
 | 04 | Spread, Commission ও Swap: trading-এর তিন খরচ | beginner | done | `/bn/learn/01-foundations/04-spread-commission-swap` |
@@ -68,7 +68,7 @@ Chapter title: Support & Resistance
 |---|---|---|---|---|
 | 00 | Support & Resistance: price কোথায় থামে তার মানচিত্র (অধ্যায় পরিচিতি) | beginner | done | `/bn/learn/05-support-resistance/00-overview` |
 | 01 | Levels vs Zones: price কোথায় থামে তা এলাকা দিয়ে মাপুন | beginner | done | `/bn/learn/05-support-resistance/01-levels-vs-zones` |
-| 02 | Role Reversal: ভাঙা support কীভাবে resistance হয় | beginner | done | `/bn/learn/05-support-resistance/02-role-reversal` |
+| 02 | Role Reversal: broken support কীভাবে resistance হয় | beginner | done | `/bn/learn/05-support-resistance/02-role-reversal` |
 | 03 | Supply & Demand: বড় অর্ডারের zone চিনুন | intermediate | done | `/bn/learn/05-support-resistance/03-supply-demand` |
 | 04 | Trendlines & Channels (trendline ও চ্যানেল trading) | beginner | done | `/bn/learn/05-support-resistance/04-trendlines-channels` |
 | 05 | Fibonacci Retracement: pullback কোথায় থামতে পারে | intermediate | done | `/bn/learn/05-support-resistance/05-fibonacci-basics` |
@@ -83,7 +83,7 @@ Chapter title: Trend Chart Patterns
 | 01 | Reversal Patterns: Double Top, Double Bottom ও Head and Shoulders | intermediate | done | `/bn/learn/06-trend-chart-patterns/01-reversal-patterns` |
 | 02 | Continuation Patterns: Flag, Triangle, Wedge ও Pennant | intermediate | done | `/bn/learn/06-trend-chart-patterns/02-continuation-patterns` |
 | 03 | Range Breakout: সত্যিকারের breakout চেনার ৩টি শর্ত | intermediate | done | `/bn/learn/06-trend-chart-patterns/03-range-breakout` |
-| 04 | Fake Breakout: ফাঁদ চিনে উল্টো দিকে সুযোগ নেওয়া | advanced | done | `/bn/learn/06-trend-chart-patterns/04-fake-breakout` |
+| 04 | Fake Breakout: trap চিনে উল্টো দিকে সুযোগ নেওয়া | advanced | done | `/bn/learn/06-trend-chart-patterns/04-fake-breakout` |
 
 ## 07-technical-indicators
 
@@ -114,7 +114,7 @@ Chapter title: Risk Management
 | 05 | Daily ও Weekly Loss Limit: কখন থামবেন আগে ঠিক করুন | beginner | done | `/bn/learn/08-risk-management/05-daily-weekly-limits` |
 | 06 | Correlation Risk: দুটি trade আসলে একটি বাজি কি না | intermediate | done | `/bn/learn/08-risk-management/06-correlation-risk` |
 | 07 | Expectancy: আপনার system গড়ে প্রতি trade-এ কত দেয় | intermediate | done | `/bn/learn/08-risk-management/07-expectancy` |
-| 08 | Risk of Ruin: কত ঝুঁকিতে account শেষ হওয়ার পথ খোলে | intermediate | done | `/bn/learn/08-risk-management/08-risk-of-ruin` |
+| 08 | Risk of Ruin: কত risk-এ account শেষ হওয়ার পথ খোলে | intermediate | done | `/bn/learn/08-risk-management/08-risk-of-ruin` |
 
 ## 09-price-action-entries-strategies
 
@@ -139,7 +139,7 @@ Chapter title: Trade Management Execution
 | 00 | Trade Management ও Execution: Entry-র পরের কাজ (চ্যাপ্টার পরিচিতি) | intermediate | done | `/bn/learn/10-trade-management-execution/00-overview` |
 | 01 | Stop Loss Placement: কোথায় বসালে idea ভুল প্রমাণ হয় | beginner | done | `/bn/learn/10-trade-management-execution/01-stop-loss-placement` |
 | 02 | Take Profit ও Partial Close: লাভ কোথায় ও কতটা নেবেন | intermediate | done | `/bn/learn/10-trade-management-execution/02-take-profit-partial-close` |
-| 03 | Trailing Stop: চলমান লাভ রক্ষার নিয়ম | intermediate | done | `/bn/learn/10-trade-management-execution/03-trailing-stop` |
+| 03 | Trailing Stop: চলমান profit রক্ষার নিয়ম | intermediate | done | `/bn/learn/10-trade-management-execution/03-trailing-stop` |
 | 04 | Slippage, Requote ও Spread Widening: Order আসলে কোন price-এ পূরণ হয় | intermediate | done | `/bn/learn/10-trade-management-execution/04-slippage-requote-spread-widening` |
 | 05 | কখন Exit করবেন: লিখিত কারণ ছাড়া trade বন্ধ নয় | intermediate | done | `/bn/learn/10-trade-management-execution/05-trade-kokhon-exit-korbo` |
 
@@ -165,8 +165,8 @@ Chapter title: Trading Psychology
 |---|---|---|---|---|
 | 00 | Trading Psychology: নিজের সঙ্গে লড়াই জেতার রোডম্যাপ (চ্যাপ্টার পরিচিতি) | beginner | done | `/bn/learn/12-trading-psychology/00-overview` |
 | 01 | Discipline: plan লিখে সেটাই মানার সহজ নিয়ম | beginner | done | `/bn/learn/12-trading-psychology/01-discipline` |
-| 02 | Overtrading: বেশি trade কেন বেশি লোকসান ডাকে | beginner | done | `/bn/learn/12-trading-psychology/02-overtrading` |
-| 03 | Loss মেনে নেওয়া: লোকসানকে ব্যবসার খরচ হিসেবে দেখুন | beginner | done | `/bn/learn/12-trading-psychology/03-accepting-losses` |
+| 02 | Overtrading: বেশি trade কেন বেশি loss ডাকে | beginner | done | `/bn/learn/12-trading-psychology/02-overtrading` |
+| 03 | Loss মেনে নেওয়া: loss-কে ব্যবসার খরচ হিসেবে দেখুন | beginner | done | `/bn/learn/12-trading-psychology/03-accepting-losses` |
 | 04 | FOMO ও Revenge Trading: দুটি আবেগ, একটাই থামার নিয়ম | beginner | done | `/bn/learn/12-trading-psychology/04-fomo-revenge-trading` |
 | 05 | Trading Journal: নিজের ভুলের ধরন ধরার সহজ অভ্যাস | beginner | done | `/bn/learn/12-trading-psychology/05-journaling-habit` |
 | 06 | Trading Routine: দিনটা সাজালে সিদ্ধান্ত ভালো হয় | beginner | done | `/bn/learn/12-trading-psychology/06-routine` |
@@ -252,7 +252,7 @@ Chapter title: Notes Library
 | 00 | Notes Library: নোট, cheat sheet ও log যা সত্যিই কাজে লাগে (চ্যাপ্টার পরিচিতি) | beginner | done | `/bn/learn/18-notes-library/00-overview` |
 | 01 | Book Notes: বই পড়ে নোটকে পরীক্ষাযোগ্য নিয়মে বদলানো | beginner | done | `/bn/learn/18-notes-library/01-book-notes` |
 | 02 | Video Notes: educator যাচাই করে নোট নেওয়া | beginner | done | `/bn/learn/18-notes-library/02-video-notes` |
-| 03 | Cheat Sheets: ঝুঁকি, R ও recovery-র সূত্র এক পাতায় | beginner | done | `/bn/learn/18-notes-library/03-cheat-sheets` |
+| 03 | Cheat Sheets: risk, R ও recovery-র সূত্র এক পাতায় | beginner | done | `/bn/learn/18-notes-library/03-cheat-sheets` |
 | 04 | Mistakes Log: ভুলের খরচ R-এ মেপে সবচেয়ে দামিটি আগে ঠিক করা | beginner | done | `/bn/learn/18-notes-library/04-mistakes-log` |
 | 05 | Weekly Review সংগ্রহ: চার সপ্তাহ একসঙ্গে পড়া | beginner | done | `/bn/learn/18-notes-library/05-weekly-review` |
 
@@ -263,11 +263,11 @@ Chapter title: SMC / ICT in Depth
 | # | Lesson | Level | Status | URL |
 |---|---|---|---|---|
 | 00 | SMC / ICT গভীরে: Liquidity থেকে entry model পর্যন্ত (চ্যাপ্টার পরিচিতি) | advanced | done | `/bn/learn/19-smc-ict/00-overview` |
-| 01 | SMC Market Structure: কোন ভাঙা BOS, কোনটা CHoCH | intermediate | done | `/bn/learn/19-smc-ict/01-market-structure` |
+| 01 | SMC Market Structure: কোন break BOS, কোনটা CHoCH | intermediate | done | `/bn/learn/19-smc-ict/01-market-structure` |
 | 02 | Liquidity ও Sweep: stop কোথায় জমে, কখন নেওয়া হয় | intermediate | done | `/bn/learn/19-smc-ict/02-liquidity-sweeps` |
 | 03 | Order Block ও FVG: কোন zone প্রাসঙ্গিক, কোনটা শুধু gap | advanced | done | `/bn/learn/19-smc-ict/03-order-block-fvg` |
 | 04 | Premium, Discount ও OTE: কোন price-এ entry নেবেন | advanced | done | `/bn/learn/19-smc-ict/04-premium-discount` |
 | 05 | Session ও Kill Zone: দিনের কোন সময়ে SMC/ICT খুঁজবেন | advanced | done | `/bn/learn/19-smc-ict/05-sessions-kill-zones` |
 | 06 | Power of 3 (AMD): Accumulation, Manipulation, Distribution | advanced | done | `/bn/learn/19-smc-ict/06-power-of-3` |
 | 07 | SMC/ICT Entry Model: Sweep, CHoCH, FVG ও Silver Bullet | advanced | done | `/bn/learn/19-smc-ict/07-entry-models` |
-| 08 | SMC/ICT-র সীমা ও ঝুঁকি: কোথায় ব্যর্থ হয়, কীভাবে পরীক্ষা করবেন | advanced | done | `/bn/learn/19-smc-ict/08-risk-and-limits` |
+| 08 | SMC/ICT-র সীমা ও risk: কোথায় ব্যর্থ হয়, কীভাবে পরীক্ষা করবেন | advanced | done | `/bn/learn/19-smc-ict/08-risk-and-limits` |

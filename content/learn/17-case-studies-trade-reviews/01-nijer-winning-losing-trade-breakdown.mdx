@@ -27,7 +27,7 @@ updated: 2026-11-05
 
 - **ফল দেখে শিখলে ভুল অভ্যাস পুরস্কৃত হয়।** [Discipline](/bn/learn/12-trading-psychology/01-discipline) বজায় রাখতে process-ই মাপার জিনিস।
 - **Loss-এর ভয় কমে।** ভালো process-এর loss দুঃখজনক, ভুল নয়।
-- **[Review](/bn/learn/15-backtesting-journal/04-reviewing-trades)-এর কাঁচামাল।** ভাঙা ডেটা ছাড়া ভাগ করা যায় না।
+- **[Review](/bn/learn/15-backtesting-journal/04-reviewing-trades)-এর কাঁচামাল।** break ডেটা ছাড়া ভাগ করা যায় না।
 
 পূর্বশর্ত: [Journal Template](/bn/learn/15-backtesting-journal/03-journal-template)।
 
@@ -49,7 +49,7 @@ updated: 2026-11-05
 
 | ফল \ Process | ভালো process                  | খারাপ process                        |
 | :----------- | :---------------------------- | :----------------------------------- |
-| জেতা         | প্রাপ্য জয়, পুনরাবৃত্তি করুন | **ভাগ্য**, নিয়ম-ভাঙা হিসেবে লগ করুন |
+| জেতা         | প্রাপ্য জয়, পুনরাবৃত্তি করুন | **ভাগ্য**, নিয়ম-break হিসেবে লগ করুন |
 | হারা         | **স্বাভাবিক খরচ**, ঠিক আছে    | শিক্ষা, ভুলটি ঠিক করুন               |
 
 সবচেয়ে বিপজ্জনক ঘর: **খারাপ process, জেতা**। এটি ভুল অভ্যাসকে আত্মবিশ্বাসে রূপ দেয়।
@@ -59,7 +59,7 @@ updated: 2026-11-05
 <Chart
   id="case-good-process-loss-01"
   height={460}
-  caption="EURUSD H1 (শিক্ষামূলক, কাল্পনিক উদাহরণ) — সব নিয়ম মিলেছিল: breakout close, retest, stop 30 pip, ঝুঁকি 1%। ক্ষণিক নামা 1.0932 পর্যন্ত গিয়ে stop ছুঁল; তারপর price ওপরে উঠে গেল। -1R।"
+  caption="EURUSD H1 (শিক্ষামূলক, কাল্পনিক উদাহরণ) — সব নিয়ম মিলেছিল: breakout close, retest, stop 30 pip, risk 1%। ক্ষণিক নামা 1.0932 পর্যন্ত গিয়ে stop ছুঁল; তারপর price ওপরে উঠে গেল। -1R।"
 />
 
 Stop ছোঁয়ার পর price উঠেছে, তাই মন বলে "stop খুব কাছে ছিল"। কিন্তু stop-এর দূরত্ব plan-এর অংশ, আর আগে থেকে ঠিক।
@@ -105,7 +105,7 @@ Entry-র আগে তোলা screenshot (বা [checklist](/bn/learn/14-tra
 <Chart
   id="case-bad-process-win-01"
   height={460}
-  caption="EURUSD H1 (শিক্ষামূলক, কাল্পনিক উদাহরণ) — নিয়ম 'retest-এ buy'। Trader breakout candle ধরে 1.1000-এ ঢুকলেন; এবার price target 1.1060 পর্যন্ত গেল। +2R, কিন্তু process ভাঙা।"
+  caption="EURUSD H1 (শিক্ষামূলক, কাল্পনিক উদাহরণ) — নিয়ম 'retest-এ buy'। Trader breakout candle ধরে 1.1000-এ ঢুকলেন; এবার price target 1.1060 পর্যন্ত গেল। +2R, কিন্তু process break।"
 />
 
 - **কী ঘটল:** Retest-এর অপেক্ষা সইল না; breakout candle-এই buy।
@@ -136,7 +136,7 @@ Entry-র আগে তোলা screenshot (বা [checklist](/bn/learn/14-tra
 <Callout type="note">
   Process-এর রায় সৎ থাকতে হলে নিয়মগুলো [আগে
   লেখা](/bn/learn/14-trading-plan-system/02-entry-exit-risk-rules-ek-page-e)
-  থাকা দরকার। যা লেখা নেই, তা ভাঙা হয়েছে কি না বিচার করা যায় না।
+  থাকা দরকার। যা লেখা নেই, তা break হয়েছে কি না বিচার করা যায় না।
 </Callout>
 
 ## কখন এটা কাজ করে না

@@ -28,7 +28,7 @@ updated: 2026-11-06
 | ধরন                  | Bullish reversal, দুই (বা বেশি) candle                                                                               |
 | কোথায় খুঁজবেন       | Downtrend বা pullback-এর শেষে, চিহ্নিত support-এ                                                                     |
 | চেনার মূল চিহ্ন      | পরপর দুটি candle-এর low প্রায় একই price-এ; সাধারণত প্রথমটি bearish, দ্বিতীয়টি bullish                                 |
-| Confirmation         | দ্বিতীয় candle-এর high ভাঙা, বা পরের candle তার উপরে close                                                          |
+| Confirmation         | দ্বিতীয় candle-এর high break, বা পরের candle তার উপরে close                                                          |
 | Stop                 | যৌথ low-এর নিচে, spread-সহ buffer                                                                                    |
 | বাতিল (invalidation) | যৌথ low-এর নিচে close                                                                                                |
 | দেখতে একই রকম        | Double bottom (অনেক candle দূরে), [Bullish Engulfing](/bn/patterns/bullish-engulfing), [Hammer](/bn/patterns/hammer) |
@@ -146,7 +146,7 @@ Support-এ একটি tweezer bottom-এর একটি প্রচলি�
 
 <Compare
   leftLabel="যেখানে tweezer bottom-এর ওজন বেশি"
-  rightLabel="যেখানে tweezer bottom প্রায়ই ফাঁদ"
+  rightLabel="যেখানে tweezer bottom প্রায়ই trap"
   left="- চিহ্নিত support বা demand zone-এ
 - সমান low support-এর সামান্য নিচে, তারপর উপরে close
 - দ্বিতীয় candle hammer বা bullish engulfing হলে
@@ -195,7 +195,7 @@ Support আগেই আঁকুন। সমান low যদি সেই sup
 
 ### ধাপ ৬: Size ও target
 
-[Position size](/bn/learn/08-risk-management/02-position-sizing) entry থেকে stop-এর দূরত্ব দিয়ে, ঝুঁকি ১%-এর বেশি নয়। Target আগের swing high-এর আগে; [risk reward](/bn/learn/08-risk-management/03-risk-reward) অন্তত 1:1.5।
+[Position size](/bn/learn/08-risk-management/02-position-sizing) entry থেকে stop-এর দূরত্ব দিয়ে, risk ১%-এর বেশি নয়। Target আগের swing high-এর আগে; [risk reward](/bn/learn/08-risk-management/03-risk-reward) অন্তত 1:1.5।
 
 ### ধাপ ৭: পরিচালনা
 
@@ -228,7 +228,7 @@ Support আগেই আঁকুন। সমান low যদি সেই sup
 
 - **কী দেখা যাচ্ছিল:** ৪ নম্বর candle 2373.87-এ support চিহ্নিত করেছে। ৫-৯ নম্বর প্রায় 2430 পর্যন্ত ওঠে, ১০-১৩ নম্বর আবার নামে।
 - **Tweezer:** ১৪ নম্বর bearish, low 2372.37 (support-এর $1.50 নিচে)। ১৫ নম্বর low 2372.57, মাত্র 20 সেন্ট ফারাক, আর 2383.37-এ close করে ১৪ নম্বরের open-এর উপরে: tweezer আর bullish engulfing এক জায়গায়।
-- **সিদ্ধান্ত:** Buy stop 2384.87। Stop 2369.87 (যৌথ low-এর $2.50 নিচে), ঝুঁকি $15। Target 2414.87 (2R); swing high পর্যন্ত জায়গা প্রায় 3R।
+- **সিদ্ধান্ত:** Buy stop 2384.87। Stop 2369.87 (যৌথ low-এর $2.50 নিচে), risk $15। Target 2414.87 (2R); swing high পর্যন্ত জায়গা প্রায় 3R।
 - **ফল:** ১৬ নম্বর high ভেঙে order fill করে। ২২ নম্বর candle target ছোঁয়।
 - **শিক্ষা:** আসল level, দুইবার প্রত্যাখ্যান, আর দ্বিতীয় candle নিজেও শক্তিশালী pattern।
 
@@ -242,7 +242,7 @@ Support আগেই আঁকুন। সমান low যদি সেই sup
 
 (কাল্পনিক শিক্ষামূলক উদাহরণ। এটি real trade নয়। সব tweezer bottom জেতে না, আর কোনো ফল গ্যারান্টি নয়।)
 
-## উদাহরণ ২: যখন ফাঁদ হয় (কাল্পনিক)
+## উদাহরণ ২: যখন trap হয় (কাল্পনিক)
 
 <Chart
   id="tweezer-bottom-fail-01"
@@ -252,11 +252,11 @@ Support আগেই আঁকুন। সমান low যদি সেই sup
 
 - **কী দেখা যাচ্ছিল:** ০-৬ নম্বর candle 1.2750 থেকে 1.2670 পর্যন্ত একটানা downtrend। নিচে কোনো চিহ্নিত support নেই।
 - **Tweezer:** ৭ নম্বর low 1.2656, ৮ নম্বর low 1.2657, আর ৮ নম্বর 1.2672-এ close করে ৭ নম্বরের open-এর উপরে। আকারে নিখুঁত।
-- **ভুল সিদ্ধান্ত:** Buy stop 1.2676, stop 1.2651, ঝুঁকি 25 pip।
+- **ভুল সিদ্ধান্ত:** Buy stop 1.2676, stop 1.2651, risk 25 pip।
 - **কী হলো:** ৯ নম্বর order fill করে। ১০ নম্বর নিচে ঘোরে, ১১ নম্বর সমান low-এর নিচে 1.2644 পর্যন্ত নেমে stop নেয়, তারপর downtrend চলতে থাকে।
 - **কেন ব্যর্থ:** সমান low ছিল কোনো level ছাড়া, downtrend-এর মাঝে। সেখানে অনেকের stop জমেছিল, আর market সেটাই নিয়েছে। Checklist-এর প্রথম ঘরেই trade বাদ পড়ত।
 
-**শিক্ষা:** আসল level ছাড়া সমান low stop-এর চুম্বক, support নয়। Stop আগে বসানো ছিল বলে লোকসান 1R-এ আটকেছে।
+**শিক্ষা:** আসল level ছাড়া সমান low stop-এর চুম্বক, support নয়। Stop আগে বসানো ছিল বলে loss 1R-এ আটকেছে।
 
 ## সাধারণ ভুল
 

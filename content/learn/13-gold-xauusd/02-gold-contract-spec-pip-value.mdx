@@ -1,6 +1,6 @@
 ---
 title: "Gold Contract Spec ও Pip Value: $1 নড়লে কত টাকা"
-description: "XAUUSD-এর contract size, lot ও pip/point-এর মান, প্রতি $1 নড়াচড়ায় লাভ-লোকসান হিসাব, এবং forex-এর সঙ্গে পার্থক্য।"
+description: "XAUUSD-এর contract size, lot ও pip/point-এর মান, প্রতি $1 নড়াচড়ায় লাভ-loss হিসাব, এবং forex-এর সঙ্গে পার্থক্য।"
 level: beginner
 tags: [gold, xauusd, contract-spec, lot, pip-value, point]
 instruments: [XAUUSD]
@@ -25,7 +25,7 @@ EURUSD-তে "১০ pip" শুনে আপনি অভ্যস্ত। Go
 
 ## কেন এটি জরুরি
 
-- **ভুল হিসাবে ঝুঁকি দশগুণ হয়।** Pip-এর সংজ্ঞা ভুল ধরলে stop-এর অঙ্ক ভুল হয়।
+- **ভুল হিসাবে risk দশগুণ হয়।** Pip-এর সংজ্ঞা ভুল ধরলে stop-এর অঙ্ক ভুল হয়।
 - **Lot size এর ওপর দাঁড়ায়।** [Gold Risk ও Lot Size](/bn/learn/13-gold-xauusd/08-gold-risk-lot-size) এই সংখ্যাগুলো ব্যবহার করে।
 - **Broker ভেদে আলাদা।** একই lot সবখানে সমান নাও হতে পারে।
 
@@ -47,7 +47,7 @@ EURUSD-তে "১০ pip" শুনে আপনি অভ্যস্ত। Go
 | Price $1 নড়লে, 1.00 lot-এ | প্রায় $100    |
 | Price $1 নড়লে, 0.01 lot-এ | প্রায় $1      |
 
-সূত্র: **লাভ বা লোকসান = price-এর পরিবর্তন ($) × ounce সংখ্যা**।
+সূত্র: **লাভ বা loss = price-এর পরিবর্তন ($) × ounce সংখ্যা**।
 
 ## Pip বনাম Point
 
@@ -63,7 +63,7 @@ Forex-এ pip-এর সংজ্ঞা প্রায় সর্বজনী
   caption="কাল্পনিক XAUUSD H1 — entry থেকে stop $8 নিচে, target $16 ওপরে। 0.10 lot-এ প্রতি $1 মানে প্রায় $10।"
 />
 
-এই trade-এ stop পর্যন্ত দূরত্ব $8। 0.10 lot (10 ounce) হলে stop খেলে ক্ষতি প্রায় $80, target পেলে লাভ প্রায় $160 (কাল্পনিক হিসাব, spread বাদে)।
+এই trade-এ stop পর্যন্ত দূরত্ব $8। 0.10 lot (10 ounce) হলে stop খেলে ক্ষতি প্রায় $80, target পেলে profit প্রায় $160 (কাল্পনিক হিসাব, spread বাদে)।
 
 ## ধাপে ধাপে: নিজের broker-এর spec যাচাই
 
@@ -92,7 +92,7 @@ Demo-তে 0.01 lot খুলুন, price $1 নড়লে account কত �
 - **আগে থেকে ঠিক:** 0.05 lot, stop $6 দূরে।
 - **হিসাব:** 0.05 lot = 5 ounce। ক্ষতি = 6 × 5 = $30।
 - **ফল:** Stop লাগলে ঠিক $30 যায়, আগের হিসাবের সঙ্গে মিলে যায়।
-- **শিক্ষা:** Spec জানা থাকলে ঝুঁকি আগেই টাকায় জানা যায়।
+- **শিক্ষা:** Spec জানা থাকলে risk আগেই টাকায় জানা যায়।
 
 (কাল্পনিক শিক্ষামূলক উদাহরণ। এটি real trade নয়।)
 
@@ -112,7 +112,7 @@ Demo-তে 0.01 lot খুলুন, price $1 নড়লে account কত �
 | Pip ও point গুলিয়ে ফেলা    | Broker ভেদে সংজ্ঞা আলাদা | সবকিছু ডলারে বলুন                                               |
 | Forex-এর lot অভ্যাস ব্যবহার | অভ্যাস                   | প্রতি $1-এর মান আগে হিসাব করুন                                  |
 | Spec না দেখে ধরে নেওয়া     | সব broker সমান ভাবা      | Specification খুলে দেখুন                                        |
-| Spread হিসাবে না ধরা        | লাভ-লোকসানে মন           | [Spread পাঠ](/bn/learn/13-gold-xauusd/07-spread-slippage) দেখুন |
+| Spread হিসাবে না ধরা        | লাভ-loss-এ মন           | [Spread পাঠ](/bn/learn/13-gold-xauusd/07-spread-slippage) দেখুন |
 
 ## Pro tips
 
@@ -137,7 +137,7 @@ Demo-তে 0.01 lot খুলুন, price $1 নড়লে account কত �
 <KeyTakeaways>
 
 - অধিকাংশ broker-এ 1 lot = 100 ounce, তাই $1 নড়লে প্রায় $100।
-- লাভ বা লোকসান = price-এর পরিবর্তন × ounce সংখ্যা।
+- লাভ বা loss = price-এর পরিবর্তন × ounce সংখ্যা।
 - Pip-এর মান broker ভেদে আলাদা, তাই ডলারে বলুন।
 - Spec নিজের platform-এ যাচাই করুন।
 

@@ -1,6 +1,6 @@
 ---
 title: "Automation: নিয়ম কোডে চালানোর আগে যা জানা দরকার"
-description: "কোন নিয়ম automate করা যায়, automation-এর সুবিধা ও ফাঁদ (overfitting, খরচ, execution), moving-average cross উদাহরণ ও in-sample বনাম out-of-sample পরীক্ষা — দুটি chart সহ।"
+description: "কোন নিয়ম automate করা যায়, automation-এর সুবিধা ও trap (overfitting, খরচ, execution), moving-average cross উদাহরণ ও in-sample বনাম out-of-sample পরীক্ষা — দুটি chart সহ।"
 level: advanced
 tags: [automation, expert-advisor, backtest, overfitting, out-of-sample]
 instruments: [EURUSD, ACCOUNT]
@@ -15,34 +15,34 @@ updated: 2026-11-05
 
 # Automation: নিয়ম কোডে চালানোর আগে যা জানা দরকার
 
-Automation মানে "মেশিন আমার হয়ে লাভ করবে" নয়। মেশিন আপনার নিয়ম **হুবহু** চালাবে, ভালো নিয়ম হলে ভালো, ভুল হলে প্রতিটি ভুল নিখুঁতভাবে। এই পাঠ বলে কখন automation অর্থবহ, আর কোন ফাঁদ এড়াতে হয়।
+Automation মানে "মেশিন আমার হয়ে লাভ করবে" নয়। মেশিন আপনার নিয়ম **হুবহু** চালাবে, ভালো নিয়ম হলে ভালো, ভুল হলে প্রতিটি ভুল নিখুঁতভাবে। এই পাঠ বলে কখন automation অর্থবহ, আর কোন trap এড়াতে হয়।
 
 ## এই লেখা পড়ে আপনি যা পারবেন
 
 - **কোন নিয়ম automate করা যায়**, বলতে পারবেন।
-- Automation-এর **সুবিধা ও ফাঁদ** জানবেন।
+- Automation-এর **সুবিধা ও trap** জানবেন।
 - **In-sample ও out-of-sample** পরীক্ষার পার্থক্য বুঝবেন।
 - Live চালানোর আগের **নিরাপদ ধাপ** সাজাতে পারবেন।
 
 ## কেন এটি জরুরি
 
 - **আবেগ বাদ যায়,** কিন্তু ভুলের পুনরাবৃত্তি যোগ হয়।
-- **[Backtest](/bn/learn/15-backtesting-journal/01-how-to-backtest)-এর স্বাভাবিক ধাপ।** Automation-এ শত শত trade মিনিটে পরীক্ষা হয়, এবং overfitting-এর ঝুঁকিও বাড়ে।
-- **বিক্রয়ের ফাঁদ থেকে সুরক্ষা।** "Robot মাসে ৩০% দেয়" জাতীয় বিজ্ঞাপন চেনার জন্য মৌলিক ধারণা দরকার।
+- **[Backtest](/bn/learn/15-backtesting-journal/01-how-to-backtest)-এর স্বাভাবিক ধাপ।** Automation-এ শত শত trade মিনিটে পরীক্ষা হয়, এবং overfitting-এর risk-ও বাড়ে।
+- **বিক্রয়ের trap থেকে সুরক্ষা।** "Robot মাসে ৩০% দেয়" জাতীয় বিজ্ঞাপন চেনার জন্য মৌলিক ধারণা দরকার।
 
 পূর্বশর্ত: [Performance Metrics ও Forward Testing](/bn/learn/15-backtesting-journal/02-performance-metrics-forward-testing)।
 
 ## Automation কী
 
-**Automation হলো লিখিত নিয়ম কোডে রূপ দিয়ে প্রোগ্রামকে সংকেত খোঁজা বা trade করানো।** প্রচলিত ধরন: MetaTrader-এর Expert Advisor (EA), TradingView-এর Pine Script alert, Python দিয়ে নিজস্ব script।
+**Automation হলো লিখিত নিয়ম কোডে রূপ দিয়ে প্রোগ্রামকে signal খোঁজা বা trade করানো।** প্রচলিত ধরন: MetaTrader-এর Expert Advisor (EA), TradingView-এর Pine Script alert, Python দিয়ে নিজস্ব script।
 
-| স্তর               | কী করে                           | ঝুঁকি               |
+| Level               | কী করে                           | risk               |
 | :----------------- | :------------------------------- | :------------------ |
-| সংকেত-সতর্কতা      | শর্ত মিললে alert, trade আপনি নেন | কম                  |
+| Signal-সতর্কতা      | শর্ত মিললে alert, trade আপনি নেন | কম                  |
 | আধা-স্বয়ংক্রিয়   | Entry স্বয়ংক্রিয়, exit আপনি    | মাঝারি              |
 | পূর্ণ স্বয়ংক্রিয় | Entry, stop, exit সব কোডে        | বেশি; নজরদারি দরকার |
 
-শুরুতে **সংকেত-সতর্কতা** দিয়ে শিখুন।
+শুরুতে **signal-সতর্কতা** দিয়ে শিখুন।
 
 ## কোন নিয়ম automate করা যায়
 
@@ -65,7 +65,7 @@ Automation মানে "মেশিন আমার হয়ে লাভ ক
     buy
 যদি fast_average নিচে কাটে slow_average এবং position খোলা:
     close
-(উপরের chart-এ শুধু cross-এ exit; বাস্তবে আলাদা stop ও ঝুঁকি-নিয়ম যোগ করতে হবে)
+(উপরের chart-এ শুধু cross-এ exit; বাস্তবে আলাদা stop ও risk-নিয়ম যোগ করতে হবে)
 ```
 
 ## ধাপে ধাপে: automation-এর পথ
@@ -82,7 +82,7 @@ Automation মানে "মেশিন আমার হয়ে লাভ ক
 
 ### ধাপ ৩: খরচ ধরুন
 
-Spread, commission, slippage। বেশি trade হলে খরচ লাভ খেয়ে ফেলে।
+Spread, commission, slippage। বেশি trade হলে খরচ profit খেয়ে ফেলে।
 
 ### ধাপ ৪: Out-of-sample পরীক্ষা
 
@@ -100,9 +100,9 @@ Automation চলছে বলে নিশ্চিন্ত নয়। দ�
 
 ## উদাহরণ ১: যখন কাজ করে (কাল্পনিক)
 
-- **কী ছিল:** সহজ MA cross নিয়ম, stop ও ঝুঁকি স্থির, খরচসহ backtest।
+- **কী ছিল:** সহজ MA cross নিয়ম, stop ও risk স্থির, খরচসহ backtest।
 - **চলাকালীন:** In-sample-এ নিয়ম বানিয়ে out-of-sample-এ একবার চালানো। ফল in-sample-এর চেয়ে দুর্বল, কিন্তু একই দিকে (ধনাত্মক)।
-- **ফল:** ছোট ঝুঁকিতে demo-তে চালু; দুই মাস পর প্রত্যাশার কাছাকাছি।
+- **ফল:** ছোট risk-এ demo-তে চালু; দুই মাস পর প্রত্যাশার কাছাকাছি।
 - **শিক্ষা:** Out-of-sample ফল কিছুটা দুর্বল হওয়া স্বাভাবিক। একই দিক থাকলে আস্থা বাড়ে।
 
 (কাল্পনিক শিক্ষামূলক উদাহরণ। এটি real trade নয়।)
@@ -112,7 +112,7 @@ Automation চলছে বলে নিশ্চিন্ত নয়। দ�
 <Chart
   id="automation-overfit-equity-01"
   height={420}
-  caption="ACCOUNT, প্রতি trade (শিক্ষামূলক, কাল্পনিক উদাহরণ) — প্রথম ৩০টি trade সুন্দর দেখানো পর্যন্ত নিয়ম টিউন করা। পরের ২০টি অদেখা trade-এ curve ১,৭৮২ লাভের প্রায় ১,১৩০ ফিরিয়ে দেয়।"
+  caption="ACCOUNT, প্রতি trade (শিক্ষামূলক, কাল্পনিক উদাহরণ) — প্রথম ৩০টি trade সুন্দর দেখানো পর্যন্ত নিয়ম টিউন করা। পরের ২০টি অদেখা trade-এ curve ১,৭৮২ profit-এর প্রায় ১,১৩০ ফিরিয়ে দেয়।"
 />
 
 - **কী ঘটল:** Trader বারবার পরামিতি (average-এর দৈর্ঘ্য, stop, সময়) বদলে in-sample-এ curve সুন্দর করলেন।
@@ -128,14 +128,14 @@ Automation চলছে বলে নিশ্চিন্ত নয়। দ�
 | :-------------------------------- | :------------------ | :----------------------------- |
 | পরামিতি বারবার টিউন               | সুন্দর curve-এর লোভ | টিউন কম, out-of-sample আলাদা   |
 | খরচ বাদ দিয়ে backtest            | সরল মনে হয়         | spread/slippage যোগ করুন       |
-| কেনা "robot"-এর বিজ্ঞাপনে বিশ্বাস | সহজ লাভের আশা       | নিজের ডেটা ও পরীক্ষা ছাড়া নয় |
+| কেনা "robot"-এর বিজ্ঞাপনে বিশ্বাস | সহজ profit-এর আশা       | নিজের ডেটা ও পরীক্ষা ছাড়া নয় |
 | নজরদারি না রাখা                   | "মেশিন চালাচ্ছে"    | limit, alert, সাপ্তাহিক review |
-| Live-এ সরাসরি বড় ঝুঁকিতে         | backtest-এ আস্থা    | demo → ছোট live                |
+| Live-এ সরাসরি বড় risk-এ         | backtest-এ আস্থা    | demo → ছোট live                |
 
 ## Pro tips
 
 <Callout type="tip">
-  নিয়ম যত সহজ, overfitting-এর ঝুঁকি তত কম। কম পরামিতি, বেশি যুক্তি। পাঁচটি
+  নিয়ম যত সহজ, overfitting-এর risk তত কম। কম পরামিতি, বেশি যুক্তি। পাঁচটি
   পরামিতি টিউন করার চেয়ে দুটিতে থাকা ভালো।
 </Callout>
 
@@ -157,9 +157,9 @@ Automation চলছে বলে নিশ্চিন্ত নয়। দ�
 <KeyTakeaways>
 
 - Automation নিয়ম হুবহু চালায়; ভালো-খারাপ বিচার করে না।
-- শুরু সংকেত-সতর্কতা দিয়ে।
+- শুরু signal-সতর্কতা দিয়ে।
 - ডেটা ভাগ করুন; out-of-sample একবারই দেখুন।
-- খরচ ধরুন, ছোট ঝুঁকিতে demo ও live, সবসময় limit রাখুন।
+- খরচ ধরুন, ছোট risk-এ demo ও live, সবসময় limit রাখুন।
 
 </KeyTakeaways>
 
@@ -183,7 +183,7 @@ Automation চলছে বলে নিশ্চিন্ত নয়। দ�
 
 **৩.** Overfitting: নিয়ম অতীতের আওয়াজ মুখস্থ করেছিল।
 
-**৪.** Out-of-sample পরীক্ষা, demo, ছোট ঝুঁকিতে live।
+**৪.** Out-of-sample পরীক্ষা, demo, ছোট risk-এ live।
 
 </details>
 

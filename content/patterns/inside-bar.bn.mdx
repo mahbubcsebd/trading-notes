@@ -27,7 +27,7 @@ updated: 2026-11-06
 | চেনার মূল চিহ্ন      | দ্বিতীয় candle-এর high আর low দুটোই আগের candle-এর range-এর ভেতরে                                      |
 | Confirmation         | Inside bar-এর (বা mother bar-এর) high বা low ভেঙে close                                                 |
 | Stop                 | Inside bar-এর বিপরীত প্রান্তের বাইরে (আক্রমণাত্মক) বা mother bar-এর বিপরীত প্রান্তে (রক্ষণশীল)          |
-| বাতিল (invalidation) | Break-এর পর price আবার range-এ ফিরে বিপরীত প্রান্ত ভাঙা (fakey)                                           |
+| বাতিল (invalidation) | Break-এর পর price আবার range-এ ফিরে বিপরীত প্রান্ত break (fakey)                                           |
 | দেখতে একই রকম        | [Bullish Harami](/bn/patterns/bullish-harami) (body-ভিত্তিক), [Spinning Top](/bn/patterns/spinning-top) |
 | বিপরীত pattern       | [Outside Bar](/bn/patterns/outside-bar)                                                                 |
 
@@ -42,7 +42,7 @@ updated: 2026-11-06
 
 - **Price action-এর সবচেয়ে জনপ্রিয় setup-গুলোর একটি।** Candle-এর রং লাগে না, শুধু high আর low।
 - **ছোট stop, পরিষ্কার trigger।** Inside bar-এর range ছোট, তাই stop প্রায়ই ছোট আর entry level স্পষ্ট।
-- **ভুল দিকে ভাঙলে সমান স্পষ্ট ফাঁদ।** Range ছোট বলে দুই দিকেই ভুয়া break সহজ। তাই trend আর level-এর সঙ্গে মেলানো জরুরি।
+- **ভুল দিকে ভাঙলে সমান স্পষ্ট trap।** Range ছোট বলে দুই দিকেই ভুয়া break সহজ। তাই trend আর level-এর সঙ্গে মেলানো জরুরি।
 
 পূর্বশর্ত: [Reading a Chart](/bn/learn/01-foundations/06-reading-a-chart) এবং [Range Breakout](/bn/learn/06-trend-chart-patterns/03-range-breakout)।
 
@@ -142,9 +142,9 @@ Uptrend-এ একটি inside bar-এর একটি প্রচলিত �
 
 <Compare
   leftLabel="যেখানে inside bar-এর ওজন বেশি"
-  rightLabel="যেখানে inside bar প্রায়ই ফাঁদ"
+  rightLabel="যেখানে inside bar প্রায়ই trap"
   left="- স্পষ্ট trend-এ বড় ধাক্কার পর, trend-এর দিকে break
-- ভাঙা level-এর retest-এ
+- Broken level-এর retest-এ
 - D1 বা H4-এর মতো বড় timeframe-এ
 - Break-এর দিকে পরের level পর্যন্ত খোলা জায়গা থাকলে"
   right="- পাশাপাশি range-এর ভেতরে
@@ -175,7 +175,7 @@ Inside bar-এর high ও low, mother bar-এর high ও low। এগুল�
 | :------------------------------ | :----------------------------------------------------- | :------------------- | :---------------------- |
 | **IB high/low break** (প্রচলিত) | Trend-এর দিকে inside bar-এর প্রান্তের বাইরে stop order | Entry কাছে, stop ছোট | Wick-এ ভুয়া break বেশি |
 | **Mother break**                | Mother bar-এর প্রান্তের বাইরে                          | ভুয়া break কম       | Entry দূরে, R:R ছোট     |
-| **Break-এর পর close**           | Break candle inside bar-এর বাইরে close করলে            | Wick-এর ফাঁদ এড়ায়  | Entry আরও দূরে          |
+| **Break-এর পর close**           | Break candle inside bar-এর বাইরে close করলে            | Wick-এর trap এড়ায়  | Entry আরও দূরে          |
 
 ### ধাপ ৫: Stop বসান
 
@@ -183,7 +183,7 @@ Inside bar-এর high ও low, mother bar-এর high ও low। এগুল�
 
 ### ধাপ ৬: Size ও target
 
-[Position size](/bn/learn/08-risk-management/02-position-sizing) entry থেকে stop-এর দূরত্ব দিয়ে, ঝুঁকি ১%-এর বেশি নয়। Target পরের level-এর আগে; [risk reward](/bn/learn/08-risk-management/03-risk-reward) অন্তত 1:1.5।
+[Position size](/bn/learn/08-risk-management/02-position-sizing) entry থেকে stop-এর দূরত্ব দিয়ে, risk ১%-এর বেশি নয়। Target পরের level-এর আগে; [risk reward](/bn/learn/08-risk-management/03-risk-reward) অন্তত 1:1.5।
 
 ### ধাপ ৭: পরিচালনা
 
@@ -216,7 +216,7 @@ Break-এর পর price আবার inside bar-এর ভেতরে close �
 
 - **কী দেখা যাচ্ছিল:** ০-৬ নম্বর candle 1.2500 থেকে প্রায় 1.2655 পর্যন্ত uptrend।
 - **Mother ও inside bar:** ৭ নম্বর বড় bullish mother: 1.2655 থেকে 1.2721, high 1.2727, low 1.2649। ৮ নম্বর inside bar: high 1.2721, low 1.2683, দুটোই mother-এর ভেতরে।
-- **সিদ্ধান্ত:** Buy stop 1.2724 (inside bar high-এর 3 pip উপরে)। Stop 1.2677 (inside bar low-এর 6 pip নিচে, আক্রমণাত্মক), ঝুঁকি 47 pip। Target 1.2818 (2R); উপরে কোনো চিহ্নিত resistance নেই।
+- **সিদ্ধান্ত:** Buy stop 1.2724 (inside bar high-এর 3 pip উপরে)। Stop 1.2677 (inside bar low-এর 6 pip নিচে, আক্রমণাত্মক), risk 47 pip। Target 1.2818 (2R); উপরে কোনো চিহ্নিত resistance নেই।
 - **ফল:** ৯ নম্বর inside bar-এর high ভেঙে order fill করে। ১৩ নম্বর candle target ছোঁয়।
 - **শিক্ষা:** Trend-এর দিকে break, সামনে খোলা জায়গা, আর ছোট inside bar মানে ছোট stop।
 
@@ -230,7 +230,7 @@ Break-এর পর price আবার inside bar-এর ভেতরে close �
 
 (কাল্পনিক শিক্ষামূলক উদাহরণ। এটি real trade নয়। সব inside bar breakout জেতে না, আর কোনো ফল গ্যারান্টি নয়।)
 
-## উদাহরণ ২: যখন ফাঁদ হয় (কাল্পনিক)
+## উদাহরণ ২: যখন trap হয় (কাল্পনিক)
 
 <Chart
   id="inside-bar-fail-01"
@@ -240,11 +240,11 @@ Break-এর পর price আবার inside bar-এর ভেতরে close �
 
 - **কী দেখা যাচ্ছিল:** ৫ নম্বর candle 2404.88-এ পুরোনো high রেখে গেছে। ৬-৯ নম্বর নেমে, ১০-১২ নম্বর আবার ওঠে।
 - **Mother ও inside bar:** ১২ নম্বর mother: 2390.88 থেকে 2402.38, high 2403.88, পুরোনো high-এর ঠিক নিচে। ১৩ নম্বর inside bar: high 2402.38, low 2397.38।
-- **ভুল সিদ্ধান্ত:** Buy stop 2402.88, stop 2395.88, ঝুঁকি $7, target 2416.88। Target পুরোনো high-এর ওপারে, আর break ঠিক resistance-এর দিকে।
+- **ভুল সিদ্ধান্ত:** Buy stop 2402.88, stop 2395.88, risk $7, target 2416.88। Target পুরোনো high-এর ওপারে, আর break ঠিক resistance-এর দিকে।
 - **কী হলো:** ১৪ নম্বর 2407.38 পর্যন্ত উঠে order fill করে, পুরোনো high-এর উপরেও যায়, কিন্তু 2398.88-এ inside bar-এর ভেতরে close করে। ১৫ নম্বর inside bar-এর low ভেঙে stop নেয়, তারপর price আরও নামে।
 - **কেন ব্যর্থ:** Break ছিল resistance-এর দিকে, সামনে কোনো খোলা জায়গা ছিল না। Checklist-এর চতুর্থ আর পঞ্চম ঘরে trade বাদ পড়ত।
 
-**শিক্ষা:** Resistance-এর দিকে inside bar break প্রায়ই ব্যর্থ। আর এই ব্যর্থতা নিজেই একটি setup: **fakey**, যেটা উল্টো দিকে trade করা হয়। Stop আগে বসানো ছিল বলে লোকসান 1R-এ আটকেছে।
+**শিক্ষা:** Resistance-এর দিকে inside bar break প্রায়ই ব্যর্থ। আর এই ব্যর্থতা নিজেই একটি setup: **fakey**, যেটা উল্টো দিকে trade করা হয়। Stop আগে বসানো ছিল বলে loss 1R-এ আটকেছে।
 
 ## সাধারণ ভুল
 

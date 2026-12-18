@@ -1,6 +1,6 @@
 ---
 title: "Long-Legged Doji: দুই দিকে লম্বা wick, তীব্র লড়াই কিন্তু কোনো বিজয়ী নেই"
-description: "Long-legged doji কীভাবে চিনবেন, সাধারণ doji ও news candle থেকে তফাত, এর range ভাঙার দিকে কীভাবে trade করবেন, বড় stop সামলানো — জেতা ও হারা chart সহ।"
+description: "Long-legged doji কীভাবে চিনবেন, সাধারণ doji ও news candle থেকে তফাত, এর range break-এর দিকে কীভাবে trade করবেন, বড় stop সামলানো — জেতা ও হারা chart সহ।"
 type: neutral
 category: momentum-indecision
 level: intermediate
@@ -29,8 +29,8 @@ updated: 2026-11-06
 | কোথায় খুঁজবেন       | লম্বা move-এর পর, চিহ্নিত level-এ, বা trend-এর pullback শেষে                              |
 | চেনার মূল চিহ্ন      | Body প্রায় শূন্য, উপরে-নিচে দুই দিকেই খুব লম্বা wick, range আশেপাশের candle-এর চেয়ে বড় |
 | Confirmation         | পরের candle doji-র high-এর উপরে বা low-এর নিচে close করা                                  |
-| Stop                 | ভাঙার বিপরীত দিকের wick-এর বাইরে, spread-সহ buffer                                        |
-| বাতিল (invalidation) | ভাঙার পর price আবার doji-র range-এর ভেতরে ঢুকে বিপরীত প্রান্তের বাইরে close                 |
+| Stop                 | break-এর বিপরীত দিকের wick-এর বাইরে, spread-সহ buffer                                        |
+| বাতিল (invalidation) | break-এর পর price আবার doji-র range-এর ভেতরে ঢুকে বিপরীত প্রান্তের বাইরে close                 |
 | দেখতে একই রকম        | [Doji](/bn/patterns/doji), [Spinning Top](/bn/patterns/spinning-top), news spike candle   |
 | বিপরীত pattern       | [Marubozu](/bn/patterns/marubozu) (বড় body, wick নেই)                                    |
 
@@ -38,7 +38,7 @@ updated: 2026-11-06
 
 - Long-legged doji আর সাধারণ doji-র তফাত **range মেপে বলতে পারবেন**।
 - News release-এর candle আর আসল long-legged doji **আলাদা করতে পারবেন**।
-- Doji-র range-কে একটি ছোট range ধরে **ভাঙার দিকে trade করতে পারবেন**।
+- Doji-র range-কে একটি ছোট range ধরে **break-এর দিকে trade করতে পারবেন**।
 - বড় stop **size কমিয়ে সামলাতে পারবেন**।
 
 ## কেন জরুরি
@@ -102,7 +102,7 @@ updated: 2026-11-06
       { o: 40, h: 49, l: 39, c: 48, dim: true },
       { o: 48, h: 57, l: 47, c: 56, dim: true },
       { o: 56, h: 57, l: 50, c: 51, dim: true },
-      { o: 51, h: 57, l: 44, c: 51.2, label: "ভাঙা level-এ" },
+      { o: 51, h: 57, l: 44, c: 51.2, label: "broken level-এ" },
       { o: 51.2, h: 58, l: 50.5, c: 57.5, dim: true },
     ]}
     levels={[{ price: 49, label: "পুরোনো ceiling", tone: "support" }]}
@@ -127,7 +127,7 @@ updated: 2026-11-06
 | :------------- | :------------------------------------------- | :--------------------------------------- |
 | কখন            | স্বাভাবিক market-এ, news ছাড়া                 | বড় data release-এর মুহূর্তে             |
 | কোথায়         | চিহ্নিত level বা trend-এর pullback শেষে      | Range-এর মাঝে, কোনো level ছাড়া          |
-| Trend-এর সঙ্গে | ভাঙার দিক trend-এর দিকে                      | ভাঙার দিক trend-এর বিপরীতে               |
+| Trend-এর সঙ্গে | break-এর দিক trend-এর দিকে                      | break-এর দিক trend-এর বিপরীতে               |
 | Stop ও জায়গা  | পুরো range-এর stop-এ পরের বাধা পর্যন্ত 1.5R+ | Stop এত বড় যে কোনো target-এ R:R মেলে না |
 
 <Callout type="note">
@@ -147,7 +147,7 @@ updated: 2026-11-06
 
 ## Candle-এর ভেতরের গল্প
 
-Uptrend-এর pullback শেষে ভাঙা resistance-এ (এখন support) একটি long-legged doji সময় ধরে পড়লে একটি প্রচলিত ব্যাখ্যা এরকম:
+Uptrend-এর pullback শেষে broken resistance-এ (এখন support) একটি long-legged doji সময় ধরে পড়লে একটি প্রচলিত ব্যাখ্যা এরকম:
 
 1. **Buyers শুরুতে ঠেলে তোলে।** Support-এ buy order আসে, price অনেকটা ওঠে।
 2. **Sellers জোরে নামায়।** উপরে profit নেওয়া আর নতুন sell মিলে price support-এর নিচেও চলে যায়, যারা আগে কিনেছিল তাদের stop কাটে।
@@ -166,13 +166,13 @@ Uptrend-এর pullback শেষে ভাঙা resistance-এ (এখন supp
   leftLabel="যেখানে long-legged doji-তে নজর দেবেন"
   rightLabel="যেখানে এটা প্রায়ই noise"
   left="- লম্বা move-এর পর চিহ্নিত level-এ
-- Trend-এর pullback শেষে, ভাঙা level-এর retest-এ
+- Trend-এর pullback শেষে, broken level-এর retest-এ
 - স্বাভাবিক session-এ, news ছাড়া
 - পরের candle range ভেঙে trend-এর দিকে close করলে"
   right="- NFP, CPI, rate decision-এর মতো বড় release-এর candle-এ
 - Range-এর মাঝখানে
 - এমন জায়গায় যেখানে পুরো range-এর stop নিলে R:R মেলে না
-- ভাঙার পর price আবার doji-র range-এ ফিরে এলে"
+- Break-এর পর price আবার doji-র range-এ ফিরে এলে"
 />
 
 ## ধাপে ধাপে: long-legged doji trade
@@ -185,33 +185,33 @@ Uptrend-এর pullback শেষে ভাঙা resistance-এ (এখন supp
 
 ### ধাপ ২: Level আর trend
 
-চিহ্নিত level কোথায়, আর higher timeframe trend কোন দিকে? Trend-এর দিকে ভাঙা সাধারণত পরিষ্কার setup।
+চিহ্নিত level কোথায়, আর higher timeframe trend কোন দিকে? Trend-এর দিকে break সাধারণত পরিষ্কার setup।
 
 ### ধাপ ৩: Doji-র range চিহ্নিত করুন
 
 Doji-র high আর low-এ দুটি রেখা আঁকুন। এখন এটা একটি ছোট range। আকার যাচাই করুন: body প্রায় শূন্য, range আশেপাশের চেয়ে স্পষ্ট বড়।
 
-### ধাপ ৪: ভাঙার অপেক্ষা ও entry
+### ধাপ ৪: break-এর অপেক্ষা ও entry
 
 | Entry                     | কোথায়                                         | সুবিধা                   | অসুবিধা                       |
 | :------------------------ | :--------------------------------------------- | :----------------------- | :---------------------------- |
 | **Range break** (প্রচলিত) | Trend-এর দিকের প্রান্তের একটু বাইরে stop order | Price দিক দেখালে তবেই ঢোকা | Stop পুরো range-এর ওপারে, বড় |
 | **Confirmation close**    | পরের candle প্রান্তের বাইরে close করলে         | Wick-এ ভুয়া break কম    | Entry আরও দূরে                |
-| **দুই দিকে order (OCO)**  | High-এর উপরে buy stop, low-এর নিচে sell stop   | দিক অনুমান করতে হয় না   | দুই দিকেই whipsaw-এর ঝুঁকি    |
+| **দুই দিকে order (OCO)**  | High-এর উপরে buy stop, low-এর নিচে sell stop   | দিক অনুমান করতে হয় না   | দুই দিকেই whipsaw-এর risk    |
 
 নতুনদের জন্য শুধু trend-এর দিকের একটি order সবচেয়ে সহজ।
 
 ### ধাপ ৫: Stop বসান
 
-ভাঙার বিপরীত দিকের wick-এর বাইরে, [spread](/bn/learn/01-foundations/04-spread-commission-swap) ও buffer-সহ। পুরো doji-র range-ই stop-এর দূরত্ব, তাই এটা বড় হবে।
+Break-এর বিপরীত দিকের wick-এর বাইরে, [spread](/bn/learn/01-foundations/04-spread-commission-swap) ও buffer-সহ। পুরো doji-র range-ই stop-এর দূরত্ব, তাই এটা বড় হবে।
 
 ### ধাপ ৬: Size ও target
 
-বড় stop মানে ছোট size: [position size](/bn/learn/08-risk-management/02-position-sizing) entry থেকে stop-এর দূরত্ব দিয়ে, ঝুঁকি ১%-এর বেশি নয়। Target পরের বাধার ঠিক আগে। সেখানে পর্যন্ত [risk reward](/bn/learn/08-risk-management/03-risk-reward) অন্তত 1:1.5 না হলে বাদ দিন।
+বড় stop মানে ছোট size: [position size](/bn/learn/08-risk-management/02-position-sizing) entry থেকে stop-এর দূরত্ব দিয়ে, risk ১%-এর বেশি নয়। Target পরের বাধার ঠিক আগে। সেখানে পর্যন্ত [risk reward](/bn/learn/08-risk-management/03-risk-reward) অন্তত 1:1.5 না হলে বাদ দিন।
 
 ### ধাপ ৭: পরিচালনা
 
-ভাঙার পর price আবার doji-র range-এর মাঝখানে ফিরে টানা close করলে break দুর্বল; exit ভাবুন। বিপরীত প্রান্তের বাইরে close হলে ধারণা ভুল।
+Break-এর পর price আবার doji-র range-এর মাঝখানে ফিরে টানা close করলে break দুর্বল; exit ভাবুন। বিপরীত প্রান্তের বাইরে close হলে ধারণা ভুল।
 
 </Steps>
 
@@ -222,9 +222,9 @@ Doji-র high আর low-এ দুটি রেখা আঁকুন। এখ
   items={[
     "Doji চিহ্নিত level-এ বসেছে, আর এটা বড় news release-এর candle নয়?",
     "আকার নিয়ম মানছে (body প্রায় শূন্য, দুই দিকে লম্বা wick, range আশেপাশের চেয়ে বড়)?",
-    "Doji আর ভাঙার candle দুটোই বন্ধ হয়েছে?",
+    "Doji আর break-এর candle দুটোই বন্ধ হয়েছে?",
     "পুরো range-এর stop নিয়েও পরের বাধা পর্যন্ত risk reward অন্তত 1:1.5?",
-    "ভাঙার দিক higher timeframe trend-এর বিপরীতে নয়?",
+    "break-এর দিক higher timeframe trend-এর বিপরীতে নয়?",
   ]}
 />
 
@@ -240,9 +240,9 @@ Doji-র high আর low-এ দুটি রেখা আঁকুন। এখ
 
 - **কী দেখা যাচ্ছিল:** ০-৬ নম্বর candle প্রায় 149.44-এর ceiling-এর নিচে range-এ। ৭ নম্বর range ভেঙে 149.72-এ close করে। ১২ নম্বর 150.90-এ swing high বানায়, ১৩-১৬ নম্বর পুরোনো ceiling-এ ফিরে আসে।
 - **Long-legged doji:** ১৭ নম্বর 149.518-এ open, 149.528-এ close। High 149.798, low 149.238: দুই দিকে প্রায় 28 pip wick, low ceiling-এর নিচে উঁকি দিয়ে ফিরেছে।
-- **সিদ্ধান্ত:** Uptrend, তাই শুধু উপরের দিকে order। Buy stop 149.818, stop 149.198 (low-এর 4 pip নিচে), ঝুঁকি 62 pip। Target 150.865, swing high-এর ঠিক নিচে, প্রায় 1.7R।
+- **সিদ্ধান্ত:** Uptrend, তাই শুধু উপরের দিকে order। Buy stop 149.818, stop 149.198 (low-এর 4 pip নিচে), risk 62 pip। Target 150.865, swing high-এর ঠিক নিচে, প্রায় 1.7R।
 - **ফল:** ১৮ নম্বর 149.868-এ close করে order fill করে। ২৬ নম্বর candle target ছোঁয়।
-- **শিক্ষা:** Trend-এর দিকে, ভাঙা level-এর retest-এ, news ছাড়া। Stop বড় ছিল, তাই target-ও বাস্তব বাধার আগে রাখা হয়েছে, বইয়ের 2R নয়।
+- **শিক্ষা:** Trend-এর দিকে, broken level-এর retest-এ, news ছাড়া। Stop বড় ছিল, তাই target-ও বাস্তব বাধার আগে রাখা হয়েছে, বইয়ের 2R নয়।
 
 <TradeSetup
   direction="long"
@@ -254,7 +254,7 @@ Doji-র high আর low-এ দুটি রেখা আঁকুন। এখ
 
 (কাল্পনিক শিক্ষামূলক উদাহরণ। এটি real trade নয়। সব long-legged doji-র পর move আসে না, আর কোনো ফল গ্যারান্টি নয়।)
 
-## উদাহরণ ২: যখন ফাঁদ হয় (কাল্পনিক)
+## উদাহরণ ২: যখন trap হয় (কাল্পনিক)
 
 <Chart
   id="long-legged-doji-fail-01"
@@ -264,11 +264,11 @@ Doji-র high আর low-এ দুটি রেখা আঁকুন। এখ
 
 - **কী দেখা যাচ্ছিল:** ০-১০ নম্বর candle প্রায় 1.0834-1.0860-এর মধ্যে শান্তভাবে চলেছে, body বেশিরভাগ 2-6 pip।
 - **Doji:** ১১ নম্বর একটি বড় data release-এর candle: 1.0837-এ open, 1.0839-এ close, high 1.0885, low 1.0792। দুই দিকে প্রায় 45 pip wick।
-- **ভুল সিদ্ধান্ত:** "Support-এর কাছে long-legged doji, high ভাঙলে buy।" Buy stop 1.0887, stop 1.0788, ঝুঁকি 99 pip।
+- **ভুল সিদ্ধান্ত:** "Support-এর কাছে long-legged doji, high ভাঙলে buy।" Buy stop 1.0887, stop 1.0788, risk 99 pip।
 - **কী হলো:** ১২ নম্বর 1.0893 পর্যন্ত spike দিয়ে order fill করে, কিন্তু 1.0824-এ close করে। ১৩ নম্বর stop ভাঙে।
 - **কেন ব্যর্থ:** এটা level-এর লড়াই নয়, news-এর মুহূর্তের পাতলা liquidity। Checklist-এর প্রথম ঘরেই trade বাদ পড়ত। তার ওপর 99 pip stop শান্ত market-এর তুলনায় অস্বাভাবিক বড়।
 
-**শিক্ষা:** News candle-এর wick noise, signal নয়। Stop আগে বসানো ছিল বলে লোকসান 1R-এ আটকেছে, কিন্তু news-এ [slippage](/bn/learn/10-trade-management-execution/04-slippage-requote-spread-widening) হলে বাস্তবে আরও বেশি হতে পারত।
+**শিক্ষা:** News candle-এর wick noise, signal নয়। Stop আগে বসানো ছিল বলে loss 1R-এ আটকেছে, কিন্তু news-এ [slippage](/bn/learn/10-trade-management-execution/04-slippage-requote-spread-widening) হলে বাস্তবে আরও বেশি হতে পারত।
 
 ## সাধারণ ভুল
 
@@ -286,7 +286,7 @@ Doji-র high আর low-এ দুটি রেখা আঁকুন। এখ
   Long-legged doji-র range-কে
   [ATR](/bn/learn/07-technical-indicators/04-atr-stop-size) দিয়ে মাপুন। Range
   যদি ATR-এর দ্বিগুণের বেশি হয়, পুরো range-এর stop প্রায়ই খুব বড়। তখন ছোট
-  timeframe-এ ভাঙার পরের প্রথম pullback-এ ঢোকার কথা ভাবুন।
+  timeframe-এ break-এর পরের প্রথম pullback-এ ঢোকার কথা ভাবুন।
 </Callout>
 
 <Callout type="tip">
@@ -306,7 +306,7 @@ Doji-র high আর low-এ দুটি রেখা আঁকুন। এখ
 <KeyTakeaways>
 
 - Long-legged doji = body প্রায় শূন্য, দুই দিকে খুব লম্বা wick, range আশেপাশের চেয়ে স্পষ্ট বড়।
-- এটা তীব্র লড়াই দেখায়, দিক নয়; পরের candle-এর ভাঙার দিকই উত্তর।
+- এটা তীব্র লড়াই দেখায়, দিক নয়; পরের candle-এর break-এর দিকই উত্তর।
 - News release-এর candle বাদ দিন; সেটা পাতলা liquidity-র ছবি।
 - Trend-এর দিকে range break-এ ঢুকুন; stop বিপরীত wick-এর বাইরে, size কমিয়ে, target বাস্তব বাধার আগে।
 
@@ -316,11 +316,11 @@ Doji-র high আর low-এ দুটি রেখা আঁকুন। এখ
 
 TradingView-এ USDJPY H4 বা EURUSD H1 খুলুন। অন্তত ২০টি long-legged doji খুঁজুন। প্রতিটির জন্য একটি সারি লিখুন:
 
-| তারিখ | News candle? | Range ÷ ATR | ভাঙার দিক trend-এর দিকে? | পরের বাধা পর্যন্ত R | ফল (R) |
+| তারিখ | News candle? | Range ÷ ATR | break-এর দিক trend-এর দিকে? | পরের বাধা পর্যন্ত R | ফল (R) |
 | :---- | :----------- | :---------- | :----------------------- | :------------------ | :----- |
 |       |              |             |                          |                     |        |
 
-এরপর news candle আর সাধারণ candle আলাদা করে গড় R তুলনা করুন। কতবার ভাঙার পর price আবার range-এ ফিরে এসেছে, সেটাও গুনুন। অন্তত ৩০টি নমুনা ছাড়া সিদ্ধান্ত নেবেন না।
+এরপর news candle আর সাধারণ candle আলাদা করে গড় R তুলনা করুন। কতবার break-এর পর price আবার range-এ ফিরে এসেছে, সেটাও গুনুন। অন্তত ৩০টি নমুনা ছাড়া সিদ্ধান্ত নেবেন না।
 
 ## কুইজ
 
@@ -336,7 +336,7 @@ TradingView-এ USDJPY H4 বা EURUSD H1 খুলুন। অন্তত �
 
 **২.** Trade নয়। এটা release-এর মুহূর্তের পাতলা liquidity-র ফল। Market শান্ত হলে নতুন করে level আর structure দেখুন।
 
-**৩.** Stop বিপরীত wick-এর বাইরে, তাই পুরো বড় range-ই ঝুঁকি। Size কমিয়ে ঝুঁকি ১%-এ রাখুন, আর পরের বাধা পর্যন্ত R:R 1.5-এর কম হলে বাদ দিন।
+**৩.** Stop বিপরীত wick-এর বাইরে, তাই পুরো বড় range-ই risk। Size কমিয়ে risk ১%-এ রাখুন, আর পরের বাধা পর্যন্ত R:R 1.5-এর কম হলে বাদ দিন।
 
 **৪.** 2R target swing high-এর ওপারে পড়ত। বাস্তব বাধার ঠিক আগে target রাখলে R:R প্রায় 1.7, যা এখনো 1.5-এর উপরে।
 

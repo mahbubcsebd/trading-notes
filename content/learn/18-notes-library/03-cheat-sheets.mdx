@@ -1,5 +1,5 @@
 ---
-title: "Cheat Sheets: ঝুঁকি, R ও recovery-র সূত্র এক পাতায়"
+title: "Cheat Sheets: risk, R ও recovery-র সূত্র এক পাতায়"
 description: "Lot size, R-multiple, expectancy, breakeven win rate ও drawdown recovery-র সূত্র ও টেবিল, পাশে সংক্ষিপ্ত checklist-লিংক। প্রতিটি সংখ্যা গণনা করা যায়।"
 level: beginner
 tags: [cheat-sheet, formulas, risk, r-multiple, expectancy, drawdown]
@@ -13,7 +13,7 @@ sources:
 updated: 2026-11-05
 ---
 
-# Cheat Sheets: ঝুঁকি, R ও recovery-র সূত্র এক পাতায়
+# Cheat Sheets: risk, R ও recovery-র সূত্র এক পাতায়
 
 Trading-এর মাঝখানে সূত্র খুঁজতে বই খুলতে হলে সময় ও মনোযোগ দুটোই যায়। এই পাতা প্রিন্ট করে ডেস্কে রাখার জন্য। প্রতিটি সংখ্যা সরল গণিত থেকে বের করা, আপনি নিজেই মিলিয়ে নিতে পারবেন।
 
@@ -27,7 +27,7 @@ Trading-এর মাঝখানে সূত্র খুঁজতে বই �
 
 - **চাপের মুহূর্তে হিসাব ভুল হয়।** কাগজে তৈরি সূত্র ভুল কমায়।
 - **সংখ্যা ধারণা বদলে দেয়।** যেমন, ৫০% loss পুষিয়ে নিতে ১০০% লাভ লাগে।
-- **ঝুঁকির নিয়ম সহজে মনে থাকে।**
+- **Risk-এর নিয়ম সহজে মনে থাকে।**
 
 পূর্বশর্ত: [Risk per Trade](/bn/learn/08-risk-management/01-risk-per-trade) এবং [Expectancy](/bn/learn/08-risk-management/07-expectancy)।
 
@@ -35,16 +35,16 @@ Trading-এর মাঝখানে সূত্র খুঁজতে বই �
 
 **Cheat sheet হলো বারবার লাগে এমন সূত্র, টেবিল ও checklist-লিংকের সংক্ষিপ্ত তালিকা।** নিজের হাতে বানালে মনে থাকে বেশি।
 
-## সূত্র ১: R ও ঝুঁকির টাকা
+## সূত্র ১: R ও risk-এর টাকা
 
-- **ঝুঁকির টাকা** = account × ঝুঁকির শতাংশ। 10,000 × 1% = 100।
-- **R** = এক trade-এ ঝুঁকির টাকার একক। Stop লাগলে −1R; ঝুঁকির দ্বিগুণ লাভ হলে +2R।
+- **Risk-এর টাকা** = account × risk-এর শতাংশ। 10,000 × 1% = 100।
+- **R** = এক trade-এ risk-এর টাকার একক। Stop লাগলে −1R; risk-এর দ্বিগুণ লাভ হলে +2R।
 
 ## সূত্র ২: Lot size
 
-**Lot = ঝুঁকির টাকা ÷ (stop-এর pip × এক lot-এ প্রতি pip-এর মূল্য)**
+**Lot = risk-এর টাকা ÷ (stop-এর pip × এক lot-এ প্রতি pip-এর মূল্য)**
 
-উদাহরণ (কাল্পনিক): account 10,000, ঝুঁকি 1% = 100। Stop 25 pip। EURUSD-তে এক standard lot-এ প্রতি pip প্রায় 10 USD। Lot = 100 ÷ (25 × 10) = 0.4 lot।
+উদাহরণ (কাল্পনিক): account 10,000, risk 1% = 100। Stop 25 pip। EURUSD-তে এক standard lot-এ প্রতি pip প্রায় 10 USD। Lot = 100 ÷ (25 × 10) = 0.4 lot।
 
 Pip-এর মূল্য জোড়া, আপনার account-এর মুদ্রা ও broker অনুযায়ী ভিন্ন হতে পারে। নিজের platform-এ মিলিয়ে নিন। বিস্তারিত: [Position Sizing](/bn/learn/08-risk-management/02-position-sizing)।
 
@@ -56,7 +56,7 @@ Pip-এর মূল্য জোড়া, আপনার account-এর ম�
 
 ## সূত্র ৪: Breakeven win rate
 
-**Breakeven win rate = 1 ÷ (1 + R:R)**, যেখানে R:R = লাভ ÷ ঝুঁকি (খরচ ধরা হয়নি)।
+**Breakeven win rate = 1 ÷ (1 + R:R)**, যেখানে R:R = profit ÷ risk (খরচ ধরা হয়নি)।
 
 | Risk : Reward | Breakeven win rate |
 | :------------ | :----------------- |
@@ -69,7 +69,7 @@ Spread ও commission ধরলে breakeven একটু বাড়ে।
 
 ## সূত্র ৫: Drawdown থেকে ফেরা
 
-**ফিরতে প্রয়োজনীয় লাভ = loss ÷ (1 − loss)**
+**ফিরতে প্রয়োজনীয় profit = loss ÷ (1 − loss)**
 
 | Account-এর loss | ফিরতে লাগে |
 | :-------------- | :--------- |
@@ -86,7 +86,7 @@ Loss যত গভীর, ফেরার পথ তত বেশি খাড�
 <Chart
   id="expectancy-positive-01"
   height={420}
-  caption="ACCOUNT, প্রতি trade (শিক্ষামূলক, কাল্পনিক উদাহরণ) — ১% ঝুঁকিতে ৩০টি trade, গড় জয় 2R, গড় হার 1R। মাত্র ১৩টি জেতে, তবু curve ওপরে ওঠে।"
+  caption="ACCOUNT, প্রতি trade (শিক্ষামূলক, কাল্পনিক উদাহরণ) — ১% risk-এ ৩০টি trade, গড় জয় 2R, গড় হার 1R। মাত্র ১৩টি জেতে, তবু curve ওপরে ওঠে।"
 />
 
 সূত্র ৩ ও ৪ একসঙ্গে: 1:2 অনুপাতে breakeven প্রায় 33%, তাই ৪৩% জিতলে (১৩ ÷ ৩০) curve ওপরে ওঠে।
@@ -101,7 +101,7 @@ Loss যত গভীর, ফেরার পথ তত বেশি খাড�
 
 ### ধাপ ২: নিজের সংখ্যা বসান
 
-Account, ঝুঁকি %, pip মূল্য, সাধারণ stop। একটি উদাহরণ গণনা সহ।
+Account, risk %, pip মূল্য, সাধারণ stop। একটি উদাহরণ গণনা সহ।
 
 ### ধাপ ৩: Checklist-লিংক রাখুন
 
@@ -113,7 +113,7 @@ Account, ঝুঁকি %, pip মূল্য, সাধারণ stop। এ�
 
 ### ধাপ ৫: মাসে একবার পুনর্বিবেচনা
 
-কোনো সংখ্যা বদলেছে? (যেমন ঝুঁকি বা account)।
+কোনো সংখ্যা বদলেছে? (যেমন risk বা account)।
 
 </Steps>
 
@@ -131,10 +131,10 @@ Account, ঝুঁকি %, pip মূল্য, সাধারণ stop। এ�
 <Chart
   id="drawdown-nolimit-01"
   height={420}
-  caption="ACCOUNT, প্রতি trade (শিক্ষামূলক, কাল্পনিক উদাহরণ) — ২% ঝুঁকিতে একটি খারাপ ধারা; কমলা রেখা equity-র সর্বোচ্চ বিন্দু, এর নিচের ফাঁকই drawdown।"
+  caption="ACCOUNT, প্রতি trade (শিক্ষামূলক, কাল্পনিক উদাহরণ) — ২% risk-এ একটি খারাপ ধারা; কমলা রেখা equity-র সর্বোচ্চ বিন্দু, এর নিচের ফাঁকই drawdown।"
 />
 
-- **কী ঘটল:** Trader ঝুঁকির সীমা রাখেননি, একটি খারাপ ধারায় account গভীর drawdown-এ।
+- **কী ঘটল:** Trader risk-এর সীমা রাখেননি, একটি খারাপ ধারায় account গভীর drawdown-এ।
 - **ফল:** সূত্র ৫ বলে, ৩০% loss পুষিয়ে নিতে প্রায় ৪৩% লাভ লাগে। ফেরার পথ খাড়া।
 - **কেন ব্যর্থ:** সীমা না থাকায় ক্ষতি বেড়ে চলেছে, আর সংখ্যা যে নির্মম, তা আগে জানা ছিল না।
 - **শিক্ষা:** সূত্র ৫ মনে রাখলে "পুষিয়ে নেব" মানসিকতা কমে।
@@ -173,7 +173,7 @@ Account, ঝুঁকি %, pip মূল্য, সাধারণ stop। এ�
 
 <KeyTakeaways>
 
-- পাঁচ সূত্র: ঝুঁকির টাকা ও R, lot size, expectancy, breakeven win rate, drawdown recovery।
+- পাঁচ সূত্র: risk-এর টাকা ও R, lot size, expectancy, breakeven win rate, drawdown recovery।
 - 1:2 অনুপাতে breakeven প্রায় 33%।
 - ৫০% loss ফেরাতে ১০০% লাভ লাগে।
 - সংখ্যা নিজের platform-এ মিলিয়ে নিন।
@@ -182,13 +182,13 @@ Account, ঝুঁকি %, pip মূল্য, সাধারণ stop। এ�
 
 ## অনুশীলন
 
-আপনার account, ঝুঁকি % ও সাধারণ stop বসিয়ে একটি lot গণনা করুন। Platform-এর calculator-এর সঙ্গে মেলান। তারপর সূত্র ৫-এ নিজের account-এর 10% loss-এর টাকা কত, লিখুন।
+আপনার account, risk % ও সাধারণ stop বসিয়ে একটি lot গণনা করুন। Platform-এর calculator-এর সঙ্গে মেলান। তারপর সূত্র ৫-এ নিজের account-এর 10% loss-এর টাকা কত, লিখুন।
 
 ## কুইজ
 
 1. 1:3 অনুপাতে breakeven win rate কত?
 2. ২০% loss ফিরতে কত লাভ লাগে?
-3. Account 5,000, ঝুঁকি 2%, stop 20 pip, pip মূল্য 10 হলে lot কত?
+3. Account 5,000, risk 2%, stop 20 pip, pip মূল্য 10 হলে lot কত?
 4. Expectancy কীভাবে বের হয়?
 
 <details>
@@ -198,7 +198,7 @@ Account, ঝুঁকি %, pip মূল্য, সাধারণ stop। এ�
 
 **২.** 0.20 ÷ 0.80 = 25%।
 
-**৩.** ঝুঁকি = 100। Lot = 100 ÷ (20 × 10) = 0.5 lot।
+**৩.** risk = 100। Lot = 100 ÷ (20 × 10) = 0.5 lot।
 
 **৪.** (win rate × গড় জেতা R) − (loss rate × গড় হারা R)।
 

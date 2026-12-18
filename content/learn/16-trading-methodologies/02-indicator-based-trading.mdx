@@ -82,7 +82,7 @@ Indicator-Based Trading-এর **কোনো একক প্রতিষ্ঠ
 
 তুলনা: গত ২০ দিনের গড় তাপমাত্রা। আজ এক দিন গরম হলেও গড় সামান্যই নড়ে। গড় দেখে ঋতু বোঝা যায়, আজকের আবহাওয়া নয়।
 
-সাধারণ নিয়ম: price MA-র ওপরে থাকলে uptrend, নিচে থাকলে downtrend। দুটি MA-র cross (যেমন EMA 20 ওপরে উঠে EMA 50 পেরোলে) trend বদলের সংকেত। বিস্তারিত: [Moving average ও crossover](/bn/learn/07-technical-indicators/01-moving-averages-crossover)।
+সাধারণ নিয়ম: price MA-র ওপরে থাকলে uptrend, নিচে থাকলে downtrend। দুটি MA-র cross (যেমন EMA 20 ওপরে উঠে EMA 50 পেরোলে) trend বদলের signal। বিস্তারিত: [Moving average ও crossover](/bn/learn/07-technical-indicators/01-moving-averages-crossover)।
 
 ### ২. Momentum indicator: RSI
 
@@ -90,7 +90,7 @@ Indicator-Based Trading-এর **কোনো একক প্রতিষ্ঠ
 
 তুলনা: গাড়ির গতিমিটার। গতি বেশি মানে গাড়ি এখনই থামবে, এমন নয়। শুধু বোঝা যায় এটি দ্রুত চলছে।
 
-এখানেই সবচেয়ে বড় ভুল: **শক্ত trend-এ RSI দীর্ঘদিন ৭০-এর ওপরে থাকতে পারে।** Overbought মানে "বিক্রি করো" নয়। বেশি কাজের সংকেত **divergence**: price নতুন high করল, কিন্তু RSI আগের high ছুঁতে পারল না। বিস্তারিত: [RSI ও divergence](/bn/learn/07-technical-indicators/02-rsi-divergence)।
+এখানেই সবচেয়ে বড় ভুল: **শক্ত trend-এ RSI দীর্ঘদিন ৭০-এর ওপরে থাকতে পারে।** Overbought মানে "বিক্রি করো" নয়। বেশি কাজের signal **divergence**: price নতুন high করল, কিন্তু RSI আগের high ছুঁতে পারল না। বিস্তারিত: [RSI ও divergence](/bn/learn/07-technical-indicators/02-rsi-divergence)।
 
 <CandleDiagram
   title="Bearish divergence"
@@ -109,7 +109,7 @@ Indicator-Based Trading-এর **কোনো একক প্রতিষ্ঠ
 
 **MACD হলো দুটি EMA-র পার্থক্য (সাধারণত ১২ ও ২৬), সাথে সেই পার্থক্যের একটি ৯-period signal line।** দুই রেখার cross ও শূন্য-রেখার সাপেক্ষে অবস্থান দেখা হয়।
 
-তুলনা: দুজন দৌড়বিদের মধ্যে ফাঁক। ফাঁক বাড়লে এগিয়ে থাকা জন গতি বাড়াচ্ছে। ফাঁক কমলে গতি কমছে, আগে মোড় নেওয়া শুরুর আভাস পাওয়া যায়।
+তুলনা: দুজন দৌড়বিদের মধ্যে ফাঁক। ফাঁক বাড়লে এগিয়ে থাকা জন গতি বাড়াচ্ছে। ফাঁক কমলে momentum কমছে, আগে মোড় নেওয়া শুরুর আভাস পাওয়া যায়।
 
 বিস্তারিত: [MACD](/bn/learn/07-technical-indicators/03-macd)।
 
@@ -125,16 +125,16 @@ Indicator-Based Trading-এর **কোনো একক প্রতিষ্ঠ
 
 **Lagging indicator ঘটনার পরে সাড়া দেয়; leading indicator আগে ইঙ্গিত দেওয়ার চেষ্টা করে।** MA-ভিত্তিক সবই lagging, কারণ গড় অতীত থেকে তৈরি। RSI divergence-কে অনেকে leading বলেন, কিন্তু সেটিও price-এর পরেই আসে।
 
-সৎ কথা: **সব indicator কিছুটা lagging।** কারণ সব price থেকে হিসাব করা। দ্রুত সাড়া দিতে (ছোট period) গেলে সংকেত বেশি আসে, কিন্তু ভুলও বেশি। ধীর করলে (বড় period) ভুল কমে, কিন্তু দেরি বাড়ে। এটা দেওয়া-নেওয়ার ব্যাপার, সমাধান নেই।
+সৎ কথা: **সব indicator কিছুটা lagging।** কারণ সব price থেকে হিসাব করা। দ্রুত সাড়া দিতে (ছোট period) গেলে signal বেশি আসে, কিন্তু ভুলও বেশি। ধীর করলে (বড় period) ভুল কমে, কিন্তু দেরি বাড়ে। এটা দেওয়া-নেওয়ার ব্যাপার, সমাধান নেই।
 
 | Period        | সুবিধা      | অসুবিধা                |
 | :------------ | :---------- | :--------------------- |
-| ছোট (যেমন ৯)  | দ্রুত সংকেত | বেশি ভুল সংকেত (noise) |
-| বড় (যেমন ৫০) | কম ভুল      | সংকেত অনেক দেরিতে      |
+| ছোট (যেমন ৯)  | দ্রুত signal | বেশি ভুল signal (noise) |
+| বড় (যেমন ৫০) | কম ভুল      | signal অনেক দেরিতে      |
 
-### ৬. Whipsaw: range-এ ফাঁদ
+### ৬. Whipsaw: range-এ trap
 
-**Whipsaw হলো এমন অবস্থা, যখন sideways market-এ indicator বারবার উল্টো সংকেত দেয়।** Trend-follow করা indicator trend থাকলে ভালো চলে। Range-এ price এদিক-ওদিক ঘোরে, MA বারবার cross করে, প্রতিটি cross একটি ছোট লোকসান রেখে যায়।
+**Whipsaw হলো এমন অবস্থা, যখন sideways market-এ indicator বারবার উল্টো signal দেয়।** Trend-follow করা indicator trend থাকলে ভালো চলে। Range-এ price এদিক-ওদিক ঘোরে, MA বারবার cross করে, প্রতিটি cross একটি ছোট loss রেখে যায়।
 
 তুলনা: কাঠ কাটার করাত (saw) সামনে-পেছনে চলে। কাঠ না কেটেই ক্লান্ত হওয়া।
 
@@ -142,9 +142,9 @@ Indicator-Based Trading-এর **কোনো একক প্রতিষ্ঠ
 
 ### ৭. Repainting ও overfitting
 
-দুটি আলাদা ফাঁদ।
+দুটি আলাদা trap।
 
-- **Repainting:** কিছু indicator পুরোনো candle-এর মান পরে বদলে ফেলে। Chart-এ সংকেতটি অতীতে নিখুঁত দেখায়, কিন্তু live-এ আসেনি। **ইতিহাসে নিখুঁত সংকেত দেখলে সন্দেহ করুন।**
+- **Repainting:** কিছু indicator পুরোনো candle-এর মান পরে বদলে ফেলে। Chart-এ signal-টি অতীতে নিখুঁত দেখায়, কিন্তু live-এ আসেনি। **ইতিহাসে নিখুঁত signal দেখলে সন্দেহ করুন।**
 - **Overfitting:** যথেষ্ট setting (period, threshold) ঘুরিয়ে দেখলে অতীত data-তে সবসময় একটি লাভজনক মিশ্রণ পাওয়া যায়। কিন্তু সেটা শুধু ওই data-র আকারের সাথে মিলেছে, ভবিষ্যতের সাথে নয়।
 
 তুলনা: পরীক্ষার প্রশ্ন আগে জানা থাকলে সবাই ১০০ পায়। আসল পরীক্ষার প্রশ্ন নতুন হলে ফল আলাদা।
@@ -165,7 +165,7 @@ Indicator-Based Trading-এর **কোনো একক প্রতিষ্ঠ
 
 ### ধাপ ১: Range-এ প্রায় কিছুই বলে না
 
-Price 2296–2344 range-এ ঘুরছে (ধূসর zone)। এই অংশে EMA 50 তখনো তৈরিই হয়নি (এর জন্য ৫০টি candle লাগে), আর EMA 20 price-এর সাথে লেপ্টে আছে। কোনো পরিষ্কার trend সংকেত নেই। এখানে Indicator-Based পদ্ধতির সৎ উত্তর: "সংকেত নেই।"
+Price 2296–2344 range-এ ঘুরছে (ধূসর zone)। এই অংশে EMA 50 তখনো তৈরিই হয়নি (এর জন্য ৫০টি candle লাগে), আর EMA 20 price-এর সাথে লেপ্টে আছে। কোনো পরিষ্কার trend signal নেই। এখানে Indicator-Based পদ্ধতির সৎ উত্তর: "signal নেই।"
 
 ### ধাপ ২: Breakout-এর দশ bar পরে cross
 
@@ -177,7 +177,7 @@ Wave-এর উঁচুতে RSI প্রায় **76.8** (৭০-এর �
 
 ### ধাপ ৪: Bearish divergence
 
-শেষ high-এ price 2487, যা আগের 2454 থেকে উঁচু। কিন্তু RSI মাত্র প্রায় **71.6**, আগের 76.8 থেকে কম। Price নতুন high করেছে, গতি করেনি: bearish divergence। এটিই এই chart-এ সবচেয়ে কাজের সংকেত।
+শেষ high-এ price 2487, যা আগের 2454 থেকে উঁচু। কিন্তু RSI মাত্র প্রায় **71.6**, আগের 76.8 থেকে কম। Price নতুন high করেছে, গতি করেনি: bearish divergence। এটিই এই chart-এ সবচেয়ে কাজের signal।
 
 ### ধাপ ৫: নামার পরও EMA ওপরে
 
@@ -212,7 +212,7 @@ Indicator trade-এর শক্তি, নিয়ম **আগে থেকে
 />
 
 <Callout type="warning">
-  Indicator সংকেত stop loss-এর বিকল্প নয়। ATR থেকে stop-এর দূরত্ব ঠিক করা যায়,
+  Indicator signal stop loss-এর বিকল্প নয়। ATR থেকে stop-এর দূরত্ব ঠিক করা যায়,
   কিন্তু stop রাখতেই হবে। Position size:
   [Risk per trade](/bn/learn/08-risk-management/01-risk-per-trade)।
 </Callout>
@@ -228,9 +228,9 @@ Indicator trade-এর শক্তি, নিয়ম **আগে থেকে
 ## দুর্বলতা ও সীমা
 
 - **Subjectivity low, কিন্তু বিচার পুরো বাদ যায় না।** কোন indicator, কোন period, কোন timeframe: এই বাছাই আপনার। নিয়ম যান্ত্রিক, কিন্তু নিয়ম বানানো যান্ত্রিক নয়। তাই "low", "শূন্য" নয়।
-- **দেরিতে সংকেত (lag)।** Shared chart-এ EMA cross breakout-এর দশ bar পরে এসেছিল, আর নামার পরও cross করেনি।
+- **দেরিতে signal (lag)।** Shared chart-এ EMA cross breakout-এর দশ bar পরে এসেছিল, আর নামার পরও cross করেনি।
 - **Range-এ whipsaw।** ছোট ক্ষতির সারি জমে বড় ক্ষতি হয়।
-- **Overfitting-এর ঝুঁকি।** Setting যত বেশি ঘোরাবেন, অতীতে তত ভালো দেখাবে, ভবিষ্যতে তত কম।
+- **Overfitting-এর risk।** Setting যত বেশি ঘোরাবেন, অতীতে তত ভালো দেখাবে, ভবিষ্যতে তত কম।
 - **একই তথ্য বহুবার গোনা।** RSI, MACD, Stochastic: তিনটিই একই price-এর গতি মাপে। তিনটি একমত হলে মনে হয় তিনগুণ নিশ্চিত, আসলে একই সাক্ষী তিনবার ডাকা। দেখুন [Indicator overload](/bn/learn/07-technical-indicators/07-indicator-overload)।
 - **Volume indicator:** Spot Forex ও Gold-এ volume আসলে tick volume (প্রকৃত লেনদেন নয়)। এর ওপর তৈরি indicator-ও আনুমানিক।
 
@@ -306,11 +306,11 @@ XAUUSD H4-এর গত ছয় মাস ভাগ করুন: trending ন
 
 | ভুল                                         | কেন সমস্যা                                | সমাধান                                          |
 | :------------------------------------------ | :---------------------------------------- | :---------------------------------------------- |
-| Overbought দেখেই sell                       | শক্ত trend-এ RSI দীর্ঘদিন ৭০-এর ওপরে থাকে | Trend দেখুন; divergence সংকেত হিসেবে ধরুন       |
-| বহু indicator একসাথে                        | একই তথ্য বহুবার গোনা, সংকেত পরস্পরবিরোধী  | একটি trend + একটি momentum, সর্বোচ্চ            |
+| Overbought দেখেই sell                       | শক্ত trend-এ RSI দীর্ঘদিন ৭০-এর ওপরে থাকে | Trend দেখুন; divergence signal হিসেবে ধরুন       |
+| বহু indicator একসাথে                        | একই তথ্য বহুবার গোনা, signal পরস্পরবিরোধী  | একটি trend + একটি momentum, সর্বোচ্চ            |
 | Setting ঘুরিয়ে "সেরা" মান খোঁজা            | Overfitting: অতীতে ভালো, ভবিষ্যতে নয়     | Default রাখুন; data দুই ভাগ করে যাচাই করুন      |
 | Range-এ trend-indicator চালানো              | Whipsaw: ছোট ক্ষতির সারি                  | আগে market-এর ধরন বুঝুন                         |
-| Repaint করা indicator-এর ইতিহাস বিশ্বাস করা | অতীতে নিখুঁত, live-এ সংকেত আসেনি          | Live demo-তে যাচাই; ইতিহাসে নিখুঁত দেখলে সন্দেহ |
+| Repaint করা indicator-এর ইতিহাস বিশ্বাস করা | অতীতে নিখুঁত, live-এ signal আসেনি          | Live demo-তে যাচাই; ইতিহাসে নিখুঁত দেখলে সন্দেহ |
 
 ## সারসংক্ষেপ
 
@@ -319,7 +319,7 @@ XAUUSD H4-এর গত ছয় মাস ভাগ করুন: trending ন
 - Indicator price-কে সূত্রে সাজায়; নতুন তথ্য আনে না, ভবিষ্যৎও বলে না।
 - তিন ধরন: trend (MA), momentum (RSI, MACD), volatility (ATR, Bollinger)।
 - সব indicator কিছুটা lagging; দ্রুত করলে noise বাড়ে, ধীর করলে দেরি।
-- Range-এ whipsaw, setting ঘোরালে overfitting: এই দুই ফাঁদ চিনে রাখুন।
+- Range-এ whipsaw, setting ঘোরালে overfitting: এই দুই trap চিনে রাখুন।
 - নিয়ম যান্ত্রিক বলে backtest সহজ; subjectivity low, তবু শূন্য নয়। নিশ্চিত লাভ নেই।
 
 </KeyTakeaways>
@@ -328,7 +328,7 @@ XAUUSD H4-এর গত ছয় মাস ভাগ করুন: trending ন
 
 1. Indicator-Based Trading-এর মূল প্রশ্ন কী?
 2. Trend, momentum ও volatility-র জন্য একটি করে indicator-এর নাম বলুন।
-3. শক্ত uptrend-এ RSI ৭০-এর ওপরে থাকলে সেটি কি নিজে থেকেই sell সংকেত?
+3. শক্ত uptrend-এ RSI ৭০-এর ওপরে থাকলে সেটি কি নিজে থেকেই sell signal?
 4. Whipsaw কী, আর কোন market-এ বেশি হয়?
 5. Overfitting কেন backtest-এর ফলকে বিভ্রান্তিকর করে?
 
@@ -339,9 +339,9 @@ XAUUSD H4-এর গত ছয় মাস ভাগ করুন: trending ন
 
 **২.** Trend: Moving average। Momentum: RSI বা MACD। Volatility: ATR বা Bollinger Bands।
 
-**৩.** না। শক্ত trend-এ RSI দীর্ঘদিন ৭০-এর ওপরে থাকতে পারে। বেশি কাজের সংকেত divergence (price নতুন high, RSI নয়)।
+**৩.** না। শক্ত trend-এ RSI দীর্ঘদিন ৭০-এর ওপরে থাকতে পারে। বেশি কাজের signal divergence (price নতুন high, RSI নয়)।
 
-**৪.** Sideways market-এ indicator বারবার উল্টো সংকেত দেয়, প্রতিটি ছোট ক্ষতি রেখে যায়। Range বা choppy market-এ বেশি হয়।
+**৪.** Sideways market-এ indicator বারবার উল্টো signal দেয়, প্রতিটি ছোট ক্ষতি রেখে যায়। Range বা choppy market-এ বেশি হয়।
 
 **৫.** অনেক setting ঘুরিয়ে অতীত data-র সাথে মিলিয়ে নিলে ফল ভালো দেখায়, কিন্তু সেটা শুধু ওই data-র আকারের সাথে মেলে; নতুন data-তে টেকে না।
 

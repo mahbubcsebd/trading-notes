@@ -69,7 +69,7 @@ updated: 2026-11-07
 
 ### ১. Profile বনাম সাধারণ volume bar
 
-সাধারণ volume bar **সময়ের** অক্ষে বসে: প্রতি candle-এর নিচে একটি। Volume Profile বসে **Price-এর** অক্ষে, chart-এর পাশে আড়াআড়ি histogram হিসেবে। প্রতিটি price-এর স্তরে কতটা লেনদেন হয়েছে, তা বাঁকা আকারে দেখা যায়।
+সাধারণ volume bar **সময়ের** অক্ষে বসে: প্রতি candle-এর নিচে একটি। Volume Profile বসে **Price-এর** অক্ষে, chart-এর পাশে আড়াআড়ি histogram হিসেবে। প্রতিটি price-এর level-এ কতটা লেনদেন হয়েছে, তা বাঁকা আকারে দেখা যায়।
 
 তুলনা: সারা বছরের বৃষ্টি মাসওয়ারি (সাধারণ volume) বনাম কোন এলাকায় মোট কত বৃষ্টি হলো (profile)।
 
@@ -92,7 +92,7 @@ Market-এর "চুম্বক" হিসেবে ধরা হয়: price
 - **HVN (High Volume Node):** profile-এর উঁচু অংশ। এখানে price থামে, ঘুরে বেড়ায়; support/resistance-এর মতো আচরণ।
 - **LVN (Low Volume Node):** profile-এর খাদ। এখানে price ঝটপট পেরিয়ে যায়; কেউ ধরে রাখে না।
 
-তুলনা: HVN হলো ধান-ক্ষেতের আল, যেখানে পানি আটকায়। LVN হলো আল ভাঙা জায়গা, যেখান দিয়ে পানি হুড়মুড় করে বেরোয়।
+তুলনা: HVN হলো ধান-ক্ষেতের আল, যেখানে পানি আটকায়। LVN হলো আল break জায়গা, যেখান দিয়ে পানি হুড়মুড় করে বেরোয়।
 
 ব্যবহার: HVN-এ price থামতে পারে, তাই সেখানে target বা সতর্কতা। LVN-এ price দ্রুত চলে, তাই LVN পেরোলে পরের HVN পর্যন্ত target ধরা যায়।
 
@@ -184,14 +184,14 @@ Shared chart-এর failed break-এ:
 | Stop loss | ব্যর্থ break-এর extreme-এর নিচে            | 2285                      |
 | Target    | Value Area-র উল্টো প্রান্ত (VAH), মাঝে POC | VAH 2330, POC 2313 আংশিক  |
 
-হিসাব: ঝুঁকি 2305 − 2285 = 20, VAH পর্যন্ত লাভ 2330 − 2305 = 25। অনুপাত প্রায় **1:1.25**। সৎ কথা: এই setup-এর অনুপাত বড় নয়; POC পর্যন্ত গেলে লাভ আরও কম (8)। তাই অনেকে এটি বড় ছবির (যেমন Wyckoff-এর spring) সংকেতের সাথে মেলান।
+হিসাব: risk 2305 − 2285 = 20, VAH পর্যন্ত লাভ 2330 − 2305 = 25। অনুপাত প্রায় **1:1.25**। সৎ কথা: এই setup-এর অনুপাত বড় নয়; POC পর্যন্ত গেলে লাভ আরও কম (8)। তাই অনেকে এটি বড় ছবির (যেমন Wyckoff-এর spring) signal-এর সাথে মেলান।
 
 EURUSD H1 উদাহরণ (কাল্পনিক), পরিষ্কার failed break:
 
 <Chart
   id="vp-failed-break-win-01"
   height={440}
-  caption="EURUSD H1 (শিক্ষামূলক কাল্পনিক ডেটা) — প্রথম session-এর profile: POC 1.0930, VAH 1.0945, VAL 1.0920। Price VAH-এর ওপরে উঠে ভেতরে ফিরে এলে 1.0944-এ sell, stop 1.0960, target VAL 1.0920 (ঝুঁকি 16 pip, লাভ 24 pip)।"
+  caption="EURUSD H1 (শিক্ষামূলক কাল্পনিক ডেটা) — প্রথম session-এর profile: POC 1.0930, VAH 1.0945, VAL 1.0920। Price VAH-এর ওপরে উঠে ভেতরে ফিরে এলে 1.0944-এ sell, stop 1.0960, target VAL 1.0920 (risk 16 pip, লাভ 24 pip)।"
 />
 
 <Callout type="warning">
@@ -225,7 +225,7 @@ EURUSD H1 উদাহরণ (কাল্পনিক), পরিষ্কা�
   caption="EURUSD H1 (শিক্ষামূলক কাল্পনিক ডেটা) — একই POC 1.0930, VAH 1.0945, VAL 1.0920। Price এবার VAH-এর ওপরে টিকে নতুন range বানায়। 1.0944-এর fade sell stop 1.0960 ছুঁয়েছে (ক্ষতি 1R)।"
 />
 
-শিক্ষা: ভেতরে ফেরার জন্য অপেক্ষা না করে VAH-এ আগে থেকে sell করা acceptance-এ ফাঁদ হয়। Confirmation (ভেতরে close) আগে।
+শিক্ষা: ভেতরে ফেরার জন্য অপেক্ষা না করে VAH-এ আগে থেকে sell করা acceptance-এ trap হয়। Confirmation (ভেতরে close) আগে।
 
 ## কার জন্য, কার জন্য নয়
 
@@ -233,14 +233,14 @@ EURUSD H1 উদাহরণ (কাল্পনিক), পরিষ্কা�
 | :--------------------------------------------- | :-------------------------------------- |
 | Intraday (M5–H1) trade করেন                    | শুধু D1/W1-এ দীর্ঘমেয়াদি দেখেন         |
 | Futures volume বা TPO profile পান              | শুধু spot Forex-এর tick volume আছে      |
-| বস্তুনিষ্ঠ level পছন্দ করেন                    | সরাসরি দিক-সংকেত চান                    |
+| বস্তুনিষ্ঠ level পছন্দ করেন                    | সরাসরি দিক-signal চান                    |
 | Price Action-এ level বাছাই আরও ধারালো করতে চান | কোনো software-এ profile চালাতে পারেন না |
 
 ## অন্য পদ্ধতির সাথে মেলানো
 
 - **Volume Profile + Price Action:** সবচেয়ে সরল। Price Action দিক ও candle দেয়; profile বলে কোন zone আসল।
 - **Volume Profile + Wyckoff:** Wyckoff-এর দীর্ঘ range profile-এ বড় HVN হিসেবে দেখা দেয়। Spring Value Area-র নিচে ভেঙে ফেরার সাথে মেলে।
-- **Volume Profile + VSA:** HVN-এ VSA-র bar-সংকেত বেশি অর্থ রাখে।
+- **Volume Profile + VSA:** HVN-এ VSA-র bar-signal বেশি অর্থ রাখে।
 - **Volume Profile + VWAP:** দুটিই "ন্যায্য price" নিয়ে। দেখুন [Volume ও VWAP](/bn/learn/07-technical-indicators/06-volume-vwap)।
 
 **যা মেশাবেন না:** একই chart-এ session, weekly আর monthly profile একসাথে, সাথে আরও ১০টি indicator। Level এত বেড়ে যায় যে সবখানে "level" দেখা যায়, আর কোনোটাই গুরুত্বপূর্ণ থাকে না।

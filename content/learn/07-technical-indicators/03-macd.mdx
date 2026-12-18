@@ -30,7 +30,7 @@ Chart-এ দুটি রেখা আর একগাদা ছোট-বড�
 
 ## কেন এটি জরুরি
 
-- **Momentum-এর দিক বদল ধরে।** Price এখনো ওপরে, কিন্তু গতি কমছে, এটি MACD-তে আগে ধরা পড়ে।
+- **Momentum-এর দিক বদল ধরে।** Price এখনো ওপরে, কিন্তু momentum কমছে, এটি MACD-তে আগে ধরা পড়ে।
 - **একটি indicator, তিনটি তথ্য।** দিক, গতি ও তার পরিবর্তন।
 - **ভুল ব্যবহারে ক্ষতি।** Range-এ crossover ক্রমাগত ক্ষতি করে।
 
@@ -40,15 +40,15 @@ Chart-এ দুটি রেখা আর একগাদা ছোট-বড�
 
 **MACD (Moving Average Convergence Divergence) হলো দুটি EMA-র পার্থক্য, যা দেখায় short-term গতি long-term গতির তুলনায় কেমন।**
 
-ভাবুন দুই বন্ধু হাঁটছে। একজন দ্রুত (EMA 12), অন্যজন ধীর (EMA 26)। তাদের দূরত্ব বাড়লে গতি বাড়ছে, কমলে গতি কমছে।
+ভাবুন দুই বন্ধু হাঁটছে। একজন দ্রুত (EMA 12), অন্যজন ধীর (EMA 26)। তাদের দূরত্ব বাড়লে momentum বাড়ছে, কমলে momentum কমছে।
 
 তিনটি অংশ:
 
 | অংশ             | গণনা                    | কী বলে                                                  |
 | :-------------- | :---------------------- | :------------------------------------------------------ |
-| **MACD line**   | EMA 12 − EMA 26         | গতির দিক ও শক্তি। শূন্যের ওপরে মানে short-term গড় ওপরে |
+| **MACD line**   | EMA 12 − EMA 26         | momentum-এর দিক ও শক্তি। শূন্যের ওপরে মানে short-term গড় ওপরে |
 | **Signal line** | MACD line-এর EMA 9      | MACD line-এর মসৃণ রূপ                                   |
-| **Histogram**   | MACD line − Signal line | গতি বাড়ছে না কমছে। শূন্য পার করলে crossover            |
+| **Histogram**   | MACD line − Signal line | momentum বাড়ছে না কমছে। শূন্য পার করলে crossover            |
 
 প্রচলিত সেটিং **12, 26, 9**।
 
@@ -63,8 +63,8 @@ Chart-এ দুটি রেখা আর একগাদা ছোট-বড�
 লক্ষ্য করুন:
 
 1. Histogram নেগেটিভ থেকে শূন্য পার করে পজিটিভ হয়েছে।
-2. Crossover শূন্য রেখার **নিচে** ঘটেছে (MACD −0.00042, signal −0.00059)। এর মানে downtrend-এর গতি কমে এখন উল্টো ঘুরছে।
-3. Price-এ ইতিমধ্যে higher low ও ওপরে ভাঙা দেখা যাচ্ছে। MACD সেটি নিশ্চিত করছে, একা সিদ্ধান্ত দিচ্ছে না।
+2. Crossover শূন্য রেখার **নিচে** ঘটেছে (MACD −0.00042, signal −0.00059)। এর মানে downtrend-এর momentum কমে এখন উল্টো ঘুরছে।
+3. Price-এ ইতিমধ্যে higher low ও ওপরে break দেখা যাচ্ছে। MACD সেটি নিশ্চিত করছে, একা সিদ্ধান্ত দিচ্ছে না।
 
 ## ধাপে ধাপে: MACD crossover trade
 
@@ -76,7 +76,7 @@ Higher low, structure break বা level ধরে রাখা। MACD এক�
 
 ### ধাপ ২: Histogram দেখুন
 
-নেগেটিভ বার ছোট হতে থাকলে বিক্রির গতি কমছে। পজিটিভ হলে crossover নিশ্চিত।
+নেগেটিভ বার ছোট হতে থাকলে বিক্রির momentum কমছে। পজিটিভ হলে crossover নিশ্চিত।
 
 ### ধাপ ৩: Crossover candle-এর close-এর অপেক্ষা করুন
 
@@ -84,11 +84,11 @@ Candle চলাকালীন histogram বদলায়। Close পর্�
 
 ### ধাপ ৪: Stop বসান সাম্প্রতিক swing low-এর নিচে
 
-উদাহরণে 1.0844, ঝুঁকি 51 pip।
+উদাহরণে 1.0844, risk 51 pip।
 
 ### ধাপ ৫: Target ঠিক করুন
 
-অন্তত ঝুঁকির দ্বিগুণ। উদাহরণে 1.0997, 102 pip, 1:2।
+অন্তত risk-এর দ্বিগুণ। উদাহরণে 1.0997, 102 pip, 1:2।
 
 </Steps>
 
@@ -98,7 +98,7 @@ Candle চলাকালীন histogram বদলায়। Close পর্�
 
 - **কী দেখা যাচ্ছিল:** base থেকে ভেঙে price 1.0895, MACD ও signal দুটিই শূন্যের নিচে কিন্তু ওপরে উঠছে।
 - **Entry:** buy 1.0895 (৪৪ নম্বর)।
-- **Stop:** 1.0844, swing low-এর নিচে। ঝুঁকি 51 pip।
+- **Stop:** 1.0844, swing low-এর নিচে। Risk 51 pip।
 - **Target:** 1.0997, ৫৯ নম্বর candle ছুঁয়েছে।
 - **শিক্ষা:** MACD crossover তখনই কাজ করেছে যখন price নিজেই ঘুরছিল।
 
@@ -133,7 +133,7 @@ Candle চলাকালীন histogram বদলায়। Close পর্�
 ## Pro tips
 
 <Callout type="tip">
-  Histogram-এর বার ছোট হওয়া মানে গতি কমছে। এটি crossover-এর আগেই সতর্কবার্তা
+  Histogram-এর বার ছোট হওয়া মানে momentum কমছে। এটি crossover-এর আগেই সতর্কবার্তা
   দেয়।
 </Callout>
 
@@ -158,7 +158,7 @@ Candle চলাকালীন histogram বদলায়। Close পর্�
 <KeyTakeaways>
 
 - MACD = EMA 12 − EMA 26; signal = তার EMA 9; histogram = দুইয়ের পার্থক্য।
-- Histogram গতি বাড়ছে না কমছে দেখায়।
+- Histogram momentum বাড়ছে না কমছে দেখায়।
 - Crossover কাজ করে যখন price-ও ঘুরছে।
 - সমতল histogram ও ঘন ঘন cross মানে বাইরে থাকুন।
 
@@ -178,7 +178,7 @@ TradingView-এ MACD (12, 26, 9) বসান। একটি trend-এর অ�
 <details>
 <summary>উত্তর দেখুন</summary>
 
-**১.** MACD line ও signal line-এর পার্থক্য, অর্থাৎ গতি বাড়ছে না কমছে।
+**১.** MACD line ও signal line-এর পার্থক্য, অর্থাৎ momentum বাড়ছে না কমছে।
 
 **২.** MACD পিছিয়ে থাকে এবং range-এ ঘন ঘন ভুল cross দেয়, তাই price-এর structure-এর নিশ্চিতকরণ লাগে।
 

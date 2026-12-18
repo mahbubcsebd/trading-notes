@@ -1,6 +1,6 @@
 ---
-title: "SMC/ICT-র সীমা ও ঝুঁকি: কোথায় ব্যর্থ হয়, কীভাবে পরীক্ষা করবেন"
-description: "SMC/ICT-র প্রমাণের অবস্থা, hindsight bias, subjectivity, news ও spread-এর ঝুঁকি, আর নিজের backtest-এ model যাচাইয়ের নিয়ম: সৎ সীমাসহ।"
+title: "SMC/ICT-র সীমা ও risk: কোথায় ব্যর্থ হয়, কীভাবে পরীক্ষা করবেন"
+description: "SMC/ICT-র প্রমাণের অবস্থা, hindsight bias, subjectivity, news ও spread-এর risk, আর নিজের backtest-এ model যাচাইয়ের নিয়ম: সৎ সীমাসহ।"
 level: advanced
 tags: [smc, ict, risk, limits, backtest, hindsight-bias, evidence]
 instruments: [XAUUSD]
@@ -13,7 +13,7 @@ sources:
 updated: 2026-11-07
 ---
 
-# SMC/ICT-র সীমা ও ঝুঁকি: কোথায় ব্যর্থ হয়, কীভাবে পরীক্ষা করবেন
+# SMC/ICT-র সীমা ও risk: কোথায় ব্যর্থ হয়, কীভাবে পরীক্ষা করবেন
 
 এই অধ্যায়ের সব পাঠ বলেছে কীভাবে ব্যবহার করবেন। এই পাঠ বলে কতটা বিশ্বাস করবেন। ভিডিওতে model নিখুঁত দেখায়, কারণ যে উদাহরণগুলো দেখানো হয় সেগুলো বাছাই করা। আপনার নিজের টাকা বাছাই করা উদাহরণে চলে না।
 
@@ -21,7 +21,7 @@ updated: 2026-11-07
 
 - SMC/ICT-র প্রমাণের অবস্থা সৎভাবে বলতে পারবেন।
 - Hindsight bias চিনতে পারবেন।
-- Model-এর বাস্তব ঝুঁকিগুলো (news, spread, subjectivity) গুনতে পারবেন।
+- Model-এর বাস্তব risk-গুলো (news, spread, subjectivity) গুনতে পারবেন।
 - নিজের backtest-এ model যাচাই করার নিয়ম প্রয়োগ করতে পারবেন।
 
 ## কেন গুরুত্বপূর্ণ
@@ -48,15 +48,15 @@ Subjectivity high-এর মানে একই chart-এ দুজন আলা
 
 পরীক্ষা: chart-এর ডান অংশ ঢেকে দিন, শুধু বাঁ দিকের তথ্যে সিদ্ধান্ত লিখুন, তারপর ঢাকনা সরান।
 
-### বাস্তব ঝুঁকি
+### বাস্তব risk
 
-| ঝুঁকি             | কেন                                               | কী করবেন                                                                                                         |
+| Risk             | কেন                                               | কী করবেন                                                                                                         |
 | :---------------- | :------------------------------------------------ | :--------------------------------------------------------------------------------------------------------------- |
 | Subjectivity      | Swing, OB, CHoCH-এর সংজ্ঞা শিক্ষকভেদে আলাদা       | নিজের লিখিত নিয়ম, একটি সংস্করণ                                                                                  |
 | News              | Kill zone-এ অনেক news আসে, price লাফায়             | News-এর সময় এড়ান বা stop বাড়ান                                                                                |
 | Spread ও slippage | Window-এর শুরুতে spread বাড়ে, limit order-এ ফাঁক | Entry cost হিসাবে ধরুন ([Slippage](/bn/learn/10-trade-management-execution/04-slippage-requote-spread-widening)) |
-| Stop-এর আকার      | OB-র পুরো পরিসর ধরলে ঝুঁকি বড়                    | Lot size stop দেখে ঠিক করুন                                                                                      |
-| Overtrading       | প্রতিদিন model খোঁজা                              | সংকেত না এলে না ঢোকা                                                                                             |
+| Stop-এর আকার      | OB-র পুরো পরিসর ধরলে risk বড়                    | Lot size stop দেখে ঠিক করুন                                                                                      |
+| Overtrading       | প্রতিদিন model খোঁজা                              | signal না এলে না ঢোকা                                                                                             |
 
 ## কীভাবে পরীক্ষা করবেন
 
@@ -91,7 +91,7 @@ Expectancy, সর্বোচ্চ টানা ক্ষতি। নিয�
 আরও বিস্তারিত: [How to Backtest](/bn/learn/15-backtesting-journal/01-how-to-backtest)।
 
 <Callout type="warning">
-  ৫০টি trade-ও কম নমুনা; ভালো ফলও ভাগ্যে হতে পারে। ফল ভালো দেখালেও ঝুঁকি কমিয়ে
+  ৫০টি trade-ও কম নমুনা; ভালো ফলও ভাগ্যে হতে পারে। ফল ভালো দেখালেও risk কমিয়ে
   ছোট আকারে শুরু করুন।
 </Callout>
 
@@ -99,7 +99,7 @@ Expectancy, সর্বোচ্চ টানা ক্ষতি। নিয�
 
 - নিজের নিয়মে ৫০টি trade-এ expectancy ঋণাত্মক।
 - নিয়ম ভাঙা trade-এ বারবার মন টানে।
-- সংকেত চিনতে প্রতিবার ভিন্ন সিদ্ধান্ত আসে (নিয়ম যথেষ্ট স্পষ্ট নয়)।
+- Signal চিনতে প্রতিবার ভিন্ন সিদ্ধান্ত আসে (নিয়ম যথেষ্ট স্পষ্ট নয়)।
 
 ছেড়ে দেওয়া ব্যর্থতা নয়; এটি তথ্যের ভিত্তিতে সিদ্ধান্ত। অন্য পদ্ধতি: [Methodology তুলনা](/bn/learn/16-trading-methodologies/00-overview)।
 
@@ -118,7 +118,7 @@ Expectancy, সর্বোচ্চ টানা ক্ষতি। নিয�
 
 - SMC/ICT model-এর স্বাধীন, যাচাইকৃত প্রমাণ আমাদের জানা নেই; প্রমাণিত নয়, অপ্রমাণিতও নয়।
 - Hindsight bias প্রবল: ডান দিক ঢেকে পরীক্ষা করুন।
-- News, spread, subjectivity ও stop-এর আকার বাস্তব ঝুঁকি।
+- News, spread, subjectivity ও stop-এর আকার বাস্তব risk।
 - নিজের লিখিত নিয়মে অন্তত ৫০টি trade, খরচসহ, জয়-পরাজয় দুটোই।
 - ছোট আকারে, demo-তে আগে।
 
@@ -132,7 +132,7 @@ Expectancy, সর্বোচ্চ টানা ক্ষতি। নিয�
 
 1. SMC/ICT model-এর প্রমাণের অবস্থা কী?
 2. Hindsight bias কী, আর কীভাবে এড়ানো যায়?
-3. Kill zone-এ news কেন ঝুঁকি?
+3. Kill zone-এ news কেন risk?
 4. কখন model ছেড়ে দেওয়া ঠিক?
 
 <details>

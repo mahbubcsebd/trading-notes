@@ -1,6 +1,6 @@
 ---
 title: "Entry, Exit ও Risk Rules: এক পাতায় সংখ্যা সহ নিয়ম"
-description: "Entry, stop, target ও ঝুঁকির নিয়ম কীভাবে মাপার মতো করে লিখবেন, আর একটি নিয়ম বাদ পড়লে কী হয় — দুটি chart সহ।"
+description: "Entry, stop, target ও risk-এর নিয়ম কীভাবে মাপার মতো করে লিখবেন, আর একটি নিয়ম বাদ পড়লে কী হয় — দুটি chart সহ।"
 level: beginner
 tags: [trading-plan, entry-rules, exit-rules, risk-rules, system]
 instruments: [EURUSD]
@@ -27,7 +27,7 @@ updated: 2026-11-05
 
 - **অস্পষ্ট নিয়ম ভাঙা সহজ।** "প্রায় মিলেছে" বলে ঢুকে পড়া সহজ হয়।
 - **ফল তুলনা করা যায়।** একই নিয়মে নেওয়া trade-গুলোই [expectancy](/bn/learn/08-risk-management/07-expectancy) মাপার উপযুক্ত।
-- **ঝুঁকি আগে ঠিক থাকে।** Stop বসানোর পর lot ঠিক করলে লোকসান পরিকল্পিত থাকে।
+- **Risk আগে ঠিক থাকে।** Stop বসানোর পর lot ঠিক করলে loss পরিকল্পিত থাকে।
 
 পূর্বশর্ত: [Trading Plan Template](/bn/learn/14-trading-plan-system/01-trading-plan-template) এবং [Stop Loss Placement](/bn/learn/10-trade-management-execution/01-stop-loss-placement)।
 
@@ -39,7 +39,7 @@ updated: 2026-11-05
 | :----- | :---------------------- | :---------------------------------------------------------------------- |
 | Entry  | সব শর্ত মিলেছে?         | H1 close resistance-এর ওপরে; price retest করেছে; bullish rejection candle |
 | Exit   | কোথায় ভুল, কোথায় লাভ? | Stop retest low-এর 5 pip নিচে; target 2R; target-এর আগে stop সরানো নয়  |
-| Risk   | কত ঝুঁকি?               | Account-এর 1%; lot = ঝুঁকির টাকা ÷ stop pip মূল্য                       |
+| Risk   | কত risk?               | Account-এর 1%; lot = risk-এর টাকা ÷ stop pip মূল্য                       |
 
 নিয়ম লেখার পরীক্ষা: **অন্য কেউ আপনার chart দেখে "হ্যাঁ" বা "না" বলতে পারবে কি?** পারলে নিয়ম ভালো।
 
@@ -71,7 +71,7 @@ Fixed R (যেমন 2R) বা পরবর্তী level। [Risk Reward](/b
 
 ### ধাপ ৪: Lot-এর সূত্র
 
-ঝুঁকির টাকা ÷ (stop pip × pip মূল্য)। [Position Sizing](/bn/learn/08-risk-management/02-position-sizing) থেকে।
+Risk-এর টাকা ÷ (stop pip × pip মূল্য)। [Position Sizing](/bn/learn/08-risk-management/02-position-sizing) থেকে।
 
 ### ধাপ ৫: নিষিদ্ধ কাজ
 

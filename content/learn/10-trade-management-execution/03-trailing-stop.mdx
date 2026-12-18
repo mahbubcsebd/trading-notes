@@ -1,5 +1,5 @@
 ---
-title: "Trailing Stop: চলমান লাভ রক্ষার নিয়ম"
+title: "Trailing Stop: চলমান profit রক্ষার নিয়ম"
 description: "Trailing stop কী, structure ও ATR দিয়ে কীভাবে সরাবেন, কেন খুব কাছের trail আগেই বের করে দেয় — একই trade-এর দুই ধরনের chart সহ।"
 level: intermediate
 tags: [trailing-stop, trade-management, structure, atr, exit]
@@ -16,9 +16,9 @@ sources:
 updated: 2026-11-05
 ---
 
-# Trailing Stop: চলমান লাভ রক্ষার নিয়ম
+# Trailing Stop: চলমান profit রক্ষার নিয়ম
 
-Trade ভালো চলছে, লাভ বাড়ছে। এখন দুটি ভয়: আগে বেরিয়ে বড় চাল হারানো, অথবা বেশি অপেক্ষায় লাভ ফেরত দেওয়া। Trailing stop এই দুইয়ের মাঝের রাস্তা।
+Trade ভালো চলছে, profit বাড়ছে। এখন দুটি ভয়: আগে বেরিয়ে বড় চাল হারানো, অথবা বেশি অপেক্ষায় profit ফেরত দেওয়া। Trailing stop এই দুইয়ের মাঝের রাস্তা।
 
 ## এই লেখা পড়ে আপনি যা পারবেন
 
@@ -28,9 +28,9 @@ Trade ভালো চলছে, লাভ বাড়ছে। এখন দ�
 
 ## কেন এটি জরুরি
 
-- **লাভ রক্ষা ও চাল চালানো একসঙ্গে।** Stop ওপরে ওঠে, trade চলতে থাকে।
+- **Profit রক্ষা ও চাল চালানো একসঙ্গে।** Stop ওপরে ওঠে, trade চলতে থাকে।
 - **আগে লেখা নিয়ম আবেগ কমায়।** "এবার বের হই" ভাবনা নিয়মে বদলে যায়।
-- **ভুল trail price খরচ করে।** খুব কাছে হলে চাল ছাড়েন, খুব দূরে হলে লাভ ফেরত দেন।
+- **ভুল trail price খরচ করে।** খুব কাছে হলে চাল ছাড়েন, খুব দূরে হলে profit ফেরত দেন।
 
 পূর্বশর্ত: [Take Profit ও Partial Close](/bn/learn/10-trade-management-execution/02-take-profit-partial-close) এবং [ATR](/bn/learn/07-technical-indicators/04-atr-stop-size)।
 
@@ -43,7 +43,7 @@ Trade ভালো চলছে, লাভ বাড়ছে। এখন দ�
 | পদ্ধতি          | কীভাবে সরে                        | সুবিধা                  |
 | :-------------- | :-------------------------------- | :---------------------- |
 | Structure trail | প্রতিটি নতুন higher low-এর নিচে   | চালের গঠন মেনে চলে      |
-| ATR trail       | সর্বোচ্চ price-এর নিচে ATR-এর গুণিতক | Market-এর গতির সঙ্গে মেলে |
+| ATR trail       | সর্বোচ্চ price-এর নিচে ATR-এর গুণিতক | Market-এর momentum-এর সঙ্গে মেলে |
 | Moving average  | MA-এর নিচে close হলে              | সহজ, trend-ভিত্তিক      |
 
 ## Chart-এ কেমন দেখায়
@@ -84,8 +84,8 @@ Stop শুধু লাভের দিকে সরে। Price নামল�
 
 ## উদাহরণ ১: যখন কাজ করে (কাল্পনিক)
 
-- **আগে থেকে ঠিক:** ঝুঁকি 1%, শুরুর stop 30 pip।
-- **ফল:** দুটি higher low-এর নিচে stop উঠেছে। Price উঁচুতে গিয়ে নেমে stop ছুঁয়েছে, প্রায় 64 pip (2R-এর বেশি) লাভ।
+- **আগে থেকে ঠিক:** risk 1%, শুরুর stop 30 pip।
+- **ফল:** দুটি higher low-এর নিচে stop উঠেছে। Price উঁচুতে গিয়ে নেমে stop ছুঁয়েছে, প্রায় 64 pip (2R-এর বেশি) profit।
 - **শিক্ষা:** Structure trail স্বাভাবিক pullback সহ্য করেছে, আসল ভাঙনে বের করেছে।
 
 (কাল্পনিক শিক্ষামূলক উদাহরণ। এটি real trade নয়।)
@@ -99,7 +99,7 @@ Stop শুধু লাভের দিকে সরে। Price নামল�
 />
 
 - **কী দেখা যাচ্ছিল:** একই চাল, একই entry।
-- **ফল:** ছোট pullback-এ কাছের trail লেগে exit, লাভ প্রায় 44 pip।
+- **ফল:** ছোট pullback-এ কাছের trail লেগে exit, profit প্রায় 44 pip।
 - **কেন ব্যর্থ:** Trail স্বাভাবিক pullback-এর চেয়ে সংকীর্ণ ছিল।
 - **শিক্ষা:** লাভ নিরাপদ, কিন্তু চালের বড় অংশ হাতছাড়া।
 
@@ -131,7 +131,7 @@ Stop শুধু লাভের দিকে সরে। Price নামল�
 - **Range market-এ:** trend নেই, trail বারবার কাটে।
 - **দ্রুত চালে gap হলে:** stop-এর price-এ fill না-ও হতে পারে ([Slippage](/bn/learn/10-trade-management-execution/04-slippage-requote-spread-widening))।
 - **খুব সংক্ষিপ্ত trail হলে:** শুধু noise-এ বের হন।
-- **Trend শেষ হলে:** লাভ ফেরত যায়, তাই target-ও রাখুন।
+- **Trend শেষ হলে:** profit ফেরত যায়, তাই target-ও রাখুন।
 
 ## সারসংক্ষেপ
 
@@ -139,7 +139,7 @@ Stop শুধু লাভের দিকে সরে। Price নামল�
 
 - Trailing stop লাভের দিকে সরে, কখনো পিছনে নয়।
 - Structure বা ATR দিয়ে trail করুন, প্রতি candle-এর নিচে নয়।
-- খুব কাছের trail চাল ছাড়ায়, খুব দূরের লাভ ফেরত দেয়।
+- খুব কাছের trail চাল ছাড়ায়, খুব দূরের profit ফেরত দেয়।
 - Trail-এর নিয়ম trade-এর আগে লিখুন।
 
 </KeyTakeaways>

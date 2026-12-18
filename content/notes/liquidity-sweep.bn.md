@@ -11,7 +11,7 @@ summary: Stop order কোথায় জমে, sweep দেখতে কে�
 
 ## Sweep দেখতে কেমন
 
-Price level পেরিয়ে spike করে, stop-গুলো trigger করে, তারপর আবার range-এর ভেতরে close করে। Wick-ই আসল সংকেত।
+Price level পেরিয়ে spike করে, stop-গুলো trigger করে, তারপর আবার range-এর ভেতরে close করে। Wick-ই আসল signal।
 
 > **মূল কথা:** Sweep নিজে কোনো signal নয়। এটা মনোযোগ দেওয়া শুরু করার একটা কারণ। তারপরও আমার পক্ষে structure shift হওয়া দরকার।
 

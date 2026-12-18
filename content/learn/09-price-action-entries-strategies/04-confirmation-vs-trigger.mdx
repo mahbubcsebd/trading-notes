@@ -24,19 +24,19 @@ Price আপনার demand zone-এ পৌঁছেছে। আপনি buy 
 
 - Setup, confirmation ও trigger **আলাদা করতে পারবেন**।
 - Confirmation candle চিনে trigger-এর **Price নির্ধারণ করতে পারবেন**।
-- Zone ছোঁয়ামাত্র entry-র **ঝুঁকি বুঝিয়ে বলতে পারবেন**।
+- Zone ছোঁয়ামাত্র entry-র **risk বুঝিয়ে বলতে পারবেন**।
 
 ## কেন এটি জরুরি
 
 - **Zone শুধু আগ্রহের এলাকা।** Price সেখানে ঘুরতেও পারে, ভেদও করতে পারে।
-- **অপেক্ষা ঝুঁকি কমায়, লাভ বেশি কমায় না।** কিছুটা দেরিতে ঢুকলেও stop-এ ক্ষতির সম্ভাবনা কমে।
+- **অপেক্ষা risk কমায়, profit বেশি কমায় না।** কিছুটা দেরিতে ঢুকলেও stop-এ ক্ষতির সম্ভাবনা কমে।
 - **Trigger নিয়ম হলে সিদ্ধান্ত যান্ত্রিক হয়।** তখন আবেগ কম কাজ করে।
 
 পূর্বশর্ত: [Candle Context](/bn/learn/04-candlesticks/05-candle-context) এবং [Support ও Resistance](/bn/learn/05-support-resistance/01-levels-vs-zones)।
 
 ## Setup, Confirmation, Trigger কী
 
-**Setup হলো যেখানে price পৌঁছেছে (জায়গা)। Confirmation হলো সেখানে price ঘুরছে এমন প্রমাণ (candle, rejection)। Trigger হলো ঢোকার নির্দিষ্ট শর্ত (যেমন confirmation candle-এর high ভাঙা)।**
+**Setup হলো যেখানে price পৌঁছেছে (জায়গা)। Confirmation হলো সেখানে price ঘুরছে এমন প্রমাণ (candle, rejection)। Trigger হলো ঢোকার নির্দিষ্ট শর্ত (যেমন confirmation candle-এর high break)।**
 
 ভাবুন ট্রাফিক signal। Signal-এর কাছে পৌঁছানো (setup), হলুদ বাতি (confirmation), সবুজ বাতি (trigger)। হলুদ দেখেই গাড়ি ছুটিয়ে দেবেন না।
 
@@ -84,7 +84,7 @@ Zone ও confirmation candle-এর low-এর নিচে। ratio মাপ�
 
 ## উদাহরণ ১: যখন কাজ করে (কাল্পনিক)
 
-- **আগে থেকে ঠিক:** ঝুঁকি 1%, stop 42 pip, target 84 pip (1:2)।
+- **আগে থেকে ঠিক:** risk 1%, stop 42 pip, target 84 pip (1:2)।
 - **ফল:** Confirmation-এর পর trigger আসে, price target পর্যন্ত গেছে।
 - **শিক্ষা:** তিনটি প্রশ্নের (কোথায়, কী, কখন) উত্তর পাওয়ার পরই entry।
 
@@ -110,7 +110,7 @@ Zone ও confirmation candle-এর low-এর নিচে। ratio মাপ�
 | ভুল                             | কেন হয়                | কী করবেন                            |
 | :------------------------------ | :--------------------- | :---------------------------------- |
 | শুধু touch-এ ঢোকা               | ভালো price-এর লোভ         | confirmation-এর অপেক্ষা             |
-| Confirmation-কেই trigger ভাবা   | candle সুন্দর দেখায়   | trigger আলাদা শর্ত, high ভাঙা       |
+| Confirmation-কেই trigger ভাবা   | candle সুন্দর দেখায়   | trigger আলাদা শর্ত, high break       |
 | Trigger price ঠিক না করা          | অস্পষ্ট নিয়ম          | আগে লিখে রাখুন                      |
 | ভুয়া confirmation-এ জোর দেওয়া | সব candle মনে হয় ভালো | context (zone, trend) মিলিয়ে দেখুন |
 
@@ -122,7 +122,7 @@ Zone ও confirmation candle-এর low-এর নিচে। ratio মাপ�
 </Callout>
 
 <Callout type="note">
-  Trigger-এর অপেক্ষা মানে কিছুটা খারাপ price-এ ঢোকা। বদলে ঝুঁকি কমে। এই লেনদেন
+  Trigger-এর অপেক্ষা মানে কিছুটা খারাপ price-এ ঢোকা। বদলে risk কমে। এই লেনদেন
   সচেতনভাবে মেনে নিন।
 </Callout>
 
@@ -139,7 +139,7 @@ Zone ও confirmation candle-এর low-এর নিচে। ratio মাপ�
 
 - Setup (কোথায়), confirmation (কী), trigger (কখন): তিনটিই আলাদা।
 - Zone ছোঁয়া entry-র কারণ নয়, শুধু আগ্রহের এলাকা।
-- Trigger আগে লিখে রাখুন, যেমন confirmation candle-এর high ভাঙা।
+- Trigger আগে লিখে রাখুন, যেমন confirmation candle-এর high break।
 - Trigger না এলে trade বাতিল।
 
 </KeyTakeaways>
@@ -151,7 +151,7 @@ Zone ও confirmation candle-এর low-এর নিচে। ratio মাপ�
 ## কুইজ
 
 1. Setup, confirmation ও trigger-এর তফাত কী?
-2. Zone ছুঁতেই entry-তে কী ঝুঁকি?
+2. Zone ছুঁতেই entry-তে কী risk?
 3. Trigger না এলে কী করবেন?
 4. Confirmation-এর অপেক্ষায় কী ছাড়তে হয়?
 
@@ -164,7 +164,7 @@ Zone ও confirmation candle-এর low-এর নিচে। ratio মাপ�
 
 **৩.** Trade বাতিল করুন।
 
-**৪.** কিছুটা ভালো price। বদলে ঝুঁকি কমে।
+**৪.** কিছুটা ভালো price। বদলে risk কমে।
 
 </details>
 

@@ -1,6 +1,6 @@
 ---
 title: "Order Types: Market, Limit, Stop ও সুরক্ষা-order"
-description: "Market, buy/sell limit, buy/sell stop, stop loss, take profit ও trailing stop কখন কোনটি, কীভাবে কাজ করে, আর limit ও stop order-এর সুবিধা-ঝুঁকি — দুটি chart সহ।"
+description: "Market, buy/sell limit, buy/sell stop, stop loss, take profit ও trailing stop কখন কোনটি, কীভাবে কাজ করে, আর limit ও stop order-এর সুবিধা-risk — দুটি chart সহ।"
 level: beginner
 tags:
   [order-types, market-order, limit-order, stop-order, stop-loss, take-profit]
@@ -16,7 +16,7 @@ updated: 2026-11-05
 
 # Order Types: Market, Limit, Stop ও সুরক্ষা-order
 
-রেস্টুরেন্টে আপনি বলতে পারেন "যা আছে এখনই দিন" (market), বা "Price এত হলে দেবেন" (limit)। Trading-এ order-এর ধরনও তাই ঠিক করে আপনি কখন, কোন price-এ ঢুকবেন। ভুল ধরন বাছলে দিক ঠিক থাকলেও লাভ হারাবেন।
+রেস্টুরেন্টে আপনি বলতে পারেন "যা আছে এখনই দিন" (market), বা "Price এত হলে দেবেন" (limit)। Trading-এ order-এর ধরনও তাই ঠিক করে আপনি কখন, কোন price-এ ঢুকবেন। ভুল ধরন বাছলে দিক ঠিক থাকলেও profit হারাবেন।
 
 ## এই লেখা পড়ে আপনি যা পারবেন
 
@@ -28,7 +28,7 @@ updated: 2026-11-05
 ## কেন এটি জরুরি
 
 - **Entry-র price ফল বদলায়।** [Slippage](/bn/learn/10-trade-management-execution/04-slippage-requote-spread-widening) ও R:R সবই এর ওপর।
-- **Stop ছাড়া trade বিপজ্জনক।** [Stop](/bn/learn/10-trade-management-execution/01-stop-loss-placement) ভুল জায়গা মানেই ঝুঁকির হিসাব বিগড়ে যাওয়া।
+- **Stop ছাড়া trade বিপজ্জনক।** [Stop](/bn/learn/10-trade-management-execution/01-stop-loss-placement) ভুল জায়গা মানেই risk-এর হিসাব বিগড়ে যাওয়া।
 - **Platform-এ ভুল বোতাম** আসল ক্ষতি ডেকে আনে।
 
 পূর্বশর্ত: [MT5 ও TradingView Setup](/bn/learn/02-broker-platform-setup/03-mt5-ar-tradingview-setup)।
@@ -40,13 +40,13 @@ updated: 2026-11-05
 | Order      | কখন কার্যকর                      | Price-এর সাপেক্ষে অবস্থান |
 | :--------- | :------------------------------- | :--------------------- |
 | Market     | এখনই, বর্তমান price-এ               | —                      |
-| Buy limit  | Price নেমে নির্দিষ্ট স্তরে পৌঁছালে | বর্তমান price-এর **নিচে** |
-| Sell limit | Price উঠে নির্দিষ্ট স্তরে পৌঁছালে  | বর্তমান price-এর **ওপরে** |
-| Buy stop   | Price উঠে নির্দিষ্ট স্তর ছাড়ালে   | বর্তমান price-এর **ওপরে** |
-| Sell stop  | Price নেমে নির্দিষ্ট স্তর ছাড়ালে  | বর্তমান price-এর **নিচে** |
+| Buy limit  | Price নেমে নির্দিষ্ট level-এ পৌঁছালে | বর্তমান price-এর **নিচে** |
+| Sell limit | Price উঠে নির্দিষ্ট level-এ পৌঁছালে  | বর্তমান price-এর **ওপরে** |
+| Buy stop   | Price উঠে নির্দিষ্ট level ছাড়ালে   | বর্তমান price-এর **ওপরে** |
+| Sell stop  | Price নেমে নির্দিষ্ট level ছাড়ালে  | বর্তমান price-এর **নিচে** |
 | Stop-limit | Stop ছুঁলে limit order সক্রিয়   | platform-ভেদে ভিন্ন    |
 
-**সংক্ষেপে:** Limit = ভালো price-এ কেনা/বেচা (price-এর বিপরীতে অপেক্ষা)। Stop = price একটি স্তর ছুঁলে গতির সঙ্গে ঢোকা।
+**সংক্ষেপে:** Limit = ভালো price-এ কেনা/বেচা (price-এর বিপরীতে অপেক্ষা)। Stop = price একটি level ছুঁলে momentum-এর সঙ্গে ঢোকা।
 
 **সুরক্ষা-order:**
 
@@ -132,13 +132,13 @@ Order fill হওয়ার পরের নিয়ম আগে লেখ�
 </Callout>
 
 <Callout type="note">
-  Limit order-এ price আপনার স্তরে ঠিক পৌঁছে ফিরে গেলেও fill না-ও হতে পারে (queue ও
+  Limit order-এ price আপনার level-এ ঠিক পৌঁছে ফিরে গেলেও fill না-ও হতে পারে (queue ও
   spread-এর কারণে)। Fill-এর নিশ্চয়তা নেই।
 </Callout>
 
 ## কখন এটা কাজ করে না
 
-- **অতি-দ্রুত market-এ:** Stop order আপনার স্তর থেকে দূরে fill হতে পারে (slippage)।
+- **অতি-দ্রুত market-এ:** Stop order আপনার level থেকে দূরে fill হতে পারে (slippage)।
 - **Platform-ভেদে ভিন্ন সংজ্ঞা:** Stop-limit ও অন্যান্য ধরন platform অনুযায়ী আলাদা; নিজের platform-এর সহায়তা পড়ুন।
 - **সব broker সব order দেয় না:** বিশেষত OCO ও কিছু শর্তসাপেক্ষ order।
 
@@ -146,7 +146,7 @@ Order fill হওয়ার পরের নিয়ম আগে লেখ�
 
 <KeyTakeaways>
 
-- Market = এখনই; limit = ভালো price-এ অপেক্ষা; stop = স্তর ছুঁলে ঢোকা।
+- Market = এখনই; limit = ভালো price-এ অপেক্ষা; stop = level ছুঁলে ঢোকা।
 - Buy limit price-এর নিচে, buy stop ওপরে।
 - Stop loss ও take profit order-এর সঙ্গেই।
 - Limit-এ fill নিশ্চিত নয়; stop-এ ভুয়া breakout সম্ভব।
@@ -169,7 +169,7 @@ Demo-তে একটি buy limit ও একটি buy stop বসান (price
 
 **১.** নিচে।
 
-**২.** কারণ এটি price স্তর ছুঁলেই ট্রিগার হয়, ভাঙন টিকবে কি না দেখে না।
+**২.** কারণ এটি price level ছুঁলেই ট্রিগার হয়, ভাঙন টিকবে কি না দেখে না।
 
 **৩.** Price না এলে fill হয় না।
 

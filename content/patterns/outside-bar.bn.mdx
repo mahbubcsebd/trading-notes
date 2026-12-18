@@ -132,9 +132,9 @@ Support-এ একটি bullish outside bar-এর একটি প্রচল
 
 1. **প্রথমে নিচে।** Price আগের low আর support-এর নিচে নামে। সেখানকার sell stop কাটে, breakout seller-রা ঢোকে।
 2. **তারপর বড় buyers।** নিচের liquidity-তে buy order fill হয়, price জোরে ঘোরে।
-3. **আগের high-ও ভাঙে, close প্রায় high-এ।** নিচে যারা sell করেছিল, তারা লোকসানে; আগের high-এর উপরের buy stop-ও কাটে।
+3. **আগের high-ও ভাঙে, close প্রায় high-এ।** নিচে যারা sell করেছিল, তারা loss-এ; আগের high-এর উপরের buy stop-ও কাটে।
 
-ফল: sellers-এর ফাঁদ, আর buyers পুরো candle জিতেছে। কিন্তু close মাঝখানে হলে গল্পটা আলাদা: দুই দিকই কাটা গেছে, কেউ শেষ কথা বলেনি।
+ফল: sellers-এর trap, আর buyers পুরো candle জিতেছে। কিন্তু close মাঝখানে হলে গল্পটা আলাদা: দুই দিকই কাটা গেছে, কেউ শেষ কথা বলেনি।
 
 <Callout type="note">
   এটি একটি প্রচলিত ব্যাখ্যা, প্রমাণিত ঘটনা নয়। Chart দেখে কার stop কাটল বা কে
@@ -145,7 +145,7 @@ Support-এ একটি bullish outside bar-এর একটি প্রচল
 
 <Compare
   leftLabel="যেখানে outside bar-এর ওজন বেশি"
-  rightLabel="যেখানে outside bar প্রায়ই ফাঁদ"
+  rightLabel="যেখানে outside bar প্রায়ই trap"
   left="- চিহ্নিত support বা resistance-এ, এক প্রান্তে sweep
 - Close উল্টো প্রান্তের এক-চতুর্থাংশে
 - Body-ও আগের body ঢাকলে (engulfing-ও)
@@ -186,7 +186,7 @@ Outside bar-এর বিপরীত প্রান্তের বাইর�
 
 ### ধাপ ৬: Size ও target
 
-বড় range মানে ছোট size: [position size](/bn/learn/08-risk-management/02-position-sizing) entry থেকে stop-এর দূরত্ব দিয়ে, ঝুঁকি ১%-এর বেশি নয়। Target পরের level-এর আগে; [risk reward](/bn/learn/08-risk-management/03-risk-reward) অন্তত 1:1.5।
+বড় range মানে ছোট size: [position size](/bn/learn/08-risk-management/02-position-sizing) entry থেকে stop-এর দূরত্ব দিয়ে, risk ১%-এর বেশি নয়। Target পরের level-এর আগে; [risk reward](/bn/learn/08-risk-management/03-risk-reward) অন্তত 1:1.5।
 
 ### ধাপ ৭: পরিচালনা
 
@@ -219,7 +219,7 @@ Price আবার outside bar-এর মাঝের নিচে টানা 
 
 - **কী দেখা যাচ্ছিল:** ৪ নম্বর candle 151.606-এ support চিহ্নিত করেছে। ৫-৯ নম্বর প্রায় 152.64 পর্যন্ত ওঠে, ১০-১৪ নম্বর আবার নামে।
 - **Outside bar:** ১৪ নম্বর ছোট bearish (151.726 থেকে 151.666)। ১৫ নম্বর 151.506 পর্যন্ত নেমে support আর আগের low-এর নিচে যায়, তারপর 151.786-এ আগের high পার হয়, 151.766-এ close: range-এর উপরের প্রায় 7%-এর মধ্যে।
-- **সিদ্ধান্ত:** Buy stop 151.806। Stop 151.466 (outside bar low-এর 4 pip নিচে), ঝুঁকি 34 pip। Target 152.486 (2R); swing high পর্যন্ত জায়গা প্রায় 2.4R।
+- **সিদ্ধান্ত:** Buy stop 151.806। Stop 151.466 (outside bar low-এর 4 pip নিচে), risk 34 pip। Target 152.486 (2R); swing high পর্যন্ত জায়গা প্রায় 2.4R।
 - **ফল:** ১৬ নম্বর high ভেঙে order fill করে। ২২ নম্বর candle target ছোঁয়।
 - **শিক্ষা:** Level sweep, উল্টো প্রান্তে close, আর সামনে খোলা জায়গা।
 
@@ -233,7 +233,7 @@ Price আবার outside bar-এর মাঝের নিচে টানা 
 
 (কাল্পনিক শিক্ষামূলক উদাহরণ। এটি real trade নয়। সব outside bar জেতে না, আর কোনো ফল গ্যারান্টি নয়।)
 
-## উদাহরণ ২: যখন ফাঁদ হয় (কাল্পনিক)
+## উদাহরণ ২: যখন trap হয় (কাল্পনিক)
 
 <Chart
   id="outside-bar-fail-01"
@@ -243,11 +243,11 @@ Price আবার outside bar-এর মাঝের নিচে টানা 
 
 - **কী দেখা যাচ্ছিল:** ০-৭ নম্বর candle প্রায় 1.0764 থেকে 1.0853-এর চওড়া range-এ দুই দিকে বড় বড় ওঠানামা করেছে। কোনো trend নেই।
 - **Outside bar:** ৯ নম্বর ৮ নম্বরের পুরো range ঢাকে: high 1.0845, low 1.0749। কিন্তু close 1.0799, range-এর ঠিক মাঝখানে (প্রায় 52%)।
-- **ভুল সিদ্ধান্ত:** "বড় outside bar, শক্তি দেখাচ্ছে।" Buy stop 1.0848, stop 1.0743, ঝুঁকি 105 pip।
+- **ভুল সিদ্ধান্ত:** "বড় outside bar, শক্তি দেখাচ্ছে।" Buy stop 1.0848, stop 1.0743, risk 105 pip।
 - **কী হলো:** ১০ নম্বর 1.0856 পর্যন্ত spike দিয়ে order fill করে, আবার মাঝখানে close করে। ১১-১২ নম্বর নেমে outside bar-এর low আর stop ভাঙে।
 - **কেন ব্যর্থ:** Close মাঝখানে, কোনো level নেই, আর market দুই দিকে ঝড় তুলছিল। Checklist-এর প্রথম আর তৃতীয় ঘরে trade বাদ পড়ত।
 
-**শিক্ষা:** মাঝখানে close করা outside bar দুই দিকের volatility দেখায়, বিজয়ী নয়। Stop আগে বসানো ছিল বলে লোকসান 1R-এ আটকেছে।
+**শিক্ষা:** মাঝখানে close করা outside bar দুই দিকের volatility দেখায়, বিজয়ী নয়। Stop আগে বসানো ছিল বলে loss 1R-এ আটকেছে।
 
 ## সাধারণ ভুল
 

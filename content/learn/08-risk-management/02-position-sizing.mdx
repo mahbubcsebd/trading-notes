@@ -1,6 +1,6 @@
 ---
 title: "Position Sizing: Stop দেখে সঠিক lot size বের করুন"
-description: "Position sizing সূত্র, 40 pip stop-এ কত lot, কেন স্থির lot বিপজ্জনক এবং ঝুঁকি স্থির রেখে size বদলানোর ধাপ — chart ও হিসাব সহ।"
+description: "Position sizing সূত্র, 40 pip stop-এ কত lot, কেন স্থির lot বিপজ্জনক এবং risk স্থির রেখে size বদলানোর ধাপ — chart ও হিসাব সহ।"
 level: beginner
 tags: [risk-management, position-sizing, lot-size, stop-loss]
 instruments: [EURUSD]
@@ -18,7 +18,7 @@ updated: 2026-11-05
 
 # Position Sizing: Stop দেখে সঠিক lot size বের করুন
 
-একই stop, একই বিশ্লেষণ। এক দিন লোকসান হলো 100, আরেক দিন 400। পার্থক্য stop-এ ছিল না, ছিল lot-এ। Lot size-ই ঠিক করে একটি হার আপনাকে কতটা কাঁদাবে।
+একই stop, একই বিশ্লেষণ। এক দিন loss হলো 100, আরেক দিন 400। পার্থক্য stop-এ ছিল না, ছিল lot-এ। Lot size-ই ঠিক করে একটি হার আপনাকে কতটা কাঁদাবে।
 
 ## এই লেখা পড়ে আপনি যা পারবেন
 
@@ -29,21 +29,21 @@ updated: 2026-11-05
 
 ## কেন এটি জরুরি
 
-- **Stop আর ঝুঁকি দুটি আলাদা বিষয়।** Stop বলে price কোথায় ভুল প্রমাণিত হবে, lot বলে তখন কত টাকা যাবে।
-- **স্থির lot লুকানো ঝুঁকি।** 20 pip stop-এ যে lot নিরাপদ, 60 pip stop-এ তা তিনগুণ ঝুঁকি।
+- **Stop আর risk দুটি আলাদা বিষয়।** Stop বলে price কোথায় ভুল প্রমাণিত হবে, lot বলে তখন কত টাকা যাবে।
+- **স্থির lot লুকানো risk।** 20 pip stop-এ যে lot নিরাপদ, 60 pip stop-এ তা তিনগুণ risk।
 - **এটি গণিত, অনুভূতি নয়।** একবার সূত্র শিখলে আন্দাজের দরকার নেই।
 
 পূর্বশর্ত: [Risk per Trade](/bn/learn/08-risk-management/01-risk-per-trade) এবং [Pip ও Lot](/bn/learn/01-foundations/03-pips-lots-leverage-margin)।
 
 ## Position Sizing কী
 
-**Position sizing হলো ঠিক করা, নির্দিষ্ট stop দূরত্বে আপনার ঝুঁকির সীমা না ছাড়িয়ে কত lot নেওয়া যায়।**
+**Position sizing হলো ঠিক করা, নির্দিষ্ট stop দূরত্বে আপনার risk-এর সীমা না ছাড়িয়ে কত lot নেওয়া যায়।**
 
 ভাবুন সিঁড়ি দিয়ে বোঝা ওঠানো। পথ যত খাড়া (stop বড়), একবারে তত কম বোঝা নেবেন, যাতে পড়লেও আঘাত একই থাকে।
 
 সূত্র:
 
-**Lot = ঝুঁকির পরিমাণ ÷ (stop pip × প্রতি lot-এ pip মূল্য)**
+**Lot = risk-এর পরিমাণ ÷ (stop pip × প্রতি lot-এ pip মূল্য)**
 
 EURUSD-তে 1 standard lot-এ pip মূল্য আনুমানিক 10 (account মুদ্রা USD হলে)। অন্য pair বা metal-এ এটি আলাদা, তাই আপনার broker-এর calculator দেখে মিলিয়ে নিন।
 
@@ -52,7 +52,7 @@ EURUSD-তে 1 standard lot-এ pip মূল্য আনুমানিক 10
 <Chart
   id="size-wide-stop-01"
   height={440}
-  caption="EURUSD H4 (শিক্ষামূলক, কাল্পনিক উদাহরণ) — ৪২ নম্বর candle-এ buy 1.0890। Stop 40 pip নিচে (1.0850), target 80 pip ওপরে (1.0970)। Account 10,000, ঝুঁকি 1% = 100, তাই lot 0.25।"
+  caption="EURUSD H4 (শিক্ষামূলক, কাল্পনিক উদাহরণ) — ৪২ নম্বর candle-এ buy 1.0890। Stop 40 pip নিচে (1.0850), target 80 pip ওপরে (1.0970)। Account 10,000, risk 1% = 100, তাই lot 0.25।"
 />
 
 হিসাব: 100 ÷ (40 × 10) = 0.25 lot। Stop লাগলে ঠিক 100 যাবে। Target 80 pip দূরে হলে লাভ 200, অর্থাৎ 1:2। অনুপাত নিয়ে আলাদা পাঠ: [Risk:Reward](/bn/learn/08-risk-management/03-risk-reward)।
@@ -61,9 +61,9 @@ EURUSD-তে 1 standard lot-এ pip মূল্য আনুমানিক 10
 
 <Steps>
 
-### ধাপ ১: ঝুঁকির টাকা জানুন
+### ধাপ ১: risk-এর টাকা জানুন
 
-Account 10,000, ঝুঁকি 1% হলে 100।
+Account 10,000, risk 1% হলে 100।
 
 ### ধাপ ২: Stop pip-এ মাপুন
 
@@ -83,13 +83,13 @@ Standard lot-এ আনুমানিক 10 প্রতি pip। Mini lot (0.
 
 ### ধাপ ৬: ফল যাচাই করুন
 
-0.25 × 40 × 10 = 100। ঝুঁকি সীমার মধ্যে কি না মিলিয়ে নিন।
+0.25 × 40 × 10 = 100। Risk সীমার মধ্যে কি না মিলিয়ে নিন।
 
 </Steps>
 
 ## Stop বদলালে lot বদলায়
 
-| Stop (pip) | ঝুঁকি 100 রাখতে lot |
+| Stop (pip) | risk 100 রাখতে lot |
 | :--------- | :------------------ |
 | 20         | 0.50                |
 | 40         | 0.25                |
@@ -101,8 +101,8 @@ Standard lot-এ আনুমানিক 10 প্রতি pip। Mini lot (0.
 
 ওপরের chart:
 
-- **ঠিক করা:** ঝুঁকি 100, stop 40 pip, lot 0.25।
-- **ফল:** Price stop ছোঁয়নি, target 1.0970 ছুঁয়েছে। লাভ প্রায় 200।
+- **ঠিক করা:** risk 100, stop 40 pip, lot 0.25।
+- **ফল:** Price stop ছোঁয়নি, target 1.0970 ছুঁয়েছে। Profit প্রায় 200।
 - **শিক্ষা:** Stop যেখানে structure বলে সেখানেই ছিল, আর lot তা মেনে হিসাব হয়েছে।
 
 (কাল্পনিক শিক্ষামূলক উদাহরণ। এটি real trade নয়।)
@@ -114,10 +114,10 @@ Standard lot-এ আনুমানিক 10 প্রতি pip। Mini lot (0.
 <Chart
   id="size-fixed-lot-loss-01"
   height={440}
-  caption="EURUSD H4 (শিক্ষামূলক, কাল্পনিক উদাহরণ) — একই buy 1.0890, stop 1.0850, কিন্তু 1 lot। ৪৯ নম্বর candle-এ stop লাগে এবং লোকসান 400 (4%)।"
+  caption="EURUSD H4 (শিক্ষামূলক, কাল্পনিক উদাহরণ) — একই buy 1.0890, stop 1.0850, কিন্তু 1 lot। ৪৯ নম্বর candle-এ stop লাগে এবং loss 400 (4%)।"
 />
 
-- **কী দেখা যাচ্ছিল:** একই setup, একই stop। বিশ্লেষণ ঠিক হোক বা ভুল, stop লাগলে ঝুঁকি আলাদা।
+- **কী দেখা যাচ্ছিল:** একই setup, একই stop। বিশ্লেষণ ঠিক হোক বা ভুল, stop লাগলে risk আলাদা।
 - **ফল:** 40 pip × 10 × 1 = 400, অর্থাৎ 4%। পরিকল্পনার চারগুণ।
 - **কেন ভুল:** Lot stop-এর দূরত্ব না দেখে বসানো।
 - **শিক্ষা:** Stop-এর দূরত্ব যা-ই হোক, lot তার সঙ্গে মিলিয়ে বদলাতে হয়।
@@ -132,46 +132,46 @@ Standard lot-এ আনুমানিক 10 প্রতি pip। Mini lot (0.
 | Lot তুলে নেওয়া (round up) | ছোট পার্থক্য মনে হয়  | সব সময় নিচে নামান            |
 | Pip মূল্য ভুল ধরা          | সব pair এক ধরে নেওয়া | broker-এর calculator দেখুন    |
 | Spread হিসাবে না ধরা       | ছোট মনে হয়           | stop-এ spread যোগ করে হিসাব   |
-| Stop কাছে টেনে lot বাড়ানো | বেশি লাভের লোভ        | structure অনুযায়ী stop রাখুন |
+| Stop কাছে টেনে lot বাড়ানো | বেশি profit-এর লোভ        | structure অনুযায়ী stop রাখুন |
 
 ## Pro tips
 
 <Callout type="tip">
-  একটি ছোট spreadsheet বানান: ঝুঁকির টাকা ও stop pip দিলে lot বলে দেবে। Entry-র
+  একটি ছোট spreadsheet বানান: risk-এর টাকা ও stop pip দিলে lot বলে দেবে। Entry-র
   আগে হিসাব হাতে করার চেয়ে এটি দ্রুত ও কম ভুল।
 </Callout>
 
 <Callout type="warning">
   Gold (XAUUSD), index ও crypto-তে contract size আলাদা। Pip বা point মূল্য না
-  জেনে lot নেবেন না। Demo account-এ আগে 1 lot-এর লাভ-লোকসান দেখে নিন।
+  জেনে lot নেবেন না। Demo account-এ আগে 1 lot-এর লাভ-loss দেখে নিন।
 </Callout>
 
 ## কখন এটা কাজ করে না
 
-- **Slippage বা gap হলে:** stop-এ ঠিক বের হওয়ার নিশ্চয়তা নেই, লোকসান সূত্রের চেয়ে বড় হতে পারে।
-- **Account খুব ছোট হলে:** ন্যূনতম lot-ই সীমার বেশি ঝুঁকি দিতে পারে। তখন trade এড়ানোই ঠিক।
+- **Slippage বা gap হলে:** stop-এ ঠিক বের হওয়ার নিশ্চয়তা নেই, loss সূত্রের চেয়ে বড় হতে পারে।
+- **Account খুব ছোট হলে:** ন্যূনতম lot-ই সীমার বেশি risk দিতে পারে। তখন trade এড়ানোই ঠিক।
 - **Pip মূল্য বদলালে:** account মুদ্রা আর pair-এর মুদ্রা আলাদা হলে মূল্য rate-এর সঙ্গে বদলায়।
 
 ## সারসংক্ষেপ
 
 <KeyTakeaways>
 
-- Lot = ঝুঁকির পরিমাণ ÷ (stop pip × pip মূল্য)।
-- Stop দ্বিগুণ হলে lot অর্ধেক, ঝুঁকি একই।
-- স্থির lot সব stop-এ একই ঝুঁকি দেয় না।
+- Lot = risk-এর পরিমাণ ÷ (stop pip × pip মূল্য)।
+- Stop দ্বিগুণ হলে lot অর্ধেক, risk একই।
+- স্থির lot সব stop-এ একই risk দেয় না।
 - হিসাব সব সময় নিচের দিকে round করুন।
 
 </KeyTakeaways>
 
 ## অনুশীলন
 
-Account 5,000 ধরুন, ঝুঁকি 1%। EURUSD-তে stop 25, 50 ও 100 pip হলে প্রতিটির lot হিসাব করুন। তারপর demo account-এ যেকোনো একটি বসিয়ে দেখুন stop লাগলে ঠিক কত যায়।
+Account 5,000 ধরুন, risk 1%। EURUSD-তে stop 25, 50 ও 100 pip হলে প্রতিটির lot হিসাব করুন। তারপর demo account-এ যেকোনো একটি বসিয়ে দেখুন stop লাগলে ঠিক কত যায়।
 
 ## কুইজ
 
 1. Risk 50 টাকা, stop 25 pip, pip মূল্য 10 হলে lot কত?
 2. Stop 20 থেকে 40 pip হলে lot কী করবেন?
-3. 1 lot আর 40 pip stop-এ লোকসান কত?
+3. 1 lot আর 40 pip stop-এ loss কত?
 4. Lot 0.256 এলে কত নেবেন?
 
 <details>

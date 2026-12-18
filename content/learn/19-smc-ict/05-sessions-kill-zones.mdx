@@ -1,6 +1,6 @@
 ---
 title: "Session ও Kill Zone: দিনের কোন সময়ে SMC/ICT খুঁজবেন"
-description: "Asia, London ও New York session-এর ভূমিকা, ICT-র kill zone কী, Bangladesh সময়ে রূপান্তর, আর সময় কেন filter মাত্র, সংকেত নয়: chart ও ব্যর্থ উদাহরণসহ।"
+description: "Asia, London ও New York session-এর ভূমিকা, ICT-র kill zone কী, Bangladesh সময়ে রূপান্তর, আর সময় কেন filter মাত্র, signal নয়: chart ও ব্যর্থ উদাহরণসহ।"
 level: advanced
 tags: [smc, ict, sessions, kill-zone, asia-range, london, new-york]
 instruments: [XAUUSD]
@@ -51,7 +51,7 @@ Liquidity সবচেয়ে বেশি নেওয়া হয় যখ
 <Chart
   id="smc-sess-01"
   height={460}
-  caption="XAUUSD H1 (শিক্ষামূলক কাল্পনিক ডেটা) — সংকীর্ণ Asia range; London-এ range-এর high-এর ওপরে push, উল্টে low ভাঙা; New York-এ ধারা চলে। Bar 0 = Asia শুরু; band গুলো উদাহরণমাত্র।"
+  caption="XAUUSD H1 (শিক্ষামূলক কাল্পনিক ডেটা) — সংকীর্ণ Asia range; London-এ range-এর high-এর ওপরে push, উল্টে low break; New York-এ ধারা চলে। Bar 0 = Asia শুরু; band গুলো উদাহরণমাত্র।"
 />
 
 <Steps>
@@ -86,7 +86,7 @@ London-এর চলন চলছে না থেমেছে, তা দেখ
   caption="XAUUSD H1 (শিক্ষামূলক কাল্পনিক ডেটা) — একই Asia range, কিন্তু London high ভেঙে চলতেই থাকে। 'Sweep' ভেবে sell করলে সারাদিন ব্যর্থ হত।"
 />
 
-London kill zone-এ Asia high-এর ওপরে যাওয়া সবসময় sweep নয়। এখানে body ওপরে close দিয়েছে, ভেতরে ফেরেনি, আর Asia low কখনো ছোঁয়া হয়নি। সময়ে "ঠিক" থাকলেও সংকেত ছিল না।
+London kill zone-এ Asia high-এর ওপরে যাওয়া সবসময় sweep নয়। এখানে body ওপরে close দিয়েছে, ভেতরে ফেরেনি, আর Asia low কখনো ছোঁয়া হয়নি। সময়ে "ঠিক" থাকলেও signal ছিল না।
 
 নিয়ম: **kill zone বলে কখন দেখবেন, কোন দিকে trade করবেন তা নয়।**
 
@@ -94,7 +94,7 @@ London kill zone-এ Asia high-এর ওপরে যাওয়া সবস�
 
 | ভুল                             | কেন সমস্যা              | সমাধান                          |
 | :------------------------------ | :---------------------- | :------------------------------ |
-| Kill zone-কে সংকেত ধরা          | সময় ঠিক হলেও setup ভুল | Sweep + structure লাগবে         |
+| Kill zone-কে signal ধরা          | সময় ঠিক হলেও setup ভুল | Sweep + structure লাগবে         |
 | DST ভোলা                        | ঘণ্টা ভুল, setup মিস    | সময় যাচাই করুন                 |
 | সব session-এ trade              | অধৈর্য ও overtrading    | নিজের ২–৩ ঘণ্টা বেছে নিন        |
 | Broker সময় আর UTC গুলিয়ে ফেলা | Asia range ভুল জায়গায় | Chart-এর সময় অঞ্চল মিলিয়ে নিন |
@@ -112,7 +112,7 @@ London kill zone-এ Asia high-এর ওপরে যাওয়া সবস�
 - Asia range বানায়; London ও New York তার high-low নেয়।
 - Kill zone = ICT-র সময়-জানালা (London 02:00–05:00, NY AM 07:00–10:00, NY সময়ে)।
 - সময় শিক্ষকভেদে ও DST-ভেদে বদলায়; যাচাই করুন।
-- সময় filter, সংকেত নয়; sweep ও structure ছাড়া entry নয়।
+- সময় filter, signal নয়; sweep ও structure ছাড়া entry নয়।
 
 </KeyTakeaways>
 
@@ -124,7 +124,7 @@ London kill zone-এ Asia high-এর ওপরে যাওয়া সবস�
 
 1. Asia session সাধারণত কেমন?
 2. Kill zone কী?
-3. কেন kill zone একা সংকেত নয়?
+3. কেন kill zone একা signal নয়?
 4. DST বদলালে কী করতে হয়?
 
 <details>

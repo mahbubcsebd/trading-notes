@@ -28,7 +28,7 @@ updated: 2026-11-06
 | ধরন                  | Bearish reversal, দুই (বা বেশি) candle                                                                       |
 | কোথায় খুঁজবেন       | Uptrend বা pullback-এর চূড়ায়, চিহ্নিত resistance-এ                                                         |
 | চেনার মূল চিহ্ন      | পরপর দুটি candle-এর high প্রায় একই price-এ; সাধারণত প্রথমটি bullish, দ্বিতীয়টি bearish                        |
-| Confirmation         | দ্বিতীয় candle-এর low ভাঙা, বা পরের candle তার নিচে close                                                   |
+| Confirmation         | দ্বিতীয় candle-এর low break, বা পরের candle তার নিচে close                                                   |
 | Stop                 | যৌথ high-এর উপরে, spread-সহ buffer                                                                           |
 | বাতিল (invalidation) | যৌথ high-এর উপরে close                                                                                       |
 | দেখতে একই রকম        | Double top, [Bearish Engulfing](/bn/patterns/bearish-engulfing), [Shooting Star](/bn/patterns/shooting-star) |
@@ -125,7 +125,7 @@ Tweezer bottom-এর গল্পই উল্টো দিকে। একট�
 
 <Compare
   leftLabel="যেখানে tweezer top-এর ওজন বেশি"
-  rightLabel="যেখানে tweezer top প্রায়ই ফাঁদ"
+  rightLabel="যেখানে tweezer top প্রায়ই trap"
   left="- চিহ্নিত পুরোনো high বা supply zone-এ
 - দ্বিতীয় candle bearish engulfing বা shooting star হলে
 - স্বাভাবিক volatility-র session-এ
@@ -188,7 +188,7 @@ Tweezer কোন session-এ তৈরি হলো? পাতলা Asian sess
 
 - **কী দেখা যাচ্ছিল:** ৫ নম্বর candle 1.0890-এ পুরোনো high রেখে গেছে। ৬-১০ নম্বর প্রায় 1.0780 পর্যন্ত নামে, ১১-১৪ নম্বর আবার ওঠে।
 - **Tweezer:** ১৫ নম্বর bullish, high 1.0892। ১৬ নম্বর high 1.08915, আধা pip-এর ফারাক, আর 1.0870-এ close করে ১৫ নম্বরের open 1.0882-এর নিচে: tweezer আর bearish engulfing একসঙ্গে।
-- **সিদ্ধান্ত:** Sell stop 1.0866, stop 1.0897 (যৌথ high-এর 5 pip উপরে), ঝুঁকি 31 pip। Target 1.0804 (2R); swing low পর্যন্ত জায়গা প্রায় 2.8R।
+- **সিদ্ধান্ত:** Sell stop 1.0866, stop 1.0897 (যৌথ high-এর 5 pip উপরে), risk 31 pip। Target 1.0804 (2R); swing low পর্যন্ত জায়গা প্রায় 2.8R।
 - **ফল:** ১৭ নম্বর low ভেঙে order fill করে। ২৩ নম্বর candle target ছোঁয়।
 - **শিক্ষা:** আসল level, স্বাভাবিক আকারের candle, আর দুটি pattern এক জায়গায়।
 
@@ -202,7 +202,7 @@ Tweezer কোন session-এ তৈরি হলো? পাতলা Asian sess
 
 (কাল্পনিক শিক্ষামূলক উদাহরণ। এটি real trade নয়। সব tweezer top জেতে না, আর কোনো ফল গ্যারান্টি নয়।)
 
-## উদাহরণ ২: যখন ফাঁদ হয় (কাল্পনিক)
+## উদাহরণ ২: যখন trap হয় (কাল্পনিক)
 
 <Chart
   id="tweezer-top-fail-01"
@@ -212,11 +212,11 @@ Tweezer কোন session-এ তৈরি হলো? পাতলা Asian sess
 
 - **কী দেখা যাচ্ছিল:** ০-৫ নম্বর candle 150.20 থেকে প্রায় 150.89 পর্যন্ত uptrend। ৬-১৪ নম্বর শান্ত Asian session, candle-এর range মাত্র 5-8 pip।
 - **Tweezer:** ১১ নম্বর high 150.967, ১২ নম্বর high 150.965, আর ১২ নম্বর 150.870-এ close করে। আকারে নিখুঁত, কিন্তু মাত্র কয়েক pip-এর candle।
-- **ভুল সিদ্ধান্ত:** Sell stop 150.850, stop 151.027, ঝুঁকি প্রায় 18 pip। ১৩ নম্বরে fill।
+- **ভুল সিদ্ধান্ত:** Sell stop 150.850, stop 151.027, risk প্রায় 18 pip। ১৩ নম্বরে fill।
 - **কী হলো:** ১৫ নম্বর, London open-এর প্রথম ঘণ্টা, 30 pip উঠে Asian high আর stop দুটোই ভেঙে দেয়। Uptrend চলতে থাকে।
 - **কেন ব্যর্থ:** চিহ্নিত resistance ছিল না, শুধু Asian session-এর high; আর trade ছিল বড় session open-এর ঠিক আগে, uptrend-এর বিপরীতে। Checklist-এর প্রথম, তৃতীয় আর পঞ্চম ঘরে trade বাদ পড়ত।
 
-**শিক্ষা:** পাতলা session-এর tweezer level নয়; পরের session সিদ্ধান্ত নেয়। Stop আগে বসানো ছিল বলে লোকসান 1R-এ আটকেছে।
+**শিক্ষা:** পাতলা session-এর tweezer level নয়; পরের session সিদ্ধান্ত নেয়। Stop আগে বসানো ছিল বলে loss 1R-এ আটকেছে।
 
 ## সাধারণ ভুল
 
