@@ -116,7 +116,7 @@
   ],
   "explanation": {
     "en": "Triangle height = 1.0900 - 1.0760 = 140 pips. Target = 1.0900 + 140 pips = 1.1040. Buyers pay more at every dip while sellers defend one price. Risk 40 pips for 116 pips of target (about 2.9R).",
-    "bn": "Triangle-এর উচ্চতা = 1.0900 - 1.0760 = 140 pip। Target = 1.0900 + 140 pip = 1.1040। প্রতিটি dip-এ ক্রেতারা বেশি দামে কিনছে, বিক্রেতারা একটি দামে আটকে আছে। ঝুঁকি 40 pip, target 116 pip দূরে (প্রায় 2.9R)।"
+    "bn": "Triangle-এর উচ্চতা = 1.0900 - 1.0760 = 140 pip। Target = 1.0900 + 140 pip = 1.1040। প্রতিটি dip-এ ক্রেতারা বেশি price-এ কিনছে, বিক্রেতারা একটি price-এ আটকে আছে। ঝুঁকি 40 pip, target 116 pip দূরে (প্রায় 2.9R)।"
   },
   "keyTakeaways": [
     {

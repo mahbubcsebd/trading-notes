@@ -183,7 +183,7 @@ Frontmatter: `level` = chapter's starting level, `status: done`, no `sources`. D
 8. **Be specific.** Not `অনেক trader ভুল করে` — instead give a concrete scenario or number (only real, verifiable numbers).
 9. **Jargon rule:** Every trading term, on first use: English term + Bengali meaning + link (Section 10).
    Example: `**Pip** (দামের সবচেয়ে ছোট মাপের একক)`
-   **Keep trading keywords in English — never translate them.** Write `support`, `liquidity`, `break of structure`, `stop loss`, `pip`, `swing high` as-is, in Latin script, even inside Bengali sentences (`দাম support-এ ধাক্কা খায়`). Never transliterate (`সাপোর্ট`) or replace with a Bengali coinage. The Bengali gloss on first use _explains_ the term; it does not _replace_ it. Applies to titles, headings, tables, callouts and chart captions.
+   **Keep trading keywords in English — never translate them.** Write `support`, `liquidity`, `break of structure`, `stop loss`, `pip`, `swing high` as-is, in Latin script, even inside Bengali sentences (`দাম support-এ ধাক্কা খায়`). Never transliterate (`সাপোর্ট`) or replace with a Bengali coinage. The Bengali gloss on first use _explains_ the term; it does not _replace_ it. Applies to titles, headings, tables, callouts and chart captions. Full term list, edge cases and the checker (`node scripts/bn-terms.mjs check <files>`): `docs/BANGLA_TERMS_PLAN.md`. `price` and `market` are English too (decided 2026-12-19); ordinary words (নিয়ম, হিসাব, উদাহরণ) stay Bangla.
 10. **Use the Rule of Three** where natural: 3 steps, 3 signs, 3 mistakes.
 11. **Ask the reader questions** occasionally: `এই চার্টে আপনি হলে কোথায় entry নিতেন?`
 12. **Address misconceptions explicitly:** `অনেকে মনে করেন X, কিন্তু আসলে Y।`

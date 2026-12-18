@@ -23,12 +23,12 @@ export function CandleAnatomyInteractive({ lang }: CandleAnatomyInteractiveProps
         <h2 className="text-2xl sm:text-3xl text-foreground tracking-tight">
           {isEn
             ? 'What is a Candlestick Pattern? Definition & Anatomy'
-            : 'ক্যান্ডেলস্টিক প্যাটার্ন কী? সংজ্ঞা ও পূর্ণাঙ্গ অ্যানাটমি'}
+            : 'Candlestick pattern কী? সংজ্ঞা ও পূর্ণাঙ্গ অ্যানাটমি'}
         </h2>
         <p className="text-sm sm:text-base text-muted-foreground leading-relaxed max-w-4xl">
           {isEn
             ? 'A Japanese Candlestick is a financial charting tool that displays the Open, High, Low, and Close (OHLC) prices of an asset over a specified timeframe. Unlike simple line charts, candlesticks tell the chronological story of the fierce battle between buyers (bulls) and sellers (bears).'
-            : 'জাপানি ক্যান্ডেলস্টিক হলো একটি প্রাইস অ্যাকশন চার্টিং মেথড, যা নির্দিষ্ট টাইমফ্রেমে কোনো অ্যাসেটের ওপেন (Open), হাই (High), লো (Low) এবং ক্লোজ (Close) নির্দেশ করে। সাধারণ লাইন চার্টের বিপরীতে ক্যান্ডেলস্টিক ক্রেতা (বুল) এবং বিক্রেতা (বেয়ার)-দের মধ্যকার তীব্র লড়াইয়ের গল্প ফুটিয়ে তোলে।'}
+            : 'জাপানি candlestick হলো একটি price action চার্টিং মেথড, যা নির্দিষ্ট timeframe-এ কোনো অ্যাসেটের open (Open), হাই (High), লো (Low) এবং close (Close) নির্দেশ করে। সাধারণ লাইন chart-এর বিপরীতে candlestick ক্রেতা (বুল) এবং বিক্রেতা (বেয়ার)-দের মধ্যকার তীব্র লড়াইয়ের গল্প ফুটিয়ে তোলে।'}
         </p>
       </div>
 
@@ -46,7 +46,7 @@ export function CandleAnatomyInteractive({ lang }: CandleAnatomyInteractiveProps
               }`}
             >
               <ArrowUpRight size={14} />
-              {isEn ? 'Bullish Candle (Green)' : 'বুলিশ ক্যান্ডেল (সবুজ)'}
+              {isEn ? 'Bullish Candle (Green)' : 'Bullish candle (সবুজ)'}
             </button>
             <button
               onClick={() => setActiveTab('bear')}
@@ -57,7 +57,7 @@ export function CandleAnatomyInteractive({ lang }: CandleAnatomyInteractiveProps
               }`}
             >
               <ArrowDownRight size={14} />
-              {isEn ? 'Bearish Candle (Red)' : 'বেয়ারিশ ক্যান্ডেল (লাল)'}
+              {isEn ? 'Bearish Candle (Red)' : 'Bearish candle (লাল)'}
             </button>
           </div>
 
@@ -146,7 +146,7 @@ export function CandleAnatomyInteractive({ lang }: CandleAnatomyInteractiveProps
             <g className="transition-opacity duration-200">
               <path d="M 185 80 L 220 80" stroke="currentColor" className="text-muted-foreground/60" strokeWidth="1" strokeDasharray="2 2" />
               <text x="226" y="84" className="text-[11px] font-mono fill-muted-foreground">
-                {isEn ? 'Upper Shadow / Wick' : 'আপার শ্যাডো / উইক'}
+                {isEn ? 'Upper Shadow / Wick' : 'আপার শ্যাডো / wick'}
               </text>
             </g>
 
@@ -154,7 +154,7 @@ export function CandleAnatomyInteractive({ lang }: CandleAnatomyInteractiveProps
             <g className="transition-opacity duration-200">
               <path d="M 205 160 L 225 160" stroke="var(--gold)" strokeWidth="1" strokeDasharray="2 2" />
               <text x="230" y="164" fill="var(--gold)" className="text-[11px] font-mono font-bold">
-                {isEn ? 'Real Body (Range)' : 'রিয়েল বডি (বডি)'}
+                {isEn ? 'Real Body (Range)' : 'রিয়েল body (body)'}
               </text>
             </g>
 
@@ -162,7 +162,7 @@ export function CandleAnatomyInteractive({ lang }: CandleAnatomyInteractiveProps
             <g className="transition-opacity duration-200">
               <path d="M 185 240 L 220 240" stroke="currentColor" className="text-muted-foreground/60" strokeWidth="1" strokeDasharray="2 2" />
               <text x="226" y="244" className="text-[11px] font-mono fill-muted-foreground">
-                {isEn ? 'Lower Shadow / Wick' : 'লোয়ার শ্যাডো / উইক'}
+                {isEn ? 'Lower Shadow / Wick' : 'লোয়ার শ্যাডো / wick'}
               </text>
             </g>
           </svg>
@@ -172,18 +172,18 @@ export function CandleAnatomyInteractive({ lang }: CandleAnatomyInteractiveProps
             {hoveredPart === 'upperWick'
               ? isEn
                 ? 'Upper Wick: Shows price rejection from higher levels.'
-                : 'আপার উইক: সর্বোচ্চ হাই থেকে সেলারদের রিজেকশন নির্দেশ করে।'
+                : 'আপার wick: সর্বোচ্চ হাই থেকে seller-দের rejection নির্দেশ করে।'
               : hoveredPart === 'body'
               ? isEn
                 ? 'Real Body: Shows the net dominance between Open and Close.'
-                : 'রিয়েল বডি: ওপেন ও ক্লোজের মধ্যবর্তী আসল আধিপত্য বা ভলিউম।'
+                : 'রিয়েল body: open ও close-এর মধ্যবর্তী আসল আধিপত্য বা volume।'
               : hoveredPart === 'lowerWick'
               ? isEn
                 ? 'Lower Wick: Shows buying support pushing price up from lows.'
-                : 'লোয়ার উইক: সর্বনিম্ন লো থেকে বায়ারদের সাপোর্ট ও পুশ নির্দেশ করে।'
+                : 'লোয়ার wick: সর্বনিম্ন লো থেকে buyer-দের support ও পুশ নির্দেশ করে।'
               : isEn
               ? 'Hover over wicks or body to inspect price action mechanics.'
-              : 'উইক অথবা বডির ওপর মাউস নিয়ে মেকানিক্স পরীক্ষা করুন।'}
+              : 'Wick অথবা body-র ওপর মাউস নিয়ে মেকানিক্স পরীক্ষা করুন।'}
           </div>
         </div>
 
@@ -194,12 +194,12 @@ export function CandleAnatomyInteractive({ lang }: CandleAnatomyInteractiveProps
               <span className="w-6 h-6 rounded-md bg-gold/20 text-gold flex items-center justify-center font-mono text-xs">
                 1
               </span>
-              <span>{isEn ? 'The Real Body (রিয়েল বডি)' : 'রিয়েল বডি (The Real Body)'}</span>
+              <span>{isEn ? 'The Real Body (রিয়েল body)' : 'রিয়েল body (The Real Body)'}</span>
             </div>
             <p className="text-xs text-muted-foreground leading-relaxed pl-8">
               {isEn
                 ? 'The colored block between Open and Close. A green body means Close > Open (buyers won the session). A red body means Open > Close (sellers won). The height of the body reveals the magnitude of institutional dominance.'
-                : 'ওপেন এবং ক্লোজের মধ্যবর্তী রঙিন অংশ। সবুজ বডি মানে বায়ারদের বিজয় (Close > Open)। লাল বডি মানে সেলারদের বিজয় (Open > Close)। বডির আকার প্রাতিষ্ঠানিক শক্তির পরিমাণ নির্দেশ করে।'}
+                : 'Open এবং close-এর মধ্যবর্তী রঙিন অংশ। সবুজ body মানে buyer-দের বিজয় (Close > Open)। লাল body মানে seller-দের বিজয় (Open > Close)। Body-র আকার প্রাতিষ্ঠানিক শক্তির পরিমাণ নির্দেশ করে।'}
             </p>
           </div>
 
@@ -208,12 +208,12 @@ export function CandleAnatomyInteractive({ lang }: CandleAnatomyInteractiveProps
               <span className="w-6 h-6 rounded-md bg-link/20 text-link flex items-center justify-center font-mono text-xs">
                 2
               </span>
-              <span>{isEn ? 'Upper Wick / Shadow (আপার উইক)' : 'আপার উইক (Upper Shadow)'}</span>
+              <span>{isEn ? 'Upper Wick / Shadow (আপার wick)' : 'আপার wick (Upper Shadow)'}</span>
             </div>
             <p className="text-xs text-muted-foreground leading-relaxed pl-8">
               {isEn
                 ? 'The thin line extending above the real body to the highest price traded. A long upper wick proves buyers tried to rally but aggressive sellers rejected them and drove price back down.'
-                : 'বডির ওপর থেকে সর্বোচ্চ হাই পর্যন্ত অংশ। দীর্ঘ আপার উইক প্রমাণ করে বায়াররা প্রাইস ওপরে নেওয়ার চেষ্টা করলেও বিক্রেতারা রিজেক্ট করে নিচে নামিয়ে দিয়েছে।'}
+                : 'Body-র ওপর থেকে সর্বোচ্চ হাই পর্যন্ত অংশ। দীর্ঘ আপার wick প্রমাণ করে buyer-রা price ওপরে নেওয়ার চেষ্টা করলেও বিক্রেতারা রিজেক্ট করে নিচে নামিয়ে দিয়েছে।'}
             </p>
           </div>
 
@@ -222,12 +222,12 @@ export function CandleAnatomyInteractive({ lang }: CandleAnatomyInteractiveProps
               <span className="w-6 h-6 rounded-md bg-bull/20 text-bull flex items-center justify-center font-mono text-xs">
                 3
               </span>
-              <span>{isEn ? 'Lower Wick / Shadow (লোয়ার উইক)' : 'লোয়ার উইক (Lower Shadow)'}</span>
+              <span>{isEn ? 'Lower Wick / Shadow (লোয়ার wick)' : 'লোয়ার wick (Lower Shadow)'}</span>
             </div>
             <p className="text-xs text-muted-foreground leading-relaxed pl-8">
               {isEn
                 ? 'The thin line below the body to the lowest price traded. A long lower wick proves sellers tried to dump price but institutional buyers absorbed the sell-off and drove price upward.'
-                : 'বডির নিচ থেকে সর্বনিম্ন লো পর্যন্ত অংশ। দীর্ঘ লোয়ার উইক প্রমাণ করে সেলাররা ডাম্প করার চেষ্টা করলেও ডিমান্ড জোনে বড় বড় বায়াররা সমস্ত সেল শোষণ করে প্রাইসকে ওপরে তুলেছে।'}
+                : 'Body-র নিচ থেকে সর্বনিম্ন লো পর্যন্ত অংশ। দীর্ঘ লোয়ার wick প্রমাণ করে seller-রা ডাম্প করার চেষ্টা করলেও demand zone-এ বড় বড় buyer-রা সমস্ত সেল শোষণ করে price-কে ওপরে তুলেছে।'}
             </p>
           </div>
 
@@ -236,12 +236,12 @@ export function CandleAnatomyInteractive({ lang }: CandleAnatomyInteractiveProps
               <span className="w-6 h-6 rounded-md bg-muted text-foreground flex items-center justify-center font-mono text-xs">
                 4
               </span>
-              <span>{isEn ? 'Total High-Low Range (রেঞ্জ)' : 'টোটাল রেঞ্জ (High-Low Spread)'}</span>
+              <span>{isEn ? 'Total High-Low Range (range)' : 'টোটাল range (High-Low Spread)'}</span>
             </div>
             <p className="text-xs text-muted-foreground leading-relaxed pl-8">
               {isEn
                 ? 'The entire vertical distance from High to Low. Represents the volatility, liquidity, and liquidity depth during that candle’s duration.'
-                : 'হাই থেকে লো পর্যন্ত পুরো দূরত্ব হলো রেঞ্জ। এটি ওই নির্দিষ্ট সময়ের ভোলাটিলিটি এবং লিকুইডিটি নির্দেশ করে।'}
+                : 'হাই থেকে লো পর্যন্ত পুরো দূরত্ব হলো range। এটি ওই নির্দিষ্ট সময়ের volatility এবং liquidity নির্দেশ করে।'}
             </p>
           </div>
         </div>

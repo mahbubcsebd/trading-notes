@@ -2,14 +2,14 @@
   "id": "evening-star-01",
   "title": {
     "en": "Evening Star 3-Candle Reversal at Daily Resistance",
-    "bn": "ডেইলি রেজিস্ট্যান্সে ইভনিং স্টার — ৩-ক্যান্ডেল বিয়ারিশ রিভার্সাল"
+    "bn": "ডেইলি resistance-এ ইভনিং স্টার — ৩-candle bearish reversal"
   },
   "symbol": "XAUUSD",
   "timeframe": "H4",
   "bias": "bearish",
   "caption": {
     "en": "Gold forms an Evening Star at key 2340 resistance, triggering an aggressive 300-pip selloff.",
-    "bn": "গোল্ড ২৩৪০ রেজিস্ট্যান্সে ৩ ক্যান্ডেলের ইভনিং স্টার তৈরি করে ৩০০ পিপস বিশাল পতন ঘটায়।"
+    "bn": "গোল্ড ২৩৪০ resistance-এ ৩ candle-এর ইভনিং স্টার তৈরি করে ৩০০ pips বিশাল পতন ঘটায়।"
   },
   "candles": [
     {
@@ -100,20 +100,20 @@
   ],
   "notes": {
     "en": "Three-candle masterclass: Candle 1 is large green expansion, Candle 2 is small indecision star, and Candle 3 is strong red close below Candle 1 midpoint.",
-    "bn": "৩ ক্যান্ডেলের মাস্টারক্লাস: ১ম ক্যান্ডেল বড় গ্রিন, ২য় ক্যান্ডেল ছোট স্টার এবং ৩য় ক্যান্ডেল ১ম ক্যান্ডেলের অর্ধেকের নিচে লাল ক্লোজ।"
+    "bn": "৩ candle-এর মাস্টারক্লাস: ১ম candle বড় গ্রিন, ২য় candle ছোট স্টার এবং ৩য় candle ১ম candle-এর অর্ধেকের নিচে লাল close।"
   },
   "explanation": {
     "en": "The Evening Star is one of the highest-probability candlestick reversal formations. Candle 1 shows strong bull momentum into resistance. Candle 2 gaps or pauses at the top, showing buyer exhaustion. Candle 3 confirms the regime shift by closing deep into the body of Candle 1, proving that bears have decisively seized control of order flow.",
-    "bn": "ইভনিং স্টার সবচেয়ে শক্তিশালী বিয়ারিশ রিভার্সাল প্যাটার্নগুলোর একটি। ১ম ক্যান্ডেল বায়ারদের জোয়ার দেখায়, ২য় ক্যান্ডেল শীর্ষে দ্বিধা ও ক্লান্তি নির্দেশ করে, এবং ৩য় শক্তিশালী লাল ক্যান্ডেল ১ম ক্যান্ডেলের গভীরে ক্লোজ দিয়ে সেলারদের রাজত্ব নিশ্চিত করে।"
+    "bn": "ইভনিং স্টার সবচেয়ে শক্তিশালী বিয়ারিশ reversal pattern-গুলোর একটি। ১ম candle বায়ারদের জোয়ার দেখায়, ২য় candle শীর্ষে দ্বিধা ও ক্লান্তি নির্দেশ করে, এবং ৩য় শক্তিশালী লাল candle ১ম candle-এর গভীরে close দিয়ে seller-দের রাজত্ব নিশ্চিত করে।"
   },
   "keyTakeaways": [
     {
       "en": "Candle 3 MUST close at least 50% below the real body of Candle 1.",
-      "bn": "৩য় ক্যান্ডেলটিকে অবশ্যই ১ম ক্যান্ডেলের ৫০% এর নিচে শক্তভাবে ক্লোজ হতে হবে।"
+      "bn": "৩য় candle-টিকে অবশ্যই ১ম candle-এর ৫০% এর নিচে শক্তভাবে close হতে হবে।"
     },
     {
       "en": "Aggressive traders enter on Candle 3 close; conservative traders wait for a 38.2% pullback.",
-      "bn": "অ্যাগ্রেসিভ ট্রেডাররা ৩য় ক্যান্ডেল ক্লোজে এন্ট্রি নেন; কনজারভেটিভরা কিছুটা রিট্রেসমেন্টের অপেক্ষা করেন।"
+      "bn": "অ্যাগ্রেসিভ trader-রা ৩য় candle close-এ entry নেন; কনজারভেটিভরা কিছুটা retracement-এর অপেক্ষা করেন।"
     }
   ],
   "entry": 2332,

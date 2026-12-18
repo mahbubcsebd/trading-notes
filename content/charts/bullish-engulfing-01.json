@@ -2,7 +2,7 @@
   "id": "bullish-engulfing-01",
   "title": {
     "en": "Bullish Engulfing at Key Demand Zone",
-    "bn": "কী-ডিমান্ড জোনে ক্লাসিক বুলিশ এনগালফিং"
+    "bn": "কী-demand zone-এ ক্লাসিক bullish এনগালফিং"
   },
   "symbol": "XAUUSD",
   "timeframe": "H4",
@@ -174,7 +174,7 @@
   ],
   "notes": {
     "en": "Candles 10-11 form a textbook Bullish Engulfing pattern. Candle 10 is bearish, and Candle 11 real body completely envelops Candle 10 body at support floor 2291.",
-    "bn": "১০ এবং ১১ নম্বর ক্যান্ডেল মিলে একটি নিখুঁত বুলিশ এনগালফিং তৈরি করেছে। ২২৯১ সাপোর্ট লেভেলে বায়ারদের শক্তিমত্তা স্পষ্ট।"
+    "bn": "১০ এবং ১১ নম্বর candle মিলে একটি নিখুঁত bullish এনগালফিং তৈরি করেছে। ২২৯১ support level-এ বায়ারদের শক্তিমত্তা স্পষ্ট।"
   },
   "type": "pattern",
   "bias": "bullish",
@@ -193,20 +193,20 @@
   "updatedAt": "2026-10-05T08:00:00Z",
   "caption": {
     "en": "Buyers absorb all selling pressure at 2291 demand floor with an aggressive expansion candle.",
-    "bn": "২২৯১ ডিমান্ড ফ্লোরে বায়াররা সকল সেলিং প্রেশার শোষণ করে বড় গ্রিন ক্যান্ডেলে রিভার্সাল ঘটায়।"
+    "bn": "২২৯১ demand ফ্লোরে buyer-রা সকল সেলিং প্রেশার শোষণ করে বড় গ্রিন candle-এ reversal ঘটায়।"
   },
   "explanation": {
     "en": "Following an extended multi-bar decline, sellers exhausted their momentum as price tagged major institutional demand. Candle 11 opened near the previous low, rejected lower prices instantly, and rallied with expanding volume to close above the prior candle high. This shows dominant institutional accumulation.",
-    "bn": "টানা পতনের পর ২২৯১ সাপোর্ট জোনে পৌঁছাতেই সেলারদের মোমেন্টাম নিঃশেষ হয়ে যায়। ১১তম ক্যান্ডেলে বায়াররা ব্যাপক শক্তিতে প্রবেশ করে আগের দিনের পুরো ওপেনিং প্রাইস পার হয়ে ক্লোজ দেয়। এটি স্পষ্ট প্রমাণ করে যে স্মার্ট মানি এখন লং পজিশন নিচ্ছে।"
+    "bn": "টানা পতনের পর ২২৯১ support zone-এ পৌঁছাতেই seller-দের momentum নিঃশেষ হয়ে যায়। ১১তম candle-এ বায়াররা ব্যাপক শক্তিতে প্রবেশ করে আগের দিনের পুরো opening price পার হয়ে close দেয়। এটি স্পষ্ট প্রমাণ করে যে স্মার্ট মানি এখন লং position নিচ্ছে।"
   },
   "keyTakeaways": [
     {
       "en": "A valid bullish engulfing body must completely cover the previous candle body.",
-      "bn": "বুলিশ এনগালফিং হতে হলে দ্বিতীয় ক্যান্ডেলের বডি অবশ্যই আগের ক্যান্ডেলের বডিকে পুরোটা ঢাকতে হবে।"
+      "bn": "Bullish এনগালফিং হতে হলে দ্বিতীয় candle-এর body অবশ্যই আগের candle-এর body-কে পুরোটা ঢাকতে হবে।"
     },
     {
       "en": "Best risk:reward occurs when entering on the break of Candle 2 high or a 50% retest.",
-      "bn": "দ্বিতীয় ক্যান্ডেলের হাই ভাঙলে কিংবা ৫০% বডিতে রিট্রেসমেন্ট এন্ট্রি নিলে সেরা R:R পাওয়া যায়।"
+      "bn": "দ্বিতীয় candle-এর হাই ভাঙলে কিংবা ৫০% body-তে retracement entry নিলে সেরা R:R পাওয়া যায়।"
     }
   ],
   "entry": 2307,

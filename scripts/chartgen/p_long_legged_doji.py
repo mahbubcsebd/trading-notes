@@ -31,9 +31,9 @@ meta = base_meta(
     "USDJPY", "H4", "bullish", "win",
     ["long-legged-doji", "doji", "candlestick", "retest", "trend", "pattern"],
     {"en": "Illustrative synthetic USDJPY H4: price breaks out of a range, pulls back to the old ceiling and prints a long-legged doji there. The next candle closes above the doji high, filling a buy stop in the trend direction. Price reaches the target under the swing high.",
-     "bn": "শিক্ষামূলক কাল্পনিক USDJPY H4: দাম range ভেঙে উপরে যায়, পুরোনো ceiling-এ ফিরে সেখানে একটি long-legged doji দেয়। পরের candle doji-র high-এর উপরে close করে, trend-এর দিকে buy stop fill হয়। দাম swing high-এর নিচের target পর্যন্ত যায়।"},
+     "bn": "শিক্ষামূলক কাল্পনিক USDJPY H4: price range ভেঙে উপরে যায়, পুরোনো ceiling-এ ফিরে সেখানে একটি long-legged doji দেয়। পরের candle doji-র high-এর উপরে close করে, trend-এর দিকে buy stop fill হয়। Price swing high-এর নিচের target পর্যন্ত যায়।"},
     {"en": "Candles 0-6 range under a ceiling; candle 7 breaks out. Candles 13-16 pull back to the old ceiling, now support. Candle 17 is a long-legged doji: almost no body, long wicks both ways. Candle 18 closes above its high and fills the buy stop. The stop sits below the lower wick; price reaches the target just under the swing high (about 1.7R).",
-     "bn": "০-৬ নম্বর candle একটি ceiling-এর নিচে range; ৭ নম্বর তা ভাঙে। ১৩-১৬ নম্বর পুরোনো ceiling-এ ফেরে, যা এখন support। ১৭ নম্বর long-legged doji: body প্রায় নেই, দুই দিকে লম্বা wick। ১৮ নম্বর তার high-এর উপরে close করে buy stop fill করে। Stop নিচের wick-এর নিচে; দাম swing high-এর নিচের target পর্যন্ত যায়।"},
+     "bn": "০-৬ নম্বর candle একটি ceiling-এর নিচে range; ৭ নম্বর তা ভাঙে। ১৩-১৬ নম্বর পুরোনো ceiling-এ ফেরে, যা এখন support। ১৭ নম্বর long-legged doji: body প্রায় নেই, দুই দিকে লম্বা wick। ১৮ নম্বর তার high-এর উপরে close করে buy stop fill করে। Stop নিচের wick-এর নিচে; price swing high-এর নিচের target পর্যন্ত যায়।"},
     [
         hline(ceiling, "Old ceiling (now support)", BLUE),
         marker(7, "Breakout"),
@@ -67,7 +67,7 @@ meta = base_meta(
     "EURUSD", "H1", "bullish", "loss",
     ["long-legged-doji", "doji", "candlestick", "fail", "news", "pattern"],
     {"en": "Illustrative synthetic EURUSD H1: after quiet candles, a data release prints a long-legged doji near support. A buy stop above its high fills on the next spike, which closes lower; price then breaks the doji low.",
-     "bn": "শিক্ষামূলক কাল্পনিক EURUSD H1: শান্ত candle-এর পর একটি data release support-এর কাছে long-legged doji দেয়। পরের spike-এ তার high-এর উপরের buy stop fill হয়, কিন্তু candle নিচে close করে; এরপর দাম doji-র low ভাঙে।"},
+     "bn": "শিক্ষামূলক কাল্পনিক EURUSD H1: শান্ত candle-এর পর একটি data release support-এর কাছে long-legged doji দেয়। পরের spike-এ তার high-এর উপরের buy stop fill হয়, কিন্তু candle নিচে close করে; এরপর price doji-র low ভাঙে।"},
     {"en": "Candles 0-10 drift quietly in a few pips. Candle 11 is the news candle: almost no body, about 45 pips of wick each way. Its shape is a long-legged doji, but it is a product of thin liquidity at the release, not a battle at a level. Candle 12 fills the buy stop and closes lower; candle 14 breaks the stop.",
      "bn": "০-১০ নম্বর candle কয়েক pip-এর মধ্যে শান্তভাবে চলে। ১১ নম্বর news candle: body প্রায় নেই, দুই দিকে প্রায় 45 pip wick। আকারে long-legged doji, কিন্তু এটা release-এর মুহূর্তের পাতলা liquidity-র ফল, level-এর লড়াই নয়। ১২ নম্বর buy stop fill করে নিচে close করে; ১৪ নম্বর stop ভাঙে।"},
     [

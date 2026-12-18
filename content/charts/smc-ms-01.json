@@ -27,7 +27,7 @@
   },
   "notes": {
     "en": "Illustrative synthetic data (incl. synthetic tick volume), not a real market record.",
-    "bn": "শিক্ষামূলক কাল্পনিক ডেটা (tick volume-ও কাল্পনিক), বাস্তব মার্কেটের রেকর্ড নয়।"
+    "bn": "শিক্ষামূলক কাল্পনিক ডেটা (tick volume-ও কাল্পনিক), বাস্তব market-এর রেকর্ড নয়।"
   },
   "updatedAt": "2026-11-07T18:00:00Z",
   "annotations": [

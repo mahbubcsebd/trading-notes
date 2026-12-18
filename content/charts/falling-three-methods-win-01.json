@@ -21,11 +21,11 @@
   "lessonSlugs": [],
   "caption": {
     "en": "Illustrative synthetic EURUSD H4: in a downtrend, a long bearish candle is followed by three small bullish candles in the lower half of its range, then a long bearish candle closing below the first one's close. Short at that close, stop above the pause; price falls to 2R.",
-    "bn": "শিক্ষামূলক কাল্পনিক EURUSD H4: downtrend-এ একটি লম্বা bearish candle, তারপর তিনটি ছোট bullish candle তার range-এর নিচের অর্ধেকে, তারপর একটি লম্বা bearish candle প্রথমটার close-এর নিচে close করে। সেই close-এ short, stop বিরতির উপরে; দাম 2R পর্যন্ত নামে।"
+    "bn": "শিক্ষামূলক কাল্পনিক EURUSD H4: downtrend-এ একটি লম্বা bearish candle, তারপর তিনটি ছোট bullish candle তার range-এর নিচের অর্ধেকে, তারপর একটি লম্বা bearish candle প্রথমটার close-এর নিচে close করে। সেই close-এ short, stop বিরতির উপরে; price 2R পর্যন্ত নামে।"
   },
   "notes": {
     "en": "Illustrative synthetic data, not a real market record.",
-    "bn": "শিক্ষামূলক কাল্পনিক ডেটা, বাস্তব মার্কেটের রেকর্ড নয়।"
+    "bn": "শিক্ষামূলক কাল্পনিক ডেটা, বাস্তব market-এর রেকর্ড নয়।"
   },
   "updatedAt": "2026-11-06T12:00:00Z",
   "annotations": [

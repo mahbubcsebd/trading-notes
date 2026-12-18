@@ -22,11 +22,11 @@
   "lessonSlugs": [],
   "caption": {
     "en": "Illustrative synthetic EURUSD H1: after quiet candles, a data release prints a long-legged doji near support. A buy stop above its high fills on the next spike, which closes lower; price then breaks the doji low.",
-    "bn": "শিক্ষামূলক কাল্পনিক EURUSD H1: শান্ত candle-এর পর একটি data release support-এর কাছে long-legged doji দেয়। পরের spike-এ তার high-এর উপরের buy stop fill হয়, কিন্তু candle নিচে close করে; এরপর দাম doji-র low ভাঙে।"
+    "bn": "শিক্ষামূলক কাল্পনিক EURUSD H1: শান্ত candle-এর পর একটি data release support-এর কাছে long-legged doji দেয়। পরের spike-এ তার high-এর উপরের buy stop fill হয়, কিন্তু candle নিচে close করে; এরপর price doji-র low ভাঙে।"
   },
   "notes": {
     "en": "Illustrative synthetic data, not a real market record.",
-    "bn": "শিক্ষামূলক কাল্পনিক ডেটা, বাস্তব মার্কেটের রেকর্ড নয়।"
+    "bn": "শিক্ষামূলক কাল্পনিক ডেটা, বাস্তব market-এর রেকর্ড নয়।"
   },
   "updatedAt": "2026-11-06T12:00:00Z",
   "annotations": [

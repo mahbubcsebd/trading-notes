@@ -21,7 +21,7 @@
   ],
   "caption": {
     "en": "The same trade, but the stop trails only 12 pips below the highest price. Normal pullback hits it for a gain of about 44 pips, and the trend then continues.",
-    "bn": "একই trade, কিন্তু stop সর্বোচ্চ দামের মাত্র 12 pip নিচে trail করে। স্বাভাবিক pullback-এ প্রায় 44 pip লাভে বের হয়, তারপর trend চলতে থাকে।"
+    "bn": "একই trade, কিন্তু stop সর্বোচ্চ price-এর মাত্র 12 pip নিচে trail করে। স্বাভাবিক pullback-এ প্রায় 44 pip লাভে বের হয়, তারপর trend চলতে থাকে।"
   },
   "notes": {
     "en": "Illustrative synthetic data.",

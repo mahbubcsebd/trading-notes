@@ -33,7 +33,7 @@ meta = base_meta(
     "EURUSD", "H1", "bullish", "win",
     ["piercing-line", "candlestick", "support", "pattern"],
     {"en": "Illustrative synthetic EURUSD H1: at a support that held once, a long bearish candle is followed by a green candle that dips below support and closes about three quarters of the way back into the red body. The next candle breaks the piercing candle's high; price rallies to 2R.",
-     "bn": "শিক্ষামূলক কাল্পনিক EURUSD H1: আগে একবার ধরে রাখা support-এ একটি লম্বা bearish candle, তারপর একটি সবুজ candle support-এর নিচে নেমে লাল body-র প্রায় তিন-চতুর্থাংশ পর্যন্ত ফিরে close করে। পরের candle piercing candle-এর high ভাঙে; দাম 2R পর্যন্ত যায়।"},
+     "bn": "শিক্ষামূলক কাল্পনিক EURUSD H1: আগে একবার ধরে রাখা support-এ একটি লম্বা bearish candle, তারপর একটি সবুজ candle support-এর নিচে নেমে লাল body-র প্রায় তিন-চতুর্থাংশ পর্যন্ত ফিরে close করে। পরের candle piercing candle-এর high ভাঙে; price 2R পর্যন্ত যায়।"},
     {"en": "Candle 4 marks support. Candle 15 is a long bearish candle into it. Candle 16 opens at that close, dips under support, and closes about 75% back into candle 15's body, but below its open: a piercing line. Candle 17 breaks the piercing candle's high and fills the buy stop; the stop sits below the pattern low.",
      "bn": "৪ নম্বর candle support চিহ্নিত করে। ১৫ নম্বর সেখানে একটি লম্বা bearish candle। ১৬ নম্বর তার close-এ open করে, support-এর নিচে নামে, তারপর ১৫ নম্বরের body-র প্রায় 75% পর্যন্ত ফিরে close করে, কিন্তু তার open-এর নিচে: piercing line। ১৭ নম্বর piercing candle-এর high ভেঙে buy stop fill করে; stop pattern-এর low-এর নিচে।"},
     [

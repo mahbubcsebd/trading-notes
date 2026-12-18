@@ -28,7 +28,7 @@
  },
  "explanation": {
   "en": "Every indicator is built from the same price. Adding more of them repeats the same information in different shapes.",
-  "bn": "প্রতিটি indicator একই দাম থেকে তৈরি। আরও যোগ করা মানে একই তথ্য ভিন্ন আকারে বারবার দেখা।"
+  "bn": "প্রতিটি indicator একই price থেকে তৈরি। আরও যোগ করা মানে একই তথ্য ভিন্ন আকারে বারবার দেখা।"
  },
  "keyTakeaways": [
   {

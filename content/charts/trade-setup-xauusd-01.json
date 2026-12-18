@@ -2,7 +2,7 @@
   "id": "trade-setup-xauusd-01",
   "title": {
     "en": "XAUUSD H4 — Bullish Order Block Master Trade Setup",
-    "bn": "XAUUSD H4 — বুলিশ অর্ডার ব্লক মাস্টার ট্রেড সেটআপ (১:৪ R:R)"
+    "bn": "XAUUSD H4 — bullish order block মাস্টার trade setup (১:৪ R:R)"
   },
   "symbol": "XAUUSD",
   "timeframe": "H4",
@@ -26,11 +26,11 @@
   "rr": "4.0",
   "caption": {
     "en": "Full trade setup on Gold H4: OB mitigation entry at 2302 with clean 1:4 RR run to 2338.",
-    "bn": "গোল্ড H4-এ পূর্ণাঙ্গ ট্রেড সেটআপ: ২৩০২ অর্ডার ব্লকে নিখুঁত এন্ট্রি এবং ২৩৩৮ টার্গেটে ১:৪ R:R অর্জন।"
+    "bn": "গোল্ড H4-এ পূর্ণাঙ্গ trade setup: ২৩০২ order block-এ নিখুঁত entry এবং ২৩৩৮ target-এ ১:৪ R:R অর্জন।"
   },
   "notes": {
     "en": "Entered on OB mitigation at 2302 with tight SL at 2293. TP hit at 2338 for a clean 1:4 RR trade.",
-    "bn": "২৩০২-এ OB মিটিগেশন এন্ট্রি, টাইট স্টপ লস ২২৯৩। ২৩৩৮-এ টেক প্রফিট স্পর্শ করে ১:৪ R:R নিশ্চিত।"
+    "bn": "২৩০২-এ OB মিটিগেশন entry, টাইট stop loss ২২৯৩। ২৩৩৮-এ take profit স্পর্শ করে ১:৪ R:R নিশ্চিত।"
   },
   "updatedAt": "2026-10-10T12:00:00Z",
   "candles": [
@@ -164,16 +164,16 @@
   ],
   "explanation": {
     "en": "A high-timeframe institutional setup on Gold H4. Price formed a massive displacement move breaking market structure (BOS) above 2320, leaving behind an unmitigated Bullish Order Block between 2295 and 2304. A pending buy limit was placed at 2302. Price retraced smoothly, wicked into the block, and expanded forcefully to hit the 2338 swing high target for an exemplary 1:4 Risk-to-Reward gain.",
-    "bn": "গোল্ড H4-এ একটি উচ্চমানের প্রাতিষ্ঠানিক সেটআপ। ২৩২০-এর ওপরে মার্কেট স্ট্রাকচার ব্রেক (BOS) করে প্রাইস ২২৯৫ থেকে ২৩০৪-এ একটি আনমিটিগেটেড বুলিশ অর্ডার ব্লক রেখে যায়। ২৩০২ লেভেলে বাই লিমিট দেওয়া ছিল। প্রাইস সুন্দরভাবে রিট্রেস করে ব্লকে টাচ করে এবং মুহূর্তের মধ্যে ২৩৩৮ টার্গেটে পৌঁছে যায়, যা ১:৪ রিস্ক রিওয়ার্ড এনে দেয়।"
+    "bn": "গোল্ড H4-এ একটি উচ্চমানের প্রাতিষ্ঠানিক setup। ২৩২০-এর ওপরে market structure ব্রেক (BOS) করে price ২২৯৫ থেকে ২৩০৪-এ একটি আনমিটিগেটেড bullish order block রেখে যায়। ২৩০২ level-এ বাই লিমিট দেওয়া ছিল। Price সুন্দরভাবে রিট্রেস করে ব্লকে টাচ করে এবং মুহূর্তের মধ্যে ২৩৩৮ target-এ পৌঁছে যায়, যা ১:৪ risk রিওয়ার্ড এনে দেয়।"
   },
   "keyTakeaways": [
     {
       "en": "High timeframe H4 Order Blocks produce the most reliable and stable reward-to-risk ratios.",
-      "bn": "H4-এর মতো হাইয়ার টাইমফ্রেমের অর্ডার ব্লকগুলো সবচেয়ে বেশি নির্ভরযোগ্য ও স্থিতিশীল প্রফিট দেয়।"
+      "bn": "H4-এর মতো হাইয়ার timeframe-এর order block-গুলো সবচেয়ে বেশি নির্ভরযোগ্য ও স্থিতিশীল profit দেয়।"
     },
     {
       "en": "Calculate position size strictly based on the 9-point stop loss distance to risk only 1% of account.",
-      "bn": "৯ পয়েন্ট স্টপ লস দূরত্বের ওপর ভিত্তি করে লট সাইজ নির্ধারণ করুন যাতে অ্যাকাউন্টের মাত্র ১% ঝুঁকি থাকে।"
+      "bn": "৯ পয়েন্ট stop loss দূরত্বের ওপর ভিত্তি করে lot সাইজ নির্ধারণ করুন যাতে অ্যাকাউন্টের মাত্র ১% ঝুঁকি থাকে।"
     }
   ]
 }

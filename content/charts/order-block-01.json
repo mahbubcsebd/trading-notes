@@ -2,7 +2,7 @@
   "id": "order-block-01",
   "title": {
     "en": "Bullish Order Block (OB) Mitigation & Expansion",
-    "bn": "বুলিশ অর্ডার ব্লক (OB) — লিকুইডিটি মিটিগেশন ও এক্সপ্যানশন"
+    "bn": "Bullish order block (OB) — liquidity মিটিগেশন ও এক্সপ্যানশন"
   },
   "symbol": "XAUUSD",
   "timeframe": "H1",
@@ -23,11 +23,11 @@
   ],
   "caption": {
     "en": "Price creates a clean Bullish OB on displacement, then retests to mitigate before explosive continuation.",
-    "bn": "মার্কেট ডিসপ্লেসমেন্টের মাধ্যমে বুলিশ OB তৈরি করে এবং পরবর্তীতে তা রিটেস্ট করে রকেটের মতো ছুটে যায়।"
+    "bn": "Market ডিসপ্লেসমেন্টের মাধ্যমে bullish OB তৈরি করে এবং পরবর্তীতে তা retest করে রকেটের মতো ছুটে যায়।"
   },
   "notes": {
     "en": "The last bearish candle before the strong bullish impulse wave is the institutional Order Block. Price retraced to mitigate it and launched.",
-    "bn": "তীব্র বুলিশ ইমপালসের ঠিক আগের শেষ বিয়ারিশ ক্যান্ডেলটিই প্রাতিষ্ঠানিক অর্ডার ব্লক। প্রাইস তা নিখুঁতভাবে রিটেস্ট করেছে।"
+    "bn": "তীব্র bullish ইমপালসের ঠিক আগের শেষ বিয়ারিশ candle-ই প্রাতিষ্ঠানিক order block। Price তা নিখুঁতভাবে retest করেছে।"
   },
   "updatedAt": "2026-10-08T14:00:00Z",
   "candles": [
@@ -175,16 +175,16 @@
   ],
   "explanation": {
     "en": "An institutional Order Block represents the footprint where smart money placed massive buy orders, temporarily absorbing sell volume before violently driving price upward (displacement). Because institutions often have unmitigated drawdown or pending limit orders inside this candle, price returns to mitigate the block before continuing the primary trend.",
-    "bn": "অর্ডার ব্লক হলো সেই স্থান যেখানে বড় ব্যাংক ও ফান্ডগুলো বিশাল অঙ্কের বাই পজিশন ওপেন করেছিল, যার ফলে মার্কেটে বড় গ্রিন ক্যান্ডেল তৈরি হয়। তাদের কিছু হেজিং অর্ডার ব্রেক-ইভেনে ক্লোজ করার জন্য এবং নতুন বাই যোগ করার জন্য প্রাইস আবার এই জোনে ফিরে আসে। একে মিটিগেশন বলে, যা রিটেইল ট্রেডারদের জন্য সেরা এন্ট্রি পয়েন্ট।"
+    "bn": "Order block হলো সেই স্থান যেখানে বড় ব্যাংক ও ফান্ডগুলো বিশাল অঙ্কের বাই position open করেছিল, যার ফলে market-এ বড় গ্রিন candle তৈরি হয়। তাদের কিছু হেজিং অর্ডার breakeven-এ close করার জন্য এবং নতুন বাই যোগ করার জন্য price আবার এই zone-এ ফিরে আসে। একে মিটিগেশন বলে, যা রিটেইল trader-দের জন্য সেরা entry পয়েন্ট।"
   },
   "keyTakeaways": [
     {
       "en": "A valid Order Block must cause a displacement wave that breaks market structure (BOS).",
-      "bn": "একটি কার্যকরী অর্ডার ব্লকের পরে অবশ্যই এমন বড় মুভ থাকতে হবে যা আগের স্ট্রাকচার ভাঙে (BOS)।"
+      "bn": "একটি কার্যকরী order block-এর পরে অবশ্যই এমন বড় মুভ থাকতে হবে যা আগের structure ভাঙে (BOS)।"
     },
     {
       "en": "Set limit orders at the open of the OB, with stop loss safely below the OB low wick.",
-      "bn": "অর্ডার ব্লকের ওপেনিং প্রাইসে এন্ট্রি লিমিট দিন এবং এর লো উইকের নিচে স্টপ লস বসান।"
+      "bn": "Order block-এর opening price-এ entry লিমিট দিন এবং এর লো wick-এর নিচে stop loss বসান।"
     }
   ],
   "entry": 2312,

@@ -2,7 +2,7 @@
   "id": "morning-star-01",
   "title": {
     "en": "Morning Star 3-Candle Bullish Reversal at Key Support",
-    "bn": "মেজর সাপোর্টে মর্নিং স্টার — ৩-ক্যান্ডেল বুলিশ রিভার্সাল মাস্টারক্লাস"
+    "bn": "মেজর support-এ মর্নিং স্টার — ৩-candle bullish reversal মাস্টারক্লাস"
   },
   "symbol": "EURUSD",
   "timeframe": "H4",
@@ -22,11 +22,11 @@
   ],
   "caption": {
     "en": "A textbook 3-candle Morning Star pattern ending a 150-pip downtrend and initiating a strong rally.",
-    "bn": "১৫০ পিপস ডাউনট্রেন্ড সমাপ্ত করে সাপোর্টে ৩ ক্যান্ডেলের মর্নিং স্টার গঠন ও বড় বুলিশ র‍্যালি।"
+    "bn": "১৫০ pips downtrend সমাপ্ত করে support-এ ৩ candle-এর মর্নিং স্টার গঠন ও বড় bullish র‍্যালি।"
   },
   "notes": {
     "en": "Candle 1 is a heavy bearish candle, Candle 2 is an indecision star at support, and Candle 3 is a surging bullish expansion confirming buyer dominance.",
-    "bn": "১ম ক্যান্ডেল বড় লাল, ২য় ক্যান্ডেল সাপোর্টে ছোট স্টার এবং ৩য় ক্যান্ডেল শক্তিশালী গ্রিন ক্লোজ যা বায়ারদের প্রাধান্য প্রমাণ করে।"
+    "bn": "১ম candle বড় লাল, ২য় candle support-এ ছোট স্টার এবং ৩য় candle শক্তিশালী গ্রিন close যা বায়ারদের প্রাধান্য প্রমাণ করে।"
   },
   "updatedAt": "2026-10-06T09:00:00Z",
   "candles": [
@@ -104,16 +104,16 @@
   ],
   "explanation": {
     "en": "The Morning Star is the classic bullish counterpart to the Evening Star. Candle 1 shows the final panic wave of selling. Candle 2 represents equilibrium where selling exhausts. Candle 3 acts as the confirmation catalyst, closing well above the midpoint of Candle 1, trapping sellers and triggering aggressive buy-side algorithms.",
-    "bn": "মর্নিং স্টার হলো ট্রেডিংয়ের অন্যতম নির্ভরযোগ্য ৩-ক্যান্ডেল বুলিশ রিভার্সাল। ১ম ক্যান্ডেল সেলারদের শেষ ধাক্কা দেখায়, ২য় ছোট ক্যান্ডেল বোঝায় সেলাররা ক্লান্ত, এবং ৩য় বড় গ্রিন ক্যান্ডেল ১ম ক্যান্ডেলের অর্ধেকের বেশি ওপরে ক্লোজ দিয়ে নিশ্চিত করে যে বায়াররা পুরোপুরি মার্কেট নিয়ন্ত্রণ নিয়েছে।"
+    "bn": "মর্নিং স্টার হলো ট্রেডিংয়ের অন্যতম নির্ভরযোগ্য ৩-candle bullish reversal। ১ম candle seller-দের শেষ ধাক্কা দেখায়, ২য় ছোট candle বোঝায় seller-রা ক্লান্ত, এবং ৩য় বড় গ্রিন candle ১ম candle-এর অর্ধেকের বেশি ওপরে close দিয়ে নিশ্চিত করে যে বায়াররা পুরোপুরি market নিয়ন্ত্রণ নিয়েছে।"
   },
   "keyTakeaways": [
     {
       "en": "Candle 3 must close above the 50% level of Candle 1 to validate the reversal.",
-      "bn": "৩য় ক্যান্ডেলটিকে অবশ্যই ১ম ক্যান্ডেলের বডির ৫০% লেভেলের উপরে ক্লোজ হতে হবে।"
+      "bn": "৩য় candle-টিকে অবশ্যই ১ম candle-এর body-র ৫০% level-এর উপরে close হতে হবে।"
     },
     {
       "en": "Stop loss sits safely below the lowest point of Candle 2 with minimum 1:2 R:R target.",
-      "bn": "স্টপ লস ২য় ক্যান্ডেলের সর্বনিম্ন উইকের নিচে রাখুন এবং লক্ষ্যমাত্রা অন্তত ১:২ রাখুন।"
+      "bn": "Stop loss ২য় candle-এর সর্বনিম্ন wick-এর নিচে রাখুন এবং লক্ষ্যমাত্রা অন্তত ১:২ রাখুন।"
     }
   ],
   "entry": 1.078,

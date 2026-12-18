@@ -2,7 +2,7 @@
   "id": "order-buy-limit-win-01",
   "title": {
     "en": "Buy Limit: Wait for a Better Price",
-    "bn": "Buy limit: ভালো দামের অপেক্ষা"
+    "bn": "Buy limit: ভালো price-এর অপেক্ষা"
   },
   "symbol": "EURUSD",
   "timeframe": "H1",
@@ -20,7 +20,7 @@
   ],
   "caption": {
     "en": "Price is at 1.0950 and the trader does not want to buy there. A buy limit at 1.0900 waits; price falls to it, the order fills, and the trade reaches its target.",
-    "bn": "দাম 1.0950-এ, trader সেখানে কিনতে চান না। 1.0900-এ buy limit অপেক্ষা করে; দাম নেমে এসে order fill হয়, trade target ছোঁয়।"
+    "bn": "Price 1.0950-এ, trader সেখানে কিনতে চান না। 1.0900-এ buy limit অপেক্ষা করে; price নেমে এসে order fill হয়, trade target ছোঁয়।"
   },
   "notes": {
     "en": "Illustrative synthetic data.",
@@ -28,12 +28,12 @@
   },
   "explanation": {
     "en": "A limit order buys below the market, so the entry is better, but it may never fill.",
-    "bn": "Limit order বাজারের নিচে কেনে, তাই entry ভালো হয়, কিন্তু fill না-ও হতে পারে।"
+    "bn": "Limit order market-এর নিচে কেনে, তাই entry ভালো হয়, কিন্তু fill না-ও হতে পারে।"
   },
   "keyTakeaways": [
     {
       "en": "A limit order trades certainty of price for uncertainty of fill",
-      "bn": "Limit order দামের নিশ্চয়তা নেয়, fill-এর নিশ্চয়তা ছাড়ে"
+      "bn": "Limit order price-এর নিশ্চয়তা নেয়, fill-এর নিশ্চয়তা ছাড়ে"
     }
   ],
   "updatedAt": "2026-11-05T22:00:00Z",

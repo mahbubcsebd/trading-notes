@@ -20,7 +20,7 @@
   ],
   "caption": {
     "en": "Bid 1.0900, Ask 1.0902, a 2-pip spread. A buy opens at 1.0902; closing at once sells at 1.0900, an immediate -2 pips before the market has moved at all.",
-    "bn": "Bid 1.0900, Ask 1.0902, spread 2 pip। Buy 1.0902-এ খোলে; সঙ্গে সঙ্গে বন্ধ করলে 1.0900-এ বিক্রি, বাজার একটুও না নড়েই -2 pip।"
+    "bn": "Bid 1.0900, Ask 1.0902, spread 2 pip। Buy 1.0902-এ খোলে; সঙ্গে সঙ্গে বন্ধ করলে 1.0900-এ বিক্রি, market একটুও না নড়েই -2 pip।"
   },
   "notes": {
     "en": "Illustrative synthetic data.",
@@ -28,7 +28,7 @@
   },
   "explanation": {
     "en": "Every trade starts slightly behind by the spread; price must move that far just to break even.",
-    "bn": "প্রতিটি trade spread-এর সমান পিছিয়ে শুরু হয়; breakeven-এও দামকে সেই পরিমাণ নড়তে হয়।"
+    "bn": "প্রতিটি trade spread-এর সমান পিছিয়ে শুরু হয়; breakeven-এও price-কে সেই পরিমাণ নড়তে হয়।"
   },
   "keyTakeaways": [
     {

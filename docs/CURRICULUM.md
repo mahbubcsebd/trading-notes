@@ -11,11 +11,11 @@ Chapter title: Foundations
 | # | Lesson | Level | Status | URL |
 |---|---|---|---|---|
 | 00 | Foundations: Forex-এর ভাষা ও ভিত্তি (চ্যাপ্টার পরিচিতি) | beginner | done | `/bn/learn/01-foundations/00-overview` |
-| 01 | Forex কী: মুদ্রার জোড়া, বাজার ও ঝুঁকি | beginner | done | `/bn/learn/01-foundations/01-what-is-forex` |
-| 02 | Market Participants: কারা Forex বাজারে লেনদেন করে | beginner | done | `/bn/learn/01-foundations/02-market-participants` |
+| 01 | Forex কী: মুদ্রার জোড়া, market ও ঝুঁকি | beginner | done | `/bn/learn/01-foundations/01-what-is-forex` |
+| 02 | Market Participants: কারা Forex market-এ লেনদেন করে | beginner | done | `/bn/learn/01-foundations/02-market-participants` |
 | 03 | Pips, Lots, Leverage ও Margin: দূরত্ব, আকার ও ঋণের হিসাব | beginner | done | `/bn/learn/01-foundations/03-pips-lots-leverage-margin` |
 | 04 | Spread, Commission ও Swap: trading-এর তিন খরচ | beginner | done | `/bn/learn/01-foundations/04-spread-commission-swap` |
-| 05 | Trading Sessions: কখন কোন বাজার সক্রিয় | beginner | done | `/bn/learn/01-foundations/05-trading-sessions` |
+| 05 | Trading Sessions: কখন কোন market সক্রিয় | beginner | done | `/bn/learn/01-foundations/05-trading-sessions` |
 | 06 | Chart পড়া: candle, timeframe ও trend-এর প্রথম পাঠ | beginner | done | `/bn/learn/01-foundations/06-reading-a-chart` |
 | 07 | Trading-এর ধরন, Platform ও Tools: নিজের জীবনের সঙ্গে মেলানো | beginner | done | `/bn/learn/01-foundations/07-types-of-trading-platforms-tools` |
 
@@ -28,7 +28,7 @@ Chapter title: Broker Platform Setup
 | 00 | Broker ও Platform Setup: নিরাপদে শুরুর প্রস্তুতি (চ্যাপ্টার পরিচিতি) | beginner | done | `/bn/learn/02-broker-platform-setup/00-overview` |
 | 01 | Broker কীভাবে বাছবেন: নিরাপত্তা, খরচ ও execution যাচাই | beginner | done | `/bn/learn/02-broker-platform-setup/01-broker-kivabe-choose-korbo` |
 | 02 | Demo vs Live Account: কখন, কেন, আর কীভাবে এক থেকে অন্যে যাবেন | beginner | done | `/bn/learn/02-broker-platform-setup/02-demo-vs-live-account` |
-| 03 | MT5 ও TradingView Setup: প্রথম সেটআপ ও নিরাপত্তা-সেটিংস | beginner | done | `/bn/learn/02-broker-platform-setup/03-mt5-ar-tradingview-setup` |
+| 03 | MT5 ও TradingView Setup: প্রথম setup ও নিরাপত্তা-সেটিংস | beginner | done | `/bn/learn/02-broker-platform-setup/03-mt5-ar-tradingview-setup` |
 | 04 | Order Types: Market, Limit, Stop ও সুরক্ষা-order | beginner | done | `/bn/learn/02-broker-platform-setup/04-order-types` |
 | 05 | Lot Size, Margin Call ও Stop-out: account বাঁচানোর সংখ্যা | beginner | done | `/bn/learn/02-broker-platform-setup/05-lot-size-margin-call-stop-out` |
 | 06 | বাংলাদেশে retail forex: নিয়ম ও কর যাচাইয়ের ছক (আইনি পরামর্শ নয়) | beginner | done | `/bn/learn/02-broker-platform-setup/06-bangladesh-e-retail-forex-niyom-ar-tax` |
@@ -41,11 +41,11 @@ Chapter title: Market Structure
 |---|---|---|---|---|
 | 00 | Market Structure: chart পড়ার মানচিত্র (অধ্যায় পরিচিতি) | beginner | done | `/bn/learn/03-market-structure/00-overview` |
 | 01 | Swing High ও Swing Low: chart-এর বাঁকগুলো চিনুন | beginner | done | `/bn/learn/03-market-structure/01-swing-high-low` |
-| 02 | Trend ও Range: HH/HL দিয়ে বাজারের দিক চিনুন | beginner | done | `/bn/learn/03-market-structure/02-trend-range-hhhl` |
+| 02 | Trend ও Range: HH/HL দিয়ে market-এর দিক চিনুন | beginner | done | `/bn/learn/03-market-structure/02-trend-range-hhhl` |
 | 03 | Break of Structure (BOS) ও CHOCH: trend চলছে নাকি বদলাচ্ছে | intermediate | done | `/bn/learn/03-market-structure/03-break-of-structure` |
 | 04 | Liquidity ও Stop Hunt: price কেন আপনার stop ছুঁয়ে ফেরে | intermediate | done | `/bn/learn/03-market-structure/04-liquidity-stop-hunts` |
 | 05 | Multi-Timeframe Analysis: বড় timeframe থেকে entry পর্যন্ত | intermediate | done | `/bn/learn/03-market-structure/05-multi-timeframe-analysis` |
-| 06 | Premium ও Discount: কোন দামে buy বা sell? | intermediate | done | `/bn/learn/03-market-structure/06-premium-discount-zones` |
+| 06 | Premium ও Discount: কোন price-এ buy বা sell? | intermediate | done | `/bn/learn/03-market-structure/06-premium-discount-zones` |
 
 ## 04-candlesticks
 
@@ -66,11 +66,11 @@ Chapter title: Support & Resistance
 
 | # | Lesson | Level | Status | URL |
 |---|---|---|---|---|
-| 00 | Support & Resistance: দাম কোথায় থামে তার মানচিত্র (অধ্যায় পরিচিতি) | beginner | done | `/bn/learn/05-support-resistance/00-overview` |
-| 01 | Levels vs Zones: দাম কোথায় থামে তা এলাকা দিয়ে মাপুন | beginner | done | `/bn/learn/05-support-resistance/01-levels-vs-zones` |
+| 00 | Support & Resistance: price কোথায় থামে তার মানচিত্র (অধ্যায় পরিচিতি) | beginner | done | `/bn/learn/05-support-resistance/00-overview` |
+| 01 | Levels vs Zones: price কোথায় থামে তা এলাকা দিয়ে মাপুন | beginner | done | `/bn/learn/05-support-resistance/01-levels-vs-zones` |
 | 02 | Role Reversal: ভাঙা support কীভাবে resistance হয় | beginner | done | `/bn/learn/05-support-resistance/02-role-reversal` |
 | 03 | Supply & Demand: বড় অর্ডারের zone চিনুন | intermediate | done | `/bn/learn/05-support-resistance/03-supply-demand` |
-| 04 | Trendlines & Channels (ট্রেন্ডলাইন ও চ্যানেল ট্রেডিং) | beginner | done | `/bn/learn/05-support-resistance/04-trendlines-channels` |
+| 04 | Trendlines & Channels (trendline ও চ্যানেল trading) | beginner | done | `/bn/learn/05-support-resistance/04-trendlines-channels` |
 | 05 | Fibonacci Retracement: pullback কোথায় থামতে পারে | intermediate | done | `/bn/learn/05-support-resistance/05-fibonacci-basics` |
 
 ## 06-trend-chart-patterns
@@ -79,7 +79,7 @@ Chapter title: Trend Chart Patterns
 
 | # | Lesson | Level | Status | URL |
 |---|---|---|---|---|
-| 00 | Chart Patterns: দামের আকৃতি পড়ার কৌশল (চ্যাপ্টার পরিচিতি) | intermediate | done | `/bn/learn/06-trend-chart-patterns/00-overview` |
+| 00 | Chart Patterns: price-এর আকৃতি পড়ার কৌশল (চ্যাপ্টার পরিচিতি) | intermediate | done | `/bn/learn/06-trend-chart-patterns/00-overview` |
 | 01 | Reversal Patterns: Double Top, Double Bottom ও Head and Shoulders | intermediate | done | `/bn/learn/06-trend-chart-patterns/01-reversal-patterns` |
 | 02 | Continuation Patterns: Flag, Triangle, Wedge ও Pennant | intermediate | done | `/bn/learn/06-trend-chart-patterns/02-continuation-patterns` |
 | 03 | Range Breakout: সত্যিকারের breakout চেনার ৩টি শর্ত | intermediate | done | `/bn/learn/06-trend-chart-patterns/03-range-breakout` |
@@ -91,7 +91,7 @@ Chapter title: Technical Indicators
 
 | # | Lesson | Level | Status | URL |
 |---|---|---|---|---|
-| 00 | Technical Indicators: দাম থেকে তৈরি সহায়ক যন্ত্র (চ্যাপ্টার পরিচিতি) | beginner | done | `/bn/learn/07-technical-indicators/00-overview` |
+| 00 | Technical Indicators: price থেকে তৈরি সহায়ক যন্ত্র (চ্যাপ্টার পরিচিতি) | beginner | done | `/bn/learn/07-technical-indicators/00-overview` |
 | 01 | Moving Average: Trend-এর দিক ও Pullback-এর জায়গা চেনা | beginner | done | `/bn/learn/07-technical-indicators/01-moving-averages-crossover` |
 | 02 | RSI: Momentum পড়া ও Divergence-এর সঠিক ব্যবহার | intermediate | done | `/bn/learn/07-technical-indicators/02-rsi-divergence` |
 | 03 | MACD: Momentum-এর পরিবর্তন পড়ার সহজ গাইড | intermediate | done | `/bn/learn/07-technical-indicators/03-macd` |
@@ -140,7 +140,7 @@ Chapter title: Trade Management Execution
 | 01 | Stop Loss Placement: কোথায় বসালে idea ভুল প্রমাণ হয় | beginner | done | `/bn/learn/10-trade-management-execution/01-stop-loss-placement` |
 | 02 | Take Profit ও Partial Close: লাভ কোথায় ও কতটা নেবেন | intermediate | done | `/bn/learn/10-trade-management-execution/02-take-profit-partial-close` |
 | 03 | Trailing Stop: চলমান লাভ রক্ষার নিয়ম | intermediate | done | `/bn/learn/10-trade-management-execution/03-trailing-stop` |
-| 04 | Slippage, Requote ও Spread Widening: Order আসলে কোন দামে পূরণ হয় | intermediate | done | `/bn/learn/10-trade-management-execution/04-slippage-requote-spread-widening` |
+| 04 | Slippage, Requote ও Spread Widening: Order আসলে কোন price-এ পূরণ হয় | intermediate | done | `/bn/learn/10-trade-management-execution/04-slippage-requote-spread-widening` |
 | 05 | কখন Exit করবেন: লিখিত কারণ ছাড়া trade বন্ধ নয় | intermediate | done | `/bn/learn/10-trade-management-execution/05-trade-kokhon-exit-korbo` |
 
 ## 11-fundamental-intermarket-analysis
@@ -149,11 +149,11 @@ Chapter title: Fundamental Intermarket Analysis
 
 | # | Lesson | Level | Status | URL |
 |---|---|---|---|---|
-| 00 | Fundamental ও Intermarket Analysis: খবর ও বাজারের সম্পর্ক (চ্যাপ্টার পরিচিতি) | intermediate | done | `/bn/learn/11-fundamental-intermarket-analysis/00-overview` |
+| 00 | Fundamental ও Intermarket Analysis: খবর ও market-এর সম্পর্ক (চ্যাপ্টার পরিচিতি) | intermediate | done | `/bn/learn/11-fundamental-intermarket-analysis/00-overview` |
 | 01 | Central Bank, সুদের হার ও Inflation: মুদ্রা কেন নড়ে | intermediate | done | `/bn/learn/11-fundamental-intermarket-analysis/01-central-bank-interest-rate-inflation` |
 | 02 | Economic Calendar: NFP, CPI ও FOMC কীভাবে পড়বেন | intermediate | done | `/bn/learn/11-fundamental-intermarket-analysis/02-economic-calendar-nfp-cpi-fomc` |
 | 03 | Currency Strength ও DXY: ডলারের শক্তি কীভাবে পড়বেন | intermediate | done | `/bn/learn/11-fundamental-intermarket-analysis/03-currency-strength-dxy` |
-| 04 | Risk-on / Risk-off: বাজারে সাহস না ভয় | intermediate | done | `/bn/learn/11-fundamental-intermarket-analysis/04-risk-on-risk-off` |
+| 04 | Risk-on / Risk-off: market-এ সাহস না ভয় | intermediate | done | `/bn/learn/11-fundamental-intermarket-analysis/04-risk-on-risk-off` |
 | 05 | Gold বনাম DXY: উল্টো সম্পর্ক ও তার সীমা | intermediate | done | `/bn/learn/11-fundamental-intermarket-analysis/05-correlation-gold-vs-dxy` |
 | 06 | News Trade: করবেন নাকি এড়াবেন | intermediate | done | `/bn/learn/11-fundamental-intermarket-analysis/06-news-trade-avoid-korbo` |
 
@@ -177,8 +177,8 @@ Chapter title: Gold (XAUUSD)
 
 | # | Lesson | Level | Status | URL |
 |---|---|---|---|---|
-| 00 | Gold (XAUUSD): বাজারের সবচেয়ে চঞ্চল জিনিসের সঙ্গে পরিচয় (চ্যাপ্টার পরিচিতি) | beginner | done | `/bn/learn/13-gold-xauusd/00-overview` |
-| 01 | Why Gold Moves: সোনার দাম কীসে ওঠে-নামে | beginner | done | `/bn/learn/13-gold-xauusd/01-why-gold-moves` |
+| 00 | Gold (XAUUSD): market-এর সবচেয়ে চঞ্চল জিনিসের সঙ্গে পরিচয় (চ্যাপ্টার পরিচিতি) | beginner | done | `/bn/learn/13-gold-xauusd/00-overview` |
+| 01 | Why Gold Moves: সোনার price কীসে ওঠে-নামে | beginner | done | `/bn/learn/13-gold-xauusd/01-why-gold-moves` |
 | 02 | Gold Contract Spec ও Pip Value: $1 নড়লে কত টাকা | beginner | done | `/bn/learn/13-gold-xauusd/02-gold-contract-spec-pip-value` |
 | 03 | DXY ও US Yields: ডলার ও সুদের হার gold-কে কীভাবে ঠেলে | intermediate | done | `/bn/learn/13-gold-xauusd/03-dxy-us-yields` |
 | 04 | Safe-Haven Flow: ভয়ের খবরে gold কেন ওঠে | intermediate | done | `/bn/learn/13-gold-xauusd/04-safe-haven-flow-geopolitical-event` |
@@ -198,7 +198,7 @@ Chapter title: Trading Plan System
 | 00 | Trading Plan ও System: আবেগের বদলে লিখিত নিয়ম (চ্যাপ্টার পরিচিতি) | beginner | done | `/bn/learn/14-trading-plan-system/00-overview` |
 | 01 | Trading Plan Template: এক পাতার লিখিত নিয়ম | beginner | done | `/bn/learn/14-trading-plan-system/01-trading-plan-template` |
 | 02 | Entry, Exit ও Risk Rules: এক পাতায় সংখ্যা সহ নিয়ম | beginner | done | `/bn/learn/14-trading-plan-system/02-entry-exit-risk-rules-ek-page-e` |
-| 03 | Pre-Trade Checklist: বাজার, হিসাব ও নিজের অবস্থা — তিন স্তরের ছাঁকনি | beginner | done | `/bn/learn/14-trading-plan-system/03-pre-trade-checklist` |
+| 03 | Pre-Trade Checklist: market, হিসাব ও নিজের অবস্থা — তিন স্তরের ছাঁকনি | beginner | done | `/bn/learn/14-trading-plan-system/03-pre-trade-checklist` |
 | 04 | Daily ও Weekly Routine: plan-কে সময়সূচিতে বসানো | beginner | done | `/bn/learn/14-trading-plan-system/04-daily-weekly-routine` |
 | 05 | কখন Trading বন্ধ করবেন: থামার নিয়ম আগে লিখুন | beginner | done | `/bn/learn/14-trading-plan-system/05-kokhon-trading-bondho-korbo` |
 
@@ -223,11 +223,11 @@ Chapter title: Trading Methodologies
 | # | Lesson | Level | Status | URL |
 |---|---|---|---|---|
 | 00 | Trading Methodology: আটটি পদ্ধতি, এক chart (চ্যাপ্টার পরিচিতি) | intermediate | done | `/bn/learn/16-trading-methodologies/00-overview` |
-| 01 | Price Action: দাম আর candle দিয়ে market পড়া — বাংলায় সহজ গাইড | beginner | done | `/bn/learn/16-trading-methodologies/01-price-action` |
+| 01 | Price Action: price আর candle দিয়ে market পড়া — বাংলায় সহজ গাইড | beginner | done | `/bn/learn/16-trading-methodologies/01-price-action` |
 | 02 | Indicator-Based Trading: সূত্র দিয়ে market মাপা — বাংলায় সহজ গাইড | beginner | done | `/bn/learn/16-trading-methodologies/02-indicator-based-trading` |
 | 03 | Wyckoff Method: Accumulation ও Distribution — বাংলায় সহজ গাইড | intermediate | done | `/bn/learn/16-trading-methodologies/03-wyckoff-method` |
 | 04 | Volume Spread Analysis (VSA): প্রতিটি bar-এর শক্তি-দুর্বলতা — বাংলায় সহজ গাইড | intermediate | done | `/bn/learn/16-trading-methodologies/04-volume-spread-analysis` |
-| 05 | Volume Profile: কোন দামে market একমত হয়েছে — বাংলায় সহজ গাইড | intermediate | done | `/bn/learn/16-trading-methodologies/05-volume-profile` |
+| 05 | Volume Profile: কোন price-এ market একমত হয়েছে — বাংলায় সহজ গাইড | intermediate | done | `/bn/learn/16-trading-methodologies/05-volume-profile` |
 | 06 | SMC / ICT: Liquidity আর institutional price delivery — বাংলায় সহজ গাইড | advanced | done | `/bn/learn/16-trading-methodologies/06-smc-ict` |
 | 07 | Elliott Wave: ভিড়ের ঢেউ গুনে market পড়া — বাংলায় সহজ গাইড | advanced | done | `/bn/learn/16-trading-methodologies/07-elliott-wave` |
 | 08 | Harmonic Patterns: Fibonacci অনুপাতে আঁকা pattern — বাংলায় সহজ গাইড | intermediate | done | `/bn/learn/16-trading-methodologies/08-harmonic-patterns` |
@@ -266,7 +266,7 @@ Chapter title: SMC / ICT in Depth
 | 01 | SMC Market Structure: কোন ভাঙা BOS, কোনটা CHoCH | intermediate | done | `/bn/learn/19-smc-ict/01-market-structure` |
 | 02 | Liquidity ও Sweep: stop কোথায় জমে, কখন নেওয়া হয় | intermediate | done | `/bn/learn/19-smc-ict/02-liquidity-sweeps` |
 | 03 | Order Block ও FVG: কোন zone প্রাসঙ্গিক, কোনটা শুধু gap | advanced | done | `/bn/learn/19-smc-ict/03-order-block-fvg` |
-| 04 | Premium, Discount ও OTE: কোন দামে entry নেবেন | advanced | done | `/bn/learn/19-smc-ict/04-premium-discount` |
+| 04 | Premium, Discount ও OTE: কোন price-এ entry নেবেন | advanced | done | `/bn/learn/19-smc-ict/04-premium-discount` |
 | 05 | Session ও Kill Zone: দিনের কোন সময়ে SMC/ICT খুঁজবেন | advanced | done | `/bn/learn/19-smc-ict/05-sessions-kill-zones` |
 | 06 | Power of 3 (AMD): Accumulation, Manipulation, Distribution | advanced | done | `/bn/learn/19-smc-ict/06-power-of-3` |
 | 07 | SMC/ICT Entry Model: Sweep, CHoCH, FVG ও Silver Bullet | advanced | done | `/bn/learn/19-smc-ict/07-entry-models` |

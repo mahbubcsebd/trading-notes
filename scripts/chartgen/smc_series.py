@@ -88,7 +88,7 @@ def ms_charts():
     m = meta("smc-ms-02", T("A wick above the high is not a BOS", "High-এর ওপরে শুধু wick মানে BOS নয়"),
              "neutral", None, ["XAUUSD", "smc", "bos", "failure"],
              T("XAUUSD H1 (synthetic): one bar's wick pokes above the previous high but closes below it. No BOS; price falls back.",
-               "XAUUSD H1 (কাল্পনিক): একটি bar-এর wick আগের high ছাড়ায় কিন্তু নিচে close হয়। BOS নয়; দাম নেমে যায়।"),
+               "XAUUSD H1 (কাল্পনিক): একটি bar-এর wick আগের high ছাড়ায় কিন্তু নিচে close হয়। BOS নয়; price নেমে যায়।"),
              T("Rule used in this series: a break of structure needs a candle body close beyond the swing. A wick alone is a sweep candidate.",
                "এই series-এর নিয়ম: structure break-এ swing-এর বাইরে candle body close লাগে। শুধু wick হলো sweep-এর প্রার্থী।"),
              [hline(lvl, "Previous high", GREY), mk(wick, "Wick only", below=False)],
@@ -115,10 +115,10 @@ def equal_highs(seed, start=2300):
 def liq_charts():
     b, v, rng, level, ts, sweep = equal_highs(181)
     leg(b, v, rng, 8, 2296)
-    m = meta("smc-liq-01", T("Equal highs swept, then price falls", "Equal high sweep, তারপর দাম নামে"),
+    m = meta("smc-liq-01", T("Equal highs swept, then price falls", "Equal high sweep, তারপর price নামে"),
              "bearish", None, ["XAUUSD", "smc", "liquidity", "sweep"],
              T("XAUUSD H1 (synthetic): three touches of the same high, buy stops rest above. One bar runs above them and closes back below (sweep), then price falls.",
-               "XAUUSD H1 (কাল্পনিক): একই high তিনবার ছোঁয়া, ওপরে buy stop জমে। একটি bar সেগুলো ছাড়িয়ে আবার নিচে close হয় (sweep), তারপর দাম নামে।"),
+               "XAUUSD H1 (কাল্পনিক): একই high তিনবার ছোঁয়া, ওপরে buy stop জমে। একটি bar সেগুলো ছাড়িয়ে আবার নিচে close হয় (sweep), তারপর price নামে।"),
              T("Equal highs are visible, so stops gather just above them. A sweep takes those orders; what happens next decides whether it was a sweep or a real breakout.",
                "Equal high চোখে পড়ে, তাই stop ঠিক ওপরে জমে। Sweep সেই order নেয়; পরে কী হয় তাই ঠিক করে এটা sweep ছিল না আসল breakout।"),
              [hline(level, "BSL: equal highs", GREY), mk(ts[0], "1", below=False), mk(ts[1], "2", below=False),
@@ -137,7 +137,7 @@ def liq_charts():
     m = meta("smc-liq-02", T("The 'sweep' that was a real breakout", "যে 'sweep' আসলে ছিল সত্যিকারের breakout"),
              "bearish", "loss", ["XAUUSD", "smc", "liquidity", "sweep", "failure"],
              T(f"XAUUSD H1 (synthetic): same picture as the previous chart, but the sell at {entry} fails. Buyers keep control, price closes above the high, stop {stop} is hit.",
-               f"XAUUSD H1 (কাল্পনিক): আগের chart-এর মতোই ছবি, কিন্তু {entry}-এ sell ব্যর্থ। Buyer নিয়ন্ত্রণ ছাড়েনি, দাম high-এর ওপরে close হয়, stop {stop} লাগে।"),
+               f"XAUUSD H1 (কাল্পনিক): আগের chart-এর মতোই ছবি, কিন্তু {entry}-এ sell ব্যর্থ। Buyer নিয়ন্ত্রণ ছাড়েনি, price high-এর ওপরে close হয়, stop {stop} লাগে।"),
              T("A sweep alone is not a signal. Without a following structure break (CHoCH) the same candle can be the start of a breakout.",
                "শুধু sweep কোনো সংকেত নয়। পরে structure break (CHoCH) না এলে একই candle breakout-এর শুরুও হতে পারে।"),
              [hline(level, "BSL", GREY), mk(sweep, "Looks like a sweep", below=False), mk(trig, "Sell", below=False),
@@ -173,9 +173,9 @@ def ob_chart():
     m = meta("smc-ob-01", T("Order block and FVG: impulse, return, reaction", "Order block ও FVG: impulse, ফেরা, reaction"),
              "bullish", "win", ["XAUUSD", "smc", "order-block", "fvg"],
              T(f"XAUUSD H1 (synthetic): the last down candle before a strong impulse (OB) and the gap the impulse leaves (FVG). The impulse closes above the previous high (BOS). Price returns to the FVG; buy at {entry}, stop below the OB low.",
-               f"XAUUSD H1 (কাল্পনিক): শক্তিশালী impulse-এর আগের শেষ down candle (OB) আর impulse-এর রেখে যাওয়া gap (FVG)। Impulse আগের high-এর ওপরে close করে (BOS)। দাম FVG-তে ফেরে; {entry}-এ buy, stop OB low-র নিচে।"),
+               f"XAUUSD H1 (কাল্পনিক): শক্তিশালী impulse-এর আগের শেষ down candle (OB) আর impulse-এর রেখে যাওয়া gap (FVG)। Impulse আগের high-এর ওপরে close করে (BOS)। Price FVG-তে ফেরে; {entry}-এ buy, stop OB low-র নিচে।"),
              T("OB and FVG are zones where the impulse started and where it moved too fast. The BOS is what makes them relevant; without it they are just a candle and a gap.",
-               "OB আর FVG হলো সেই zone যেখান থেকে impulse শুরু ও যেখানে দাম খুব দ্রুত গেছে। BOS-ই এদের প্রাসঙ্গিক করে; তা ছাড়া এগুলো শুধু একটি candle আর একটি gap।"),
+               "OB আর FVG হলো সেই zone যেখান থেকে impulse শুরু ও যেখানে price খুব দ্রুত গেছে। BOS-ই এদের প্রাসঙ্গিক করে; তা ছাড়া এগুলো শুধু একটি candle আর একটি gap।"),
              [zone(ob, obc["h"], ob + 3, obc["l"], "OB", GREEN), zone(ob, fvg_hi, ob + 8, fvg_lo, "FVG", BLUE),
               mk(bos, "BOS", below=False), mk(trig, "Buy"), hline(stop, f"Stop {stop}", RED)],
              T("Impulse + BOS first, zone second", "আগে impulse + BOS, তারপর zone"), ["03-order-block-fvg"], ctype="trade-setup", tf="H1")
@@ -203,12 +203,12 @@ def pd_chart():
     m = meta("smc-pd-01", T("Dealing range: premium, discount and the OTE zone", "Dealing range: premium, discount ও OTE zone"),
              "bullish", "win", ["XAUUSD", "smc", "premium-discount", "ote"],
              T(f"XAUUSD H1 (synthetic): range {lo}–{hi}, equilibrium {eq}. Price retraces into the discount half, inside the 0.62–0.79 zone ({ote_lo}–{ote_hi}). Buy at {entry}, stop {stop} below the range low, target near the high.",
-               f"XAUUSD H1 (কাল্পনিক): range {lo}–{hi}, equilibrium {eq}। দাম discount অংশে, 0.62–0.79 zone-এর ({ote_lo}–{ote_hi}) ভেতরে ফেরে। {entry}-এ buy, stop range low-র নিচে {stop}, target high-এর কাছে।"),
+               f"XAUUSD H1 (কাল্পনিক): range {lo}–{hi}, equilibrium {eq}। Price discount অংশে, 0.62–0.79 zone-এর ({ote_lo}–{ote_hi}) ভেতরে ফেরে। {entry}-এ buy, stop range low-র নিচে {stop}, target high-এর কাছে।"),
              T("Buying in discount and selling in premium gives a better entry price and a closer stop. Direction still comes from structure, not from the zone.",
-               "Discount-এ buy আর premium-এ sell ভালো entry দাম ও কাছের stop দেয়। দিক তবু structure থেকে আসে, zone থেকে নয়।"),
+               "Discount-এ buy আর premium-এ sell ভালো entry price ও কাছের stop দেয়। দিক তবু structure থেকে আসে, zone থেকে নয়।"),
              [hline(hi, "Range high", GREY), hline(eq, f"EQ {eq}", GOLD, "solid"), hline(lo, "Range low", GREY),
               zone(trig - 2, ote_hi, trig + 6, ote_lo, "OTE", GOLD), mk(trig, "Buy"), hline(stop, f"Stop {stop}", RED)],
-             T("Direction from structure, price from the zone", "দিক structure থেকে, দাম zone থেকে"), ["04-premium-discount"], ctype="trade-setup", tf="H1")
+             T("Direction from structure, price from the zone", "দিক structure থেকে, price zone থেকে"), ["04-premium-discount"], ctype="trade-setup", tf="H1")
     save(m, b, trade=dict(entry=entry, stop=stop, target=target, side="long", trigger_index=trig, expect="win"))
 
 
@@ -231,9 +231,9 @@ def pd_fail_chart():
     m = meta("smc-pd-02", T("Discount is not a reason: the range itself breaks", "Discount নিজে কারণ নয়: range-ই ভেঙে যায়"),
              "bullish", "loss", ["XAUUSD", "smc", "premium-discount", "failure"],
              T(f"XAUUSD H1 (synthetic): buy in the OTE zone at {entry}, but the retracement never ends. Price closes below the range low and the stop at {stop} is hit.",
-               f"XAUUSD H1 (কাল্পনিক): OTE zone-এ {entry}-এ buy, কিন্তু retracement থামে না। দাম range low-র নিচে close হয়, stop {stop} লাগে।"),
+               f"XAUUSD H1 (কাল্পনিক): OTE zone-এ {entry}-এ buy, কিন্তু retracement থামে না। Price range low-র নিচে close হয়, stop {stop} লাগে।"),
              T("Discount only says the price is cheaper inside the range. If the range low breaks, the range is gone and the zone means nothing.",
-               "Discount শুধু বলে range-এর ভেতরে দাম সস্তা। Range low ভাঙলে range-ই নেই, আর zone-এর কোনো অর্থ থাকে না।"),
+               "Discount শুধু বলে range-এর ভেতরে price সস্তা। Range low ভাঙলে range-ই নেই, আর zone-এর কোনো অর্থ থাকে না।"),
              [hline(hi, "Range high", GREY), hline(lo, "Range low", GREY),
               zone(trig - 2, ote_hi, trig + 6, ote_lo, "OTE", GOLD), mk(trig, "Buy"), hline(stop, f"Stop {stop}", RED)],
              T("Stop beyond the range low: that is where the idea ends", "Stop range low-র বাইরে: সেখানেই idea শেষ"), ["04-premium-discount"], ctype="trade-setup", tf="H1")
@@ -305,7 +305,7 @@ def day_fail_chart():
     al = min(b.candles[i]["l"] for i in range(8))
     assert min(b.candles[i]["l"] for i in range(8, 24)) > al, "never returns below the Asia low"
     top, bot = max(k["h"] for k in b.candles), min(k["l"] for k in b.candles)
-    m = meta("smc-sess-02", T("The day that did not reverse", "যে দিনে দাম উল্টোয়নি"),
+    m = meta("smc-sess-02", T("The day that did not reverse", "যে দিনে price উল্টোয়নি"),
              "bullish", None, ["XAUUSD", "smc", "sessions", "failure"],
              T("XAUUSD H1 (synthetic): the same Asia range, but London breaks the high and keeps going. Selling the 'sweep' in the London kill zone would fail all day.",
                "XAUUSD H1 (কাল্পনিক): একই Asia range, কিন্তু London high ভেঙে চলতেই থাকে। London kill zone-এ 'sweep' ভেবে sell করলে সারাদিন ব্যর্থ হত।"),

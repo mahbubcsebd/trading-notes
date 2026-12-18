@@ -23,11 +23,11 @@
   "lessonSlugs": [],
   "caption": {
     "en": "Illustrative synthetic EURUSD H1: a clean three inside down at an old high, shorted at the third close with a stop only 1 pip above the mother's high. At the daily rollover, spreads widen and a thin spike takes the stop; price then falls as expected.",
-    "bn": "শিক্ষামূলক কাল্পনিক EURUSD H1: পুরোনো high-এ পরিষ্কার three inside down, তৃতীয় close-এ short, stop mother-এর high-এর মাত্র 1 pip উপরে। Daily rollover-এ spread চওড়া হয়, একটি সরু spike stop নেয়; তারপর দাম প্রত্যাশামতো নামে।"
+    "bn": "শিক্ষামূলক কাল্পনিক EURUSD H1: পুরোনো high-এ পরিষ্কার three inside down, তৃতীয় close-এ short, stop mother-এর high-এর মাত্র 1 pip উপরে। Daily rollover-এ spread চওড়া হয়, একটি সরু spike stop নেয়; তারপর price প্রত্যাশামতো নামে।"
   },
   "notes": {
     "en": "Illustrative synthetic data, not a real market record.",
-    "bn": "শিক্ষামূলক কাল্পনিক ডেটা, বাস্তব মার্কেটের রেকর্ড নয়।"
+    "bn": "শিক্ষামূলক কাল্পনিক ডেটা, বাস্তব market-এর রেকর্ড নয়।"
   },
   "updatedAt": "2026-11-06T12:00:00Z",
   "annotations": [
@@ -97,7 +97,7 @@
   ],
   "explanation": {
     "en": "Candles 14-16 form a clean three inside down at the old high. The stop sat just 1 pip above the mother's high. Candle 18 is the daily rollover hour, when spreads widen sharply: a thin spike touches the stop. Short trades are closed on the ask price, which rises with the spread. A buffer of about 6 pips would have survived and reached 2R.",
-    "bn": "১৪-১৬ নম্বর candle পুরোনো high-এ পরিষ্কার three inside down। Stop ছিল mother-এর high-এর মাত্র 1 pip উপরে। ১৮ নম্বর daily rollover-এর ঘণ্টা, যখন spread হঠাৎ চওড়া হয়: একটি সরু spike stop ছোঁয়। Short trade ask দামে বন্ধ হয়, যা spread-এর সঙ্গে ওঠে। প্রায় 6 pip buffer থাকলে trade টিকে 2R ছুঁত।"
+    "bn": "১৪-১৬ নম্বর candle পুরোনো high-এ পরিষ্কার three inside down। Stop ছিল mother-এর high-এর মাত্র 1 pip উপরে। ১৮ নম্বর daily rollover-এর ঘণ্টা, যখন spread হঠাৎ চওড়া হয়: একটি সরু spike stop ছোঁয়। Short trade ask price-এ বন্ধ হয়, যা spread-এর সঙ্গে ওঠে। প্রায় 6 pip buffer থাকলে trade টিকে 2R ছুঁত।"
   },
   "keyTakeaways": [
     {

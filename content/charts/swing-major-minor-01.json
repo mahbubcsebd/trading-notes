@@ -2,7 +2,7 @@
   "id": "swing-major-minor-01",
   "title": {
     "en": "Major vs Minor Swings",
-    "bn": "বড় (Major) বনাম ছোট (Minor) সুইং"
+    "bn": "বড় (Major) বনাম ছোট (Minor) swing"
   },
   "symbol": "EURUSD",
   "timeframe": "H1",
@@ -19,7 +19,7 @@
   ],
   "caption": {
     "en": "Small dots = minor swings (noise). Arrows = major swings that define the structure.",
-    "bn": "ছোট বিন্দু = মাইনর সুইং (নয়েজ)। তীর = মেজর সুইং, যেগুলো স্ট্রাকচার তৈরি করে।"
+    "bn": "ছোট বিন্দু = মাইনর swing (নয়েজ)। তীর = মেজর swing, যেগুলো structure তৈরি করে।"
   },
   "notes": {
     "en": "Illustrative synthetic data.",
@@ -417,12 +417,12 @@
   ],
   "explanation": {
     "en": "The same chart contains many tiny swings. Only the larger ones matter for structure.",
-    "bn": "একই চার্টে অনেক ছোট সুইং থাকে। স্ট্রাকচারের জন্য শুধু বড়গুলো গুরুত্বপূর্ণ।"
+    "bn": "একই chart-এ অনেক ছোট swing থাকে। Structure-এর জন্য শুধু বড়গুলো গুরুত্বপূর্ণ।"
   },
   "keyTakeaways": [
     {
       "en": "Ignore minor swings when mapping trend",
-      "bn": "ট্রেন্ড বোঝার সময় মাইনর সুইং বাদ দিন"
+      "bn": "Trend বোঝার সময় মাইনর swing বাদ দিন"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "id": "hammer-01",
   "title": {
     "en": "Bullish Hammer at Major Support Floor",
-    "bn": "মেজর সাপোর্টে বুলিশ হ্যামার — আগ্রাসী রিজেকশন"
+    "bn": "মেজর support-এ bullish হ্যামার — আগ্রাসী rejection"
   },
   "symbol": "GBPUSD",
   "timeframe": "H1",
@@ -22,11 +22,11 @@
   ],
   "caption": {
     "en": "Textbook hammer candle at strong support level showing massive buyer rejection of the lows.",
-    "bn": "শক্তিশালী সাপোর্টে ক্লাসিক হ্যামার ক্যান্ডেল যা প্রমাণ করে নিচের প্রাইসে বায়ারদের তীব্র চাহিদা তৈরি হয়েছে।"
+    "bn": "শক্তিশালী support-এ ক্লাসিক হ্যামার candle যা প্রমাণ করে নিচের price-এ বায়ারদের তীব্র চাহিদা তৈরি হয়েছে।"
   },
   "notes": {
     "en": "Long lower wick (over 2x body height) proves sellers completely failed to hold lower prices.",
-    "bn": "বডির চেয়ে দ্বিগুণেরও বড় নিচের উইক প্রমাণ করে সেলাররা প্রাইস ধরে রাখতে সম্পূর্ণ ব্যর্থ হয়েছে।"
+    "bn": "Body-র চেয়ে দ্বিগুণেরও বড় নিচের wick প্রমাণ করে seller-রা price ধরে রাখতে সম্পূর্ণ ব্যর্থ হয়েছে।"
   },
   "updatedAt": "2026-10-07T10:00:00Z",
   "candles": [
@@ -112,16 +112,16 @@
   ],
   "explanation": {
     "en": "A Hammer pattern emerges at the trough of a downtrend. During the session, sellers pushed price aggressively down, but buyers stepped in forcefully, driving the price back up to close near the session high. The long lower shadow represents a liquidity sweep and wholesale rejection of lower prices.",
-    "bn": "ডাউনট্রেন্ডের নিচে হ্যামার তৈরি হওয়া অত্যন্ত শক্তিশালী রিভার্সাল ইঙ্গিত। সেশনের শুরুতে সেলাররা প্রাইস অনেক নিচে নামিয়ে দিলেও শেষ পর্যন্ত বায়াররা বিপুল শক্তিতে প্রবেশ করে ওপেনিং প্রাইসের কাছাকাছি বা উপরে ক্লোজ করায়। দীর্ঘ নিচের উইকটি প্রমাণ করে বিক্রেতারা শক্তি হারিয়ে ফেলেছে।"
+    "bn": "Downtrend-এর নিচে হ্যামার তৈরি হওয়া অত্যন্ত শক্তিশালী reversal ইঙ্গিত। Session-এর শুরুতে seller-রা price অনেক নিচে নামিয়ে দিলেও শেষ পর্যন্ত বায়াররা বিপুল শক্তিতে প্রবেশ করে opening price-এর কাছাকাছি বা উপরে close করায়। দীর্ঘ নিচের wick-টি প্রমাণ করে বিক্রেতারা শক্তি হারিয়ে ফেলেছে।"
   },
   "keyTakeaways": [
     {
       "en": "Lower wick must be at least twice the length of the real body with minimal/no upper wick.",
-      "bn": "নিচের উইকটি অবশ্যই রিয়েল বডির অন্তত দ্বিগুণ লম্বা হতে হবে এবং উপরের উইক খুব ছোট বা শূন্য হতে হবে।"
+      "bn": "নিচের wick-টি অবশ্যই রিয়েল body-র অন্তত দ্বিগুণ লম্বা হতে হবে এবং উপরের wick খুব ছোট বা শূন্য হতে হবে।"
     },
     {
       "en": "Enter above the hammer high with stop loss comfortably below the low wick.",
-      "bn": "হ্যামারের হাই ব্রেক করলে বাই এন্ট্রি নিন এবং স্টপ লস নিচের উইকের কিছুটা নিচে নিরাপদ দূরত্বে রাখুন।"
+      "bn": "হ্যামারের হাই ব্রেক করলে বাই entry নিন এবং stop loss নিচের wick-এর কিছুটা নিচে নিরাপদ দূরত্বে রাখুন।"
     }
   ],
   "entry": 1.264,

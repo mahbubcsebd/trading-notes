@@ -61,18 +61,18 @@ export const homeExtraCopy: Record<Locale, HomeExtraCopy> = {
   },
   bn: {
     workspaceEyebrow: "আপনার ওয়ার্কস্পেস",
-    workspaceTitle: "নোটস ও জার্নাল",
+    workspaceTitle: "নোটস ও journal",
     latestNotes: "সর্বশেষ নোট",
     allNotes: "সব নোট",
     journalEyebrow: "Trade journal",
     journalTitle: "Trade লগ করুন, R-এ মাপুন",
     journalDesc:
       "Checklist, win rate, drawdown, equity curve আর plan discipline। ডেটা থাকে আপনার ব্রাউজারে, যেকোনো সময় export করা যায়।",
-    openJournal: "জার্নাল খুলুন",
+    openJournal: "Journal খুলুন",
     aboutEyebrow: "পরিচিতি",
     aboutTitle: "যে এখনো শিখছে, তার নোট",
     aboutP1:
-      "শুরুতে আমার যে জার্নালটা দরকার ছিল, TradeNotes সেটাই: ছোট লেসন, চার্টের উদাহরণ, আর নিয়মের পাশে লিখে রাখা ভুলগুলো।",
+      "শুরুতে আমার যে journal-টা দরকার ছিল, TradeNotes সেটাই: ছোট লেসন, chart-এর উদাহরণ, আর নিয়মের পাশে লিখে রাখা ভুলগুলো।",
     aboutP2:
       "এখানে Forex আর Gold নিয়ে ইংরেজি ও বাংলায় লেখা আছে। এখানকার কোনো কিছুই signal বা সুপারিশ নয়।",
     readMore: "আরও পড়ুন",
@@ -85,11 +85,11 @@ export const homeExtraCopy: Record<Locale, HomeExtraCopy> = {
       },
       {
         q: "আমার কি আগে অভিজ্ঞতা লাগবে?",
-        a: "না। প্রথম চ্যাপ্টারগুলো শুরু হয় বাজার কীভাবে কাজ করে সেখান থেকে, তারপর structure আর key level পড়া পর্যন্ত যায়।",
+        a: "না। প্রথম চ্যাপ্টারগুলো শুরু হয় market কীভাবে কাজ করে সেখান থেকে, তারপর structure আর key level পড়া পর্যন্ত যায়।",
       },
       {
-        q: "চার্টগুলো কি আসল?",
-        a: "এই সাইটের চার্টগুলো synthetic উদাহরণ, সেভাবেই চিহ্নিত করা, একটি ধারণা বোঝানোর জন্য বানানো। এগুলো কোনো সুপারিশ নয়।",
+        q: "Chart-গুলো কি আসল?",
+        a: "এই সাইটের chart-গুলো synthetic উদাহরণ, সেভাবেই চিহ্নিত করা, একটি ধারণা বোঝানোর জন্য বানানো। এগুলো কোনো সুপারিশ নয়।",
       },
       {
         q: "কোন কোন ভাষা আছে?",

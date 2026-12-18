@@ -15,11 +15,11 @@
   ],
   "title": {
     "en": "Range: sideways market",
-    "bn": "রেঞ্জ: পাশাপাশি চলা বাজার"
+    "bn": "Range: পাশাপাশি চলা market"
   },
   "caption": {
     "en": "Price bounces between a ceiling and a floor; no higher highs or lower lows develop.",
-    "bn": "দাম ছাদ ও মেঝের মধ্যে ওঠানামা করে; নতুন HH বা LL তৈরি হয় না।"
+    "bn": "Price ছাদ ও মেঝের মধ্যে ওঠানামা করে; নতুন HH বা LL তৈরি হয় না।"
   },
   "notes": {
     "en": "Illustrative synthetic data.",
@@ -326,12 +326,12 @@
   ],
   "explanation": {
     "en": "Repeated tests of a similar high and low without breaking either mark a range.",
-    "bn": "প্রায় একই হাই ও লো বারবার ছুঁয়ে কোনোটি না ভাঙলে সেটি রেঞ্জ।"
+    "bn": "প্রায় একই হাই ও লো বারবার ছুঁয়ে কোনোটি না ভাঙলে সেটি range।"
   },
   "keyTakeaways": [
     {
       "en": "Range = no trend",
-      "bn": "রেঞ্জ = ট্রেন্ডহীন"
+      "bn": "Range = trend-হীন"
     }
   ]
 }

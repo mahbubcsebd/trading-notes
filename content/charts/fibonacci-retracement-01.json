@@ -2,7 +2,7 @@
   "id": "fibonacci-retracement-01",
   "title": {
     "en": "Fibonacci Golden Pocket (61.8% – 65%) Retracement",
-    "bn": "ফিবোনাচি গোল্ডেন পকেট (৬১.৮% – ৬৫%) রিট্রেসমেন্ট রিজেকশন"
+    "bn": "ফিবোনাচি গোল্ডেন পকেট (৬১.৮% – ৬৫%) retracement rejection"
   },
   "symbol": "XAUUSD",
   "timeframe": "H4",
@@ -22,11 +22,11 @@
   ],
   "caption": {
     "en": "Price retraces into the 61.8%–65% Golden Pocket confluence zone and launches higher.",
-    "bn": "প্রাইস সুনির্দিষ্টভাবে ফিবোনাচি ৬১.৮%–৬৫% গোল্ডেন পকেটে রিট্রেস করে বড় আপওয়ার্ড বাউন্স দেয়।"
+    "bn": "Price সুনির্দিষ্টভাবে ফিবোনাচি ৬১.৮%–৬৫% গোল্ডেন পকেটে রিট্রেস করে বড় আপওয়ার্ড বাউন্স দেয়।"
   },
   "notes": {
     "en": "After a strong bullish impulse, price pulled back to the Fibonacci golden pocket (0.618–0.65) and found strong support.",
-    "bn": "স্ট্রং বুলিশ ইমপালসিভ মুভের পর প্রাইস ৬১.৮%–৬৫% গোল্ডেন পকেটে পুলব্যাক করে কনফ্লুয়েন্স সাপোর্ট খুঁজে পায়।"
+    "bn": "স্ট্রং bullish ইমপালসিভ মুভের পর price ৬১.৮%–৬৫% গোল্ডেন পকেটে pullback করে কনফ্লুয়েন্স support খুঁজে পায়।"
   },
   "updatedAt": "2026-10-09T12:00:00Z",
   "candles": [
@@ -160,16 +160,16 @@
   ],
   "explanation": {
     "en": "Institutions rarely buy at the top of an impulsive move; they wait for discount pricing. By measuring the low-to-high swing of the impulse wave, the 61.8% to 65% zone represents the algorithmic \"Golden Pocket\" where risk-to-reward is mathematically optimized. When this zone aligns with a prior breaker or order block, reversal probability exceeds 70%.",
-    "bn": "বড় প্রাতিষ্ঠানিক ফান্ডগুলো কখনোই হাই প্রাইসে কেনে না; তারা ডিসকাউন্ট বা কম দামের অপেক্ষা করে। ইমপালসিভ ওয়েভের বটম থেকে টপ পর্যন্ত ফিবোনাচি টানলে ৬১.৮% থেকে ৬৫% জোনটি হলো \"গোল্ডেন পকেট\", যেখানে সর্বনিম্ন রিস্কে সর্বোচ্চ রিওয়ার্ড পাওয়া যায়। পুরোনো সাপোর্ট ও অর্ডার ব্লকের সাথে এই জোনের মেলবন্ধন ঘটলে এটি অপ্রতিরোধ্য সেটআপে পরিণত হয়।"
+    "bn": "বড় প্রাতিষ্ঠানিক ফান্ডগুলো কখনোই হাই price-এ কেনে না; তারা ডিসকাউন্ট বা কম price-এর অপেক্ষা করে। ইমপালসিভ ওয়েভের বটম থেকে টপ পর্যন্ত ফিবোনাচি টানলে ৬১.৮% থেকে ৬৫% zone-টি হলো \"গোল্ডেন পকেট\", যেখানে সর্বনিম্ন risk-এ সর্বোচ্চ রিওয়ার্ড পাওয়া যায়। পুরোনো support ও order block-এর সাথে এই zone-এর মেলবন্ধন ঘটলে এটি অপ্রতিরোধ্য setup-এ পরিণত হয়।"
   },
   "keyTakeaways": [
     {
       "en": "Draw Fibonacci strictly from the true swing low wick to the absolute swing high wick.",
-      "bn": "ফিবোনাচি সব সময় নিখুঁত সুইং লো উইক থেকে সুইং হাই উইক পর্যন্ত পরিমাপ করতে হবে।"
+      "bn": "ফিবোনাচি সব সময় নিখুঁত swing লো wick থেকে swing হাই wick পর্যন্ত পরিমাপ করতে হবে।"
     },
     {
       "en": "Never blind limit order: look for candlestick rejection (Hammer, Pin Bar) inside the golden pocket.",
-      "bn": "ব্লাইন্ড লিমিট অর্ডার দেবেন না; গোল্ডেন পকেটে পিনবার বা রিজেকশন ক্যান্ডেল দেখে কনফার্মেশন সহ ঢুকুন।"
+      "bn": "ব্লাইন্ড লিমিট অর্ডার দেবেন না; গোল্ডেন পকেটে পিনবার বা rejection candle দেখে confirmation সহ ঢুকুন।"
     }
   ],
   "entry": 2315,

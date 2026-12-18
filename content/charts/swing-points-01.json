@@ -2,7 +2,7 @@
   "id": "swing-points-01",
   "title": {
     "en": "Swing Highs & Swing Lows",
-    "bn": "সুইং হাই ও সুইং লো"
+    "bn": "Swing হাই ও swing লো"
   },
   "symbol": "EURUSD",
   "timeframe": "H1",
@@ -19,7 +19,7 @@
   ],
   "caption": {
     "en": "SH = swing high, SL = swing low. Each is a turning point with lower/higher candles on both sides.",
-    "bn": "SH = সুইং হাই, SL = সুইং লো। প্রতিটি এমন বাঁক যার দুই পাশেই নিচু/উঁচু ক্যান্ডেল।"
+    "bn": "SH = swing হাই, SL = swing লো। প্রতিটি এমন বাঁক যার দুই পাশেই নিচু/উঁচু candle।"
   },
   "notes": {
     "en": "Illustrative synthetic data.",
@@ -361,12 +361,12 @@
   ],
   "explanation": {
     "en": "A swing high is a candle whose high is above the highs of the candles on both sides. A swing low is the mirror image.",
-    "bn": "সুইং হাই হলো এমন ক্যান্ডেল যার হাই দুই পাশের ক্যান্ডেলের হাইয়ের চেয়ে বেশি। সুইং লো এর উল্টো।"
+    "bn": "Swing হাই হলো এমন candle যার হাই দুই পাশের candle-এর হাইয়ের চেয়ে বেশি। Swing লো এর উল্টো।"
   },
   "keyTakeaways": [
     {
       "en": "Swing = confirmed turning point",
-      "bn": "সুইং = নিশ্চিত বাঁক"
+      "bn": "Swing = নিশ্চিত বাঁক"
     }
   ]
 }

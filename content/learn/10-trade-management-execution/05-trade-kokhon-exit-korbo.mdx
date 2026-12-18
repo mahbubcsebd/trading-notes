@@ -52,7 +52,7 @@ Entry-র কারণ সবাই জানে। কিন্তু প্র
 <Chart
   id="exit-invalidation-01"
   height={440}
-  caption="EURUSD H1 (শিক্ষামূলক, কাল্পনিক উদাহরণ) — Buy 1.0900, higher low 1.0870, পরিকল্পিত stop 1.0840। একটি candle 1.0870-এর নিচে close করলে (প্রায় 1.0867) trader বের হন। পরে দাম stop স্তরেও পৌঁছায়।"
+  caption="EURUSD H1 (শিক্ষামূলক, কাল্পনিক উদাহরণ) — Buy 1.0900, higher low 1.0870, পরিকল্পিত stop 1.0840। একটি candle 1.0870-এর নিচে close করলে (প্রায় 1.0867) trader বের হন। পরে price stop স্তরেও পৌঁছায়।"
 />
 
 Exit-এর বিন্দু stop-এর আগে। Idea-র ভিত্তি (higher low) ভেঙেছে, তাই আর অপেক্ষা নয়।
@@ -65,9 +65,9 @@ Exit-এর বিন্দু stop-এর আগে। Idea-র ভিত্ত
 
 যেমন: "Higher low-এর ওপরে pullback শেষ।" এই কারণ শেষ হলেই exit।
 
-### ধাপ ২: Invalidation দাম ঠিক করুন
+### ধাপ ২: Invalidation price ঠিক করুন
 
-যে দামে কারণ ভুল প্রমাণিত হয়। সাধারণত [structure](/bn/learn/03-market-structure/01-swing-high-low)-এর একটি স্তর। Close দিয়ে নাকি wick দিয়ে, তা-ও লিখুন।
+যে price-এ কারণ ভুল প্রমাণিত হয়। সাধারণত [structure](/bn/learn/03-market-structure/01-swing-high-low)-এর একটি স্তর। Close দিয়ে নাকি wick দিয়ে, তা-ও লিখুন।
 
 ### ধাপ ৩: Target ও stop রাখুন
 
@@ -96,10 +96,10 @@ Target, stop, invalidation, time, নাকি ভয়? শেষটি লি
 <Chart
   id="exit-fear-early-01"
   height={440}
-  caption="EURUSD H1 (শিক্ষামূলক, কাল্পনিক উদাহরণ) — Buy 1.0900, stop 1.0870, target 1.0990। +12 pip-এ trader ভয়ে বন্ধ করেন। Plan-এ কোনো exit-নিয়ম ছিল না। দাম পরে target 1.0990-এ পৌঁছায়।"
+  caption="EURUSD H1 (শিক্ষামূলক, কাল্পনিক উদাহরণ) — Buy 1.0900, stop 1.0870, target 1.0990। +12 pip-এ trader ভয়ে বন্ধ করেন। Plan-এ কোনো exit-নিয়ম ছিল না। Price পরে target 1.0990-এ পৌঁছায়।"
 />
 
-- **কী দেখা যাচ্ছিল:** দাম সামান্য উঠে থেমেছে, trader অস্থির।
+- **কী দেখা যাচ্ছিল:** Price সামান্য উঠে থেমেছে, trader অস্থির।
 - **ফল:** +12 pip লাভে বন্ধ। পরে target ছুঁয়েছে (পরিকল্পিত +90 pip)।
 - **কেন ব্যর্থ:** Exit এসেছে আবেগ থেকে। Invalidation হয়নি, stop লাগেনি, target আসেনি।
 - **শিক্ষা:** ছোট জয়, কিন্তু plan-এর হিসাব ভেঙেছে। বারবার হলে [Expectancy](/bn/learn/08-risk-management/07-expectancy) নষ্ট হয়।
@@ -123,7 +123,7 @@ Target, stop, invalidation, time, নাকি ভয়? শেষটি লি
 </Callout>
 
 <Callout type="note">
-  Invalidation exit stop-এর চেয়ে কম লোকসান দিলেও সব সময় নয়। কখনো দাম
+  Invalidation exit stop-এর চেয়ে কম লোকসান দিলেও সব সময় নয়। কখনো price
   invalidation ছুঁয়ে ফিরে যায়। এই লেনদেন ফল দীর্ঘ মেয়াদে নমুনায় দেখুন।
 </Callout>
 
@@ -131,7 +131,7 @@ Target, stop, invalidation, time, নাকি ভয়? শেষটি লি
 
 - **Invalidation অস্পষ্ট হলে:** সিদ্ধান্ত আবার অনুমানে ফেরে।
 - **Wick-এ বারবার স্তর ছুঁলে:** close-ভিত্তিক নিয়ম বেছে নিন।
-- **দ্রুত বাজারে:** exit-এর দামও পরিকল্পনার চেয়ে খারাপ হতে পারে ([Slippage](/bn/learn/10-trade-management-execution/04-slippage-requote-spread-widening))।
+- **দ্রুত market-এ:** exit-এর price-ও পরিকল্পনার চেয়ে খারাপ হতে পারে ([Slippage](/bn/learn/10-trade-management-execution/04-slippage-requote-spread-widening))।
 - **খুব সংক্ষিপ্ত সময়ের সীমা হলে:** ভালো trade-ও কেটে যায়।
 
 ## সারসংক্ষেপ

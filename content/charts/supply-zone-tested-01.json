@@ -26,7 +26,7 @@
   ],
   "caption": {
     "en": "A supply zone sends price down once. The second return is sold, but the zone is spent: candle 18 closes above it and the stop fills.",
-    "bn": "Supply zone একবার দাম নামায়। দ্বিতীয়বার ফিরলে sell নেওয়া হয়, কিন্তু zone তখন ক্লান্ত: ১৮ নম্বর candle তার উপরে close করে, stop fill হয়।"
+    "bn": "Supply zone একবার price নামায়। দ্বিতীয়বার ফিরলে sell নেওয়া হয়, কিন্তু zone তখন ক্লান্ত: ১৮ নম্বর candle তার উপরে close করে, stop fill হয়।"
   },
   "annotations": [
     {
@@ -87,7 +87,7 @@
   ],
   "explanation": {
     "en": "The base at 1.0936-1.0958 launched a strong drop, a genuine supply zone. Test 1 (candle 12) already tapped it and price fell again, which used up some of the sell orders. At test 2 (candle 16-17) the sell triggers at 1.0924 but candle 18 rips through the zone and closes at 1.0972; the stop at 1.0966 fills for a planned 42 pip loss.",
-    "bn": "1.0936-1.0958 base জোরালো পতন ঘটিয়েছে, আসল supply zone। Test 1 (১২ নম্বর) আগেই zone ছুঁয়ে দাম নামিয়েছে, অর্থাৎ কিছু sell অর্ডার খরচ হয়ে গেছে। Test 2-এ (১৬-১৭) sell 1.0924-এ trigger হয়, কিন্তু ১৮ নম্বর candle zone ভেদ করে 1.0972-এ close করে; 1.0966 stop fill হয়, পরিকল্পিত 42 pip ক্ষতি।"
+    "bn": "1.0936-1.0958 base জোরালো পতন ঘটিয়েছে, আসল supply zone। Test 1 (১২ নম্বর) আগেই zone ছুঁয়ে price নামিয়েছে, অর্থাৎ কিছু sell অর্ডার খরচ হয়ে গেছে। Test 2-এ (১৬-১৭) sell 1.0924-এ trigger হয়, কিন্তু ১৮ নম্বর candle zone ভেদ করে 1.0972-এ close করে; 1.0966 stop fill হয়, পরিকল্পিত 42 pip ক্ষতি।"
   },
   "keyTakeaways": [
     {

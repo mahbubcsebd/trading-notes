@@ -22,11 +22,11 @@
   "lessonSlugs": [],
   "caption": {
     "en": "Illustrative synthetic XAUUSD H4: three bullish candles rise into an old high, but each body is smaller than the last and the upper wicks grow: an advance block. Bought at the third close, the trade reverses and the stop below the first candle goes.",
-    "bn": "শিক্ষামূলক কাল্পনিক XAUUSD H4: তিনটি bullish candle পুরোনো high-এর দিকে ওঠে, কিন্তু প্রতিটির body আগেরটার চেয়ে ছোট আর upper wick বড় হতে থাকে: advance block। তৃতীয় close-এ buy, দাম উল্টে প্রথম candle-এর নিচের stop নেয়।"
+    "bn": "শিক্ষামূলক কাল্পনিক XAUUSD H4: তিনটি bullish candle পুরোনো high-এর দিকে ওঠে, কিন্তু প্রতিটির body আগেরটার চেয়ে ছোট আর upper wick বড় হতে থাকে: advance block। তৃতীয় close-এ buy, price উল্টে প্রথম candle-এর নিচের stop নেয়।"
   },
   "notes": {
     "en": "Illustrative synthetic data, not a real market record.",
-    "bn": "শিক্ষামূলক কাল্পনিক ডেটা, বাস্তব মার্কেটের রেকর্ড নয়।"
+    "bn": "শিক্ষামূলক কাল্পনিক ডেটা, বাস্তব market-এর রেকর্ড নয়।"
   },
   "updatedAt": "2026-11-06T12:00:00Z",
   "annotations": [

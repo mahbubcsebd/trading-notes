@@ -48,7 +48,7 @@ export function PatternDetailBriefCard({ patternId, lang }: PatternDetailBriefCa
               {brief.badge[lang]}
             </span>
             <span className="text-[11px] font-mono text-muted-foreground px-2 py-0.5 rounded-full bg-panel border border-border">
-              {isEn ? 'Dynamic Vector Candle' : 'ডায়নামিক ভেক্টর ক্যান্ডেল'}
+              {isEn ? 'Dynamic Vector Candle' : 'ডায়নামিক ভেক্টর candle'}
             </span>
           </div>
           <h2 className="text-xl sm:text-2xl text-foreground tracking-tight pt-1">
@@ -88,7 +88,7 @@ export function PatternDetailBriefCard({ patternId, lang }: PatternDetailBriefCa
           {brief.bodyRule && brief.bodyRule.length > 0 && (
             <div className="p-3.5 rounded-xl bg-gold/10 border border-gold/30 text-xs space-y-1">
               <span className="font-mono font-bold text-gold uppercase tracking-wider block">
-                {isEn ? 'Body Specification' : 'বডি সংক্রান্ত নিয়ম'}
+                {isEn ? 'Body Specification' : 'Body সংক্রান্ত নিয়ম'}
               </span>
               {brief.bodyRule.map((r, i) => (
                 <p key={i} className="font-semibold text-foreground/95">
@@ -125,7 +125,7 @@ export function PatternDetailBriefCard({ patternId, lang }: PatternDetailBriefCa
 
             <div className="p-3.5 rounded-xl bg-panel/50 border border-border/70 space-y-1">
               <span className="font-mono font-bold text-title uppercase tracking-wider block">
-                {isEn ? 'Significance' : 'মার্কেট প্রতিক্রিয়া'}
+                {isEn ? 'Significance' : 'Market প্রতিক্রিয়া'}
               </span>
               {brief.significance.map((s, i) => (
                 <p key={i} className="text-muted-foreground leading-relaxed">
@@ -147,7 +147,7 @@ export function PatternDetailBriefCard({ patternId, lang }: PatternDetailBriefCa
             <div className="flex items-start gap-2 text-muted-foreground">
               <ShieldCheck size={14} className="text-up shrink-0 mt-0.5" />
               <p className="leading-relaxed">
-                <strong className="text-foreground">{isEn ? 'Execution Tip: ' : 'ট্রেডিং টিপ: '}</strong>
+                <strong className="text-foreground">{isEn ? 'Execution Tip: ' : 'Trading টিপ: '}</strong>
                 {brief.actionTip[lang]}
               </p>
             </div>

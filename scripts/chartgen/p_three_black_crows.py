@@ -32,7 +32,7 @@ meta = base_meta(
     "EURUSD", "H1", "bearish", "win",
     ["three-black-crows", "candlestick", "three-candle", "breakdown", "pattern"],
     {"en": "Illustrative synthetic EURUSD H1: after a rally and a flat top range, three long bearish candles each open at the previous close and close near their lows, breaking the range floor. A sell limit at 50% of the third body fills on the pullback; price falls to 2R.",
-     "bn": "শিক্ষামূলক কাল্পনিক EURUSD H1: rally আর উপরের সমতল range-এর পর তিনটি লম্বা bearish candle, প্রতিটি আগের close-এ open করে low-এর কাছে close, range-এর তলা ভাঙে। তৃতীয় body-র 50%-এ sell limit pullback-এ fill হয়; দাম 2R পর্যন্ত নামে।"},
+     "bn": "শিক্ষামূলক কাল্পনিক EURUSD H1: rally আর উপরের সমতল range-এর পর তিনটি লম্বা bearish candle, প্রতিটি আগের close-এ open করে low-এর কাছে close, range-এর তলা ভাঙে। তৃতীয় body-র 50%-এ sell limit pullback-এ fill হয়; price 2R পর্যন্ত নামে।"},
     {"en": "Candles 4-11 form a flat range at the top of the rally. Candles 12-14 are three black crows with similar large bodies and small lower wicks, breaking well below the range floor. A sell limit at 50% of the third body fills on candle 16; the stop sits above the second crow's open.",
      "bn": "৪-১১ নম্বর candle rally-র মাথায় সমতল range। ১২-১৪ নম্বর three black crows, একই রকম বড় body, ছোট lower wick, range-এর তলার অনেক নিচে। তৃতীয় body-র 50%-এ sell limit ১৬ নম্বরে fill হয়; stop দ্বিতীয় crow-এর open-এর উপরে।"},
     [
@@ -78,7 +78,7 @@ meta = base_meta(
     {"en": "Illustrative synthetic USDJPY D1: after a long, steep decline, three more large bearish days drive straight into a major support. Sold at the third close, the trade is caught in a sharp bounce as shorts take profit, and the stop above the second crow goes.",
      "bn": "শিক্ষামূলক কাল্পনিক USDJPY D1: লম্বা, খাড়া পতনের পর আরও তিনটি বড় bearish দিন সোজা একটি বড় support-এ নামে। তৃতীয় close-এ sell, short-রা profit নিলে তীব্র bounce, আর দ্বিতীয় crow-এর উপরের stop যায়।"},
     {"en": "Candles 0-9 are already a long, steep decline. Candles 10-12 are three black crows by shape, but they come late and the third one lands right on a major support. Nison warns that crows after a long decline can mean the market is oversold. Candle 13 bounces hard and the rally takes the stop.",
-     "bn": "০-৯ নম্বর candle ইতিমধ্যে লম্বা, খাড়া পতন। ১০-১২ নম্বর আকারে three black crows, কিন্তু দেরিতে এসেছে, আর তৃতীয়টা ঠিক একটি বড় support-এ নামে। Nison সতর্ক করেছেন: লম্বা পতনের পর crows মানে বাজার oversold হতে পারে। ১৩ নম্বর জোরে bounce করে, rally stop নেয়।"},
+     "bn": "০-৯ নম্বর candle ইতিমধ্যে লম্বা, খাড়া পতন। ১০-১২ নম্বর আকারে three black crows, কিন্তু দেরিতে এসেছে, আর তৃতীয়টা ঠিক একটি বড় support-এ নামে। Nison সতর্ক করেছেন: লম্বা পতনের পর crows মানে market oversold হতে পারে। ১৩ নম্বর জোরে bounce করে, rally stop নেয়।"},
     [
         hline(support, "Major support", BLUE),
         marker(10, "1", below=False),

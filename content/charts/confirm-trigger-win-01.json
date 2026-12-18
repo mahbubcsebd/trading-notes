@@ -21,7 +21,7 @@
   ],
   "caption": {
     "en": "Price reaches a demand zone (setup), a bullish engulfing candle forms (confirmation), and the buy triggers when price passes that candle's high.",
-    "bn": "দাম demand zone-এ পৌঁছায় (setup), bullish engulfing candle তৈরি হয় (confirmation), ওই candle-এর high পেরোলে buy (trigger)।"
+    "bn": "Price demand zone-এ পৌঁছায় (setup), bullish engulfing candle তৈরি হয় (confirmation), ওই candle-এর high পেরোলে buy (trigger)।"
   },
   "notes": {
     "en": "Illustrative synthetic data.",

@@ -21,11 +21,11 @@
   "lessonSlugs": [],
   "caption": {
     "en": "Illustrative synthetic USDJPY H1: a long bearish candle drives into a support that held once. The next candle is small and stays inside its body: a bullish harami. A buy stop just above the mother candle's midpoint fills on the next candle; price rallies to 2R.",
-    "bn": "শিক্ষামূলক কাল্পনিক USDJPY H1: একটি লম্বা bearish candle আগে একবার ধরে রাখা support-এ নামে। পরের candle ছোট, তার body-র ভেতরেই থাকে: bullish harami। Mother candle-এর মাঝের ঠিক উপরের buy stop পরের candle-এ fill হয়; দাম 2R পর্যন্ত যায়।"
+    "bn": "শিক্ষামূলক কাল্পনিক USDJPY H1: একটি লম্বা bearish candle আগে একবার ধরে রাখা support-এ নামে। পরের candle ছোট, তার body-র ভেতরেই থাকে: bullish harami। Mother candle-এর মাঝের ঠিক উপরের buy stop পরের candle-এ fill হয়; price 2R পর্যন্ত যায়।"
   },
   "notes": {
     "en": "Illustrative synthetic data, not a real market record.",
-    "bn": "শিক্ষামূলক কাল্পনিক ডেটা, বাস্তব মার্কেটের রেকর্ড নয়।"
+    "bn": "শিক্ষামূলক কাল্পনিক ডেটা, বাস্তব market-এর রেকর্ড নয়।"
   },
   "updatedAt": "2026-11-06T12:00:00Z",
   "annotations": [

@@ -15,7 +15,7 @@
   "lessonSlugs": ["04-bullish-engulfing"],
   "caption": {
     "en": "The second candle technically engulfs a tiny bearish candle, but it has a long upper wick and closes in the lower half of its range. Price then breaks the pattern low.",
-    "bn": "দ্বিতীয় candle নিয়মমতো একটি ছোট bearish candle ঢেকেছে, কিন্তু তার উপরের wick লম্বা এবং range-এর নিচের অর্ধেকে close করেছে। এরপর দাম pattern low ভেঙে নামে।"
+    "bn": "দ্বিতীয় candle নিয়মমতো একটি ছোট bearish candle ঢেকেছে, কিন্তু তার উপরের wick লম্বা এবং range-এর নিচের অর্ধেকে close করেছে। এরপর price pattern low ভেঙে নামে।"
   },
   "notes": {
     "en": "Illustrative synthetic data.",

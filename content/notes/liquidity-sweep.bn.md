@@ -7,7 +7,7 @@ summary: Stop order কোথায় জমে, sweep দেখতে কে�
 
 ## Liquidity কোথায় থাকে
 
-স্পষ্ট level-গুলোর ঠিক ওপারে stop order জমা হয়: **equal highs**, **equal lows**, আগের দিনের high বা low, আর Asian session-এর extreme। অনেক ট্রেডার সেখানে stop রাখে, তাই আসল move-এর আগে price প্রায়ই এই level-গুলো ভেদ করে যায়।
+স্পষ্ট level-গুলোর ঠিক ওপারে stop order জমা হয়: **equal highs**, **equal lows**, আগের দিনের high বা low, আর Asian session-এর extreme। অনেক trader সেখানে stop রাখে, তাই আসল move-এর আগে price প্রায়ই এই level-গুলো ভেদ করে যায়।
 
 ## Sweep দেখতে কেমন
 
@@ -29,4 +29,4 @@ London open আর New York open-এর আশেপাশে gold দ্রু�
 
 ## Risk
 
-একটা level sweep হয়েও price এগিয়ে যেতে পারে। Price যদি তার ওপারে close করে টিকে থাকে, তাহলে ধারণাটা ভুল। বেরিয়ে যাও, পরের ট্রেডে যাও।
+একটা level sweep হয়েও price এগিয়ে যেতে পারে। Price যদি তার ওপারে close করে টিকে থাকে, তাহলে ধারণাটা ভুল। বেরিয়ে যাও, পরের trade-এ যাও।

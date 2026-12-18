@@ -15,9 +15,9 @@ export async function generateMetadata({
   return pageMetadata({
     lang,
     path: "/charts",
-    title: isBn ? "চার্ট লাইব্রেরি ও গ্যালারি" : "Chart Library & Gallery",
+    title: isBn ? "Chart লাইব্রেরি ও গ্যালারি" : "Chart Library & Gallery",
     description: isBn
-      ? "ফরেক্স, গোল্ড, এসএমসি ও প্রাইস অ্যাকশনের সংরক্ষিত অ্যানোটেটেড ট্রেডিং চার্টসমূহ — ফিল্টার, রিভাইজ ও রিপ্লে করুন।"
+      ? "ফরেক্স, গোল্ড, এসএমসি ও price অ্যাকশনের সংরক্ষিত অ্যানোটেটেড trading chart-সমূহ — ফিল্টার, রিভাইজ ও রিপ্লে করুন।"
       : "Comprehensive repository of annotated trading charts for Forex, Gold, SMC, and Price Action with interactive replay and filters.",
   });
 }
@@ -43,7 +43,7 @@ export default async function ChartsPage({
         desc={`${t.desc} ${
           isEn
             ? "Most charts are synthetic teaching examples and are labelled as such."
-            : "বেশিরভাগ চার্ট synthetic teaching example — সেভাবেই label করা আছে।"
+            : "বেশিরভাগ chart synthetic teaching example — সেভাবেই label করা আছে।"
         }`}
         stats={[
           { value: fmt(charts.length), label: isEn ? "Examples" : "Example" },

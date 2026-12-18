@@ -33,9 +33,9 @@ meta = base_meta(
     "XAUUSD", "H4", "bullish", "win",
     ["tweezer-bottom", "tweezer", "candlestick", "support", "pattern"],
     {"en": "Illustrative synthetic XAUUSD H4: price returns to a support that held once. A bearish candle and the next bullish candle print matching lows just under the level; the second closes above the first one's open. A buy stop above the pair fills and price rallies to 2R.",
-     "bn": "শিক্ষামূলক কাল্পনিক XAUUSD H4: দাম আগে একবার ধরে রাখা support-এ ফেরে। একটি bearish candle আর পরের bullish candle level-এর সামান্য নিচে একই low দেয়; দ্বিতীয়টা প্রথমটার open-এর উপরে close করে। জোড়ার উপরে buy stop fill হয়, দাম 2R পর্যন্ত ওঠে।"},
+     "bn": "শিক্ষামূলক কাল্পনিক XAUUSD H4: price আগে একবার ধরে রাখা support-এ ফেরে। একটি bearish candle আর পরের bullish candle level-এর সামান্য নিচে একই low দেয়; দ্বিতীয়টা প্রথমটার open-এর উপরে close করে। জোড়ার উপরে buy stop fill হয়, price 2R পর্যন্ত ওঠে।"},
     {"en": "Candle 4 marks support. Candles 10-13 fall back to it. Candle 14 drops to a low just under support; candle 15 tests the same low within 20 cents and closes above candle 14's open. Two candles rejected the same price: a tweezer bottom. Candle 16 breaks the high and fills the buy stop; the stop sits under the shared low.",
-     "bn": "৪ নম্বর candle support চিহ্নিত করে। ১০-১৩ নম্বর আবার সেখানে নামে। ১৪ নম্বর support-এর সামান্য নিচে একটি low দেয়; ১৫ নম্বর 20 সেন্টের মধ্যে একই low পরীক্ষা করে ১৪ নম্বরের open-এর উপরে close করে। দুটি candle একই দাম প্রত্যাখ্যান করেছে: tweezer bottom। ১৬ নম্বর high ভেঙে buy stop fill করে; stop যৌথ low-এর নিচে।"},
+     "bn": "৪ নম্বর candle support চিহ্নিত করে। ১০-১৩ নম্বর আবার সেখানে নামে। ১৪ নম্বর support-এর সামান্য নিচে একটি low দেয়; ১৫ নম্বর 20 সেন্টের মধ্যে একই low পরীক্ষা করে ১৪ নম্বরের open-এর উপরে close করে। দুটি candle একই price প্রত্যাখ্যান করেছে: tweezer bottom। ১৬ নম্বর high ভেঙে buy stop fill করে; stop যৌথ low-এর নিচে।"},
     [
         hline(support, "Support", BLUE),
         hline(low, "Matching lows", BLUE, style="dotted"),
@@ -45,7 +45,7 @@ meta = base_meta(
         hline(stop, "Stop", RED),
         hline(target, "Target 2R", GREEN),
     ],
-    {"en": "Two candles rejecting the same price at a level is the signal", "bn": "Level-এ দুটি candle-এর একই দাম প্রত্যাখ্যানই signal"},
+    {"en": "Two candles rejecting the same price at a level is the signal", "bn": "Level-এ দুটি candle-এর একই price প্রত্যাখ্যানই signal"},
 )
 save(meta, b, trade=dict(entry=entry, stop=stop, target=target, side="long", trigger_index=16, expect="win"))
 
@@ -76,7 +76,7 @@ meta = base_meta(
     "GBPUSD", "H1", "bullish", "loss",
     ["tweezer-bottom", "tweezer", "candlestick", "fail", "liquidity", "pattern"],
     {"en": "Illustrative synthetic GBPUSD H1: in a steady downtrend with no support, two candles print matching lows. Bought on the high break, the trade fails when price sweeps below the equal lows, where stops were resting, and keeps falling.",
-     "bn": "শিক্ষামূলক কাল্পনিক GBPUSD H1: কোনো support ছাড়া একটানা downtrend-এ দুটি candle একই low দেয়। High ভাঙলে buy, কিন্তু দাম সমান low-গুলোর নিচে, যেখানে stop জমা ছিল, sweep করে নামতে থাকে।"},
+     "bn": "শিক্ষামূলক কাল্পনিক GBPUSD H1: কোনো support ছাড়া একটানা downtrend-এ দুটি candle একই low দেয়। High ভাঙলে buy, কিন্তু price সমান low-গুলোর নিচে, যেখানে stop জমা ছিল, sweep করে নামতে থাকে।"},
     {"en": "Candles 0-6 are a steady downtrend. Candles 7 and 8 print matching lows, but no marked support lies there. Buyers enter on the break of candle 8's high. Equal lows are where many stops sit; candle 11 runs below them, takes the stop and the downtrend continues.",
      "bn": "০-৬ নম্বর candle একটানা downtrend। ৭ ও ৮ নম্বর একই low দেয়, কিন্তু সেখানে কোনো চিহ্নিত support নেই। ৮ নম্বরের high ভাঙলে buyers ঢোকে। সমান low-এর নিচে অনেকের stop থাকে; ১১ নম্বর তার নিচে নেমে stop নেয়, downtrend চলতে থাকে।"},
     [

@@ -13,7 +13,7 @@ Uptrend-এ price একটা swing high ভাঙে, বা downtrend-এ এ
 
 Price সেই swing ভাঙে যেটা trend-কে রক্ষা করছিল, যেমন uptrend-এর শেষ higher low। এটা প্রথম লক্ষণ যে trend **বদলাতে পারে**।
 
-> **মূল কথা:** BOS মানে continuation। MSS মানে সম্ভাব্য reversal। আমি কোন trend-এ ছিলাম তার ওপর নির্ভর করে একই ক্যান্ডেল দুটোর যেকোনোটা হতে পারে।
+> **মূল কথা:** BOS মানে continuation। MSS মানে সম্ভাব্য reversal। আমি কোন trend-এ ছিলাম তার ওপর নির্ভর করে একই candle দুটোর যেকোনোটা হতে পারে।
 
 ## টেবিল
 
@@ -27,5 +27,5 @@ Price সেই swing ভাঙে যেটা trend-কে রক্ষা ক
 ## যে নিয়মগুলো মানি
 
 - শুধু wick নয়, level-এর ওপারে close হতে হবে।
-- যে timeframe-এ ট্রেড করছি সেখানে দেখি, তারপর তার উপরেরটায়।
+- যে timeframe-এ trade করছি সেখানে দেখি, তারপর তার উপরেরটায়।
 - Liquidity sweep-এর ঠিক পরের shift বেশি গুরুত্ব বহন করে।

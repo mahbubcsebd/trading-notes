@@ -2,7 +2,7 @@
   "id": "vp-acceptance-fail-01",
   "title": {
     "en": "Price Accepted Above the Value Area",
-    "bn": "দাম Value Area-র ওপরে স্থির হলো"
+    "bn": "Price Value Area-র ওপরে স্থির হলো"
   },
   "symbol": "EURUSD",
   "timeframe": "H1",
@@ -20,7 +20,7 @@
   ],
   "caption": {
     "en": "Same levels, but this time price holds above VAH and builds a new range there. The fade sell at 1.0944 is stopped.",
-    "bn": "একই level, কিন্তু এবার দাম VAH-এর ওপরে টিকে সেখানে নতুন range বানায়। 1.0944-এর fade sell stop খেয়েছে।"
+    "bn": "একই level, কিন্তু এবার price VAH-এর ওপরে টিকে সেখানে নতুন range বানায়। 1.0944-এর fade sell stop খেয়েছে।"
   },
   "notes": {
     "en": "Illustrative synthetic data.",
@@ -28,7 +28,7 @@
   },
   "explanation": {
     "en": "Holding outside the value area signals acceptance of higher prices, and fading it fails.",
-    "bn": "Value area-র বাইরে টিকে থাকা উঁচু দাম গ্রহণের সংকেত; তখন fade ব্যর্থ হয়।"
+    "bn": "Value area-র বাইরে টিকে থাকা উঁচু price গ্রহণের সংকেত; তখন fade ব্যর্থ হয়।"
   },
   "keyTakeaways": [
     {

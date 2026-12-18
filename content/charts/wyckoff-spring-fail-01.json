@@ -21,7 +21,7 @@
   ],
   "caption": {
     "en": "Price dips below range support and the trader buys at 1.0893 expecting a spring. There is no quick recovery; price keeps falling and the stop is hit.",
-    "bn": "দাম range support-এর নিচে নামলে trader spring ভেবে 1.0893-এ buy করেন। দ্রুত ফেরা ছিল না; দাম নামতে থাকে, stop লাগে।"
+    "bn": "Price range support-এর নিচে নামলে trader spring ভেবে 1.0893-এ buy করেন। দ্রুত ফেরা ছিল না; price নামতে থাকে, stop লাগে।"
   },
   "notes": {
     "en": "Illustrative synthetic data.",
@@ -29,7 +29,7 @@
   },
   "explanation": {
     "en": "A move below support is only a spring if price quickly recovers; buying the dip before that confirmation is a guess.",
-    "bn": "Support-এর নিচে নামা তখনই spring, যদি দাম দ্রুত ফেরে; সেই নিশ্চিতকরণের আগে dip-এ buy করা অনুমান।"
+    "bn": "Support-এর নিচে নামা তখনই spring, যদি price দ্রুত ফেরে; সেই নিশ্চিতকরণের আগে dip-এ buy করা অনুমান।"
   },
   "keyTakeaways": [
     {

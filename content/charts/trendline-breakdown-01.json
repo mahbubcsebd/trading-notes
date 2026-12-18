@@ -2,7 +2,7 @@
   "id": "trendline-breakdown-01",
   "title": {
     "en": "Trendline Breakdown with Supply Zone & Divergence Confluence",
-    "bn": "ট্রেন্ডলাইন ব্রেকডাউন — সাপ্লাই জোন ও ডাইভারজেন্স কনফ্লুয়েন্স সহ শর্ট সেটআপ"
+    "bn": "Trendline breakdown — supply zone ও divergence কনফ্লুয়েন্স সহ শর্ট setup"
   },
   "symbol": "EURUSD",
   "timeframe": "H1",
@@ -23,11 +23,11 @@
   ],
   "caption": {
     "en": "Ascending trendline breakdown confirmed by higher timeframe supply zone and bearish divergence on momentum.",
-    "bn": "হায়ার টাইমফ্রেম সাপ্লাই জোনে প্রাইস পৌঁছানোর পর বিয়ারিশ ডাইভারজেন্স তৈরি করে ঊর্ধ্বমুখী ট্রেন্ডলাইন ভেঙে রিটেস্ট এন্ট্রি।"
+    "bn": "হায়ার timeframe supply zone-এ price পৌঁছানোর পর bearish divergence তৈরি করে ঊর্ধ্বমুখী trendline ভেঙে retest entry।"
   },
   "notes": {
     "en": "Never trade a trendline break blindly. Wait for confluence: key supply zone tap, RSI/MACD bearish divergence, a decisive candle close below the trendline, and an entry on the pullback/retest.",
-    "bn": "কখনই শুধু ট্রেন্ডলাইন ব্রেক দেখে অন্ধভাবে ট্রেড করবেন না। কনফ্লুয়েন্স খুঁজুন: সাপ্লাই জোন টেস্ট, আরএসআই/ম্যাকডি ডাইভারজেন্স, ট্রেন্ডলাইনের নিচে স্পষ্ট ক্লোজ এবং রিটেস্টে সেল এন্ট্রি।"
+    "bn": "কখনই শুধু trendline ব্রেক দেখে অন্ধভাবে trade করবেন না। কনফ্লুয়েন্স খুঁজুন: supply zone টেস্ট, আরএসআই/ম্যাকডি divergence, trendline-এর নিচে স্পষ্ট close এবং retest-এ সেল entry।"
   },
   "updatedAt": "2026-10-31T20:00:00Z",
   "candles": [
@@ -108,24 +108,24 @@
   ],
   "explanation": {
     "en": "In this setup, price is climbing along an ascending trendline making Higher Highs and Higher Lows. As price taps into an unmitigated higher timeframe Supply Zone, buyers lose momentum, generating strong Bearish Divergence on RSI and MACD. A powerful impulse candle cleanly closes below the trendline. Rather than chasing the breakout, we wait for a retest into the broken trendline/supply boundary. The long upper rejection wick at candle 19 confirms sellers are in full control, triggering our Short entry with high Risk-to-Reward ratio.",
-    "bn": "এই সেটআপে প্রাইস ঊর্ধ্বমুখী ট্রেন্ডলাইন ধরে হায়ার হাই ও হায়ার লো তৈরি করে ওপরে উঠছিল। কিন্তু যখনই প্রাইস হায়ার টাইমফ্রেমের শক্তিশালী সাপ্লাই জোনে ধাক্কা খায়, বায়ারদের মোমেন্টাম কমে গিয়ে আরএসআই ও ম্যাকডি-তে বিয়ারিশ ডাইভারজেন্স প্রকাশ পায়। এরপর একটি শক্তিশালী বিয়ারিশ ক্যান্ডেল ট্রেন্ডলাইন ভেঙে নিচে ক্লোজ দেয়। ব্রেকআউটের সাথে সাথে অন্ধভাবে ফোমো (FOMO) এন্ট্রি না নিয়ে আমরা অপেক্ষা করি ট্রেন্ডলাইনের রিটেস্টের জন্য। ক্যান্ডেল ১৯-এ ট্রেন্ডলাইনের নিচে রিজেকশন উইক নিশ্চিত করে যে সেলাররা সক্রিয়, যেখান থেকে সেল এন্ট্রি নেওয়া হয় এবং রিওয়ার্ড ৩ গুণের বেশি অর্জিত হয়।"
+    "bn": "এই setup-এ price ঊর্ধ্বমুখী trendline ধরে হায়ার হাই ও হায়ার লো তৈরি করে ওপরে উঠছিল। কিন্তু যখনই price হায়ার timeframe-এর শক্তিশালী supply zone-এ ধাক্কা খায়, buyer-দের momentum কমে গিয়ে আরএসআই ও ম্যাকডি-তে bearish divergence প্রকাশ পায়। এরপর একটি শক্তিশালী bearish candle trendline ভেঙে নিচে close দেয়। Breakout-এর সাথে সাথে অন্ধভাবে ফোমো (FOMO) entry না নিয়ে আমরা অপেক্ষা করি trendline-এর retest-এর জন্য। Candle ১৯-এ trendline-এর নিচে rejection wick নিশ্চিত করে যে seller-রা সক্রিয়, যেখান থেকে সেল entry নেওয়া হয় এবং রিওয়ার্ড ৩ গুণের বেশি অর্জিত হয়।"
   },
   "keyTakeaways": [
     {
       "en": "At least 2 points define a trendline, but the 3rd touch validates it.",
-      "bn": "কমপক্ষে ২টি পয়েন্ট দিয়ে ট্রেন্ডলাইন আঁকা শুরু হলেও ৩য় টাচ ট্রেন্ডলাইনের সত্যতা প্রমাণ করে।"
+      "bn": "কমপক্ষে ২টি পয়েন্ট দিয়ে trendline আঁকা শুরু হলেও ৩য় টাচ trendline-এর সত্যতা প্রমাণ করে।"
     },
     {
       "en": "Do not trade trendline breaks in isolation; always align with Key Support/Demand or Resistance/Supply zones.",
-      "bn": "কখনই এককভাবে ট্রেন্ডলাইন ব্রেক ট্রেড করবেন না; অবশ্যই কি-সাপ্লাই/ডিমান্ড জোনের সহায়তা নিন।"
+      "bn": "কখনই এককভাবে trendline ব্রেক trade করবেন না; অবশ্যই কি-supply/demand zone-এর সহায়তা নিন।"
     },
     {
       "en": "Confirm exhaustion with RSI or MACD divergence before the breakout.",
-      "bn": "ব্রেকআউটের আগেই আরএসআই বা ম্যাকডি ডাইভারজেন্স দেখে বায়ার/সেলারদের দুর্বলতা নিশ্চিত হোন।"
+      "bn": "Breakout-এর আগেই আরএসআই বা ম্যাকডি divergence দেখে buyer/seller-দের দুর্বলতা নিশ্চিত হোন।"
     },
     {
       "en": "Wait for a confirmed candle close outside the line plus a pullback/retest before entering.",
-      "bn": "ট্রেন্ডলাইনের বাইরে ক্যান্ডেল ক্লোজ এবং রিটেস্ট দেখে এন্ট্রি নিলে ফলস ব্রেকআউট (Fakeout) এড়ানো যায়।"
+      "bn": "Trendline-এর বাইরে candle close এবং retest দেখে entry নিলে ফলস breakout (Fakeout) এড়ানো যায়।"
     }
   ],
   "entry": 1.2670,

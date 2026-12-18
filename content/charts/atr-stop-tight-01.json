@@ -21,7 +21,7 @@
  ],
  "caption": {
   "en": "The same buy, but the stop is only 0.5 x ATR below (10 pips). Ordinary noise hits it at bar 53, then price continues up.",
-  "bn": "একই buy, কিন্তু stop মাত্র 0.5 x ATR নিচে (10 pip)। সাধারণ noise 53 নম্বর bar-এ সেটি কাটে, তারপর দাম ওপরে চলে।"
+  "bn": "একই buy, কিন্তু stop মাত্র 0.5 x ATR নিচে (10 pip)। সাধারণ noise 53 নম্বর bar-এ সেটি কাটে, তারপর price ওপরে চলে।"
  },
  "notes": {
   "en": "Illustrative synthetic data.",

@@ -22,11 +22,11 @@
   ],
   "caption": {
     "en": "XAUUSD H1 (synthetic): buy in the OTE zone at 2319.11, but the retracement never ends. Price closes below the range low and the stop at 2295.89 is hit.",
-    "bn": "XAUUSD H1 (কাল্পনিক): OTE zone-এ 2319.11-এ buy, কিন্তু retracement থামে না। দাম range low-র নিচে close হয়, stop 2295.89 লাগে।"
+    "bn": "XAUUSD H1 (কাল্পনিক): OTE zone-এ 2319.11-এ buy, কিন্তু retracement থামে না। Price range low-র নিচে close হয়, stop 2295.89 লাগে।"
   },
   "notes": {
     "en": "Illustrative synthetic data (incl. synthetic tick volume), not a real market record.",
-    "bn": "শিক্ষামূলক কাল্পনিক ডেটা (tick volume-ও কাল্পনিক), বাস্তব মার্কেটের রেকর্ড নয়।"
+    "bn": "শিক্ষামূলক কাল্পনিক ডেটা (tick volume-ও কাল্পনিক), বাস্তব market-এর রেকর্ড নয়।"
   },
   "updatedAt": "2026-11-07T18:00:00Z",
   "annotations": [
@@ -74,7 +74,7 @@
   ],
   "explanation": {
     "en": "Discount only says the price is cheaper inside the range. If the range low breaks, the range is gone and the zone means nothing.",
-    "bn": "Discount শুধু বলে range-এর ভেতরে দাম সস্তা। Range low ভাঙলে range-ই নেই, আর zone-এর কোনো অর্থ থাকে না।"
+    "bn": "Discount শুধু বলে range-এর ভেতরে price সস্তা। Range low ভাঙলে range-ই নেই, আর zone-এর কোনো অর্থ থাকে না।"
   },
   "keyTakeaways": [
     {

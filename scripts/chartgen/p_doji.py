@@ -27,9 +27,9 @@ meta = base_meta(
     "XAUUSD", "H1", "bullish", "win",
     ["doji", "candlestick", "indecision", "support", "pattern"],
     {"en": "Illustrative synthetic XAUUSD H1: price falls back to a support that held once and prints a doji. The next candle closes above the doji high, filling a buy stop. Price rallies to 2R.",
-     "bn": "শিক্ষামূলক কাল্পনিক XAUUSD H1: দাম আগে একবার ধরে রাখা support-এ ফিরে একটি doji দেয়। পরের candle doji-র high-এর উপরে close করে, buy stop fill হয়। দাম 2R পর্যন্ত ওঠে।"},
+     "bn": "শিক্ষামূলক কাল্পনিক XAUUSD H1: price আগে একবার ধরে রাখা support-এ ফিরে একটি doji দেয়। পরের candle doji-র high-এর উপরে close করে, buy stop fill হয়। Price 2R পর্যন্ত ওঠে।"},
     {"en": "Candle 5 marks support near 2318.5. Candles 11-17 fall back to it. Candle 18 is a doji: open and close almost equal, wicks on both sides, low just under support. Candle 19 closes above the doji high and fills the buy stop. The stop sits under the doji low; price reaches 2R.",
-     "bn": "৫ নম্বর candle প্রায় 2318.5-এ support তৈরি করে। ১১-১৭ নম্বর আবার সেখানে নামে। ১৮ নম্বর doji: open আর close প্রায় সমান, দুই দিকে wick, low support-এর সামান্য নিচে। ১৯ নম্বর doji-র high-এর উপরে close করে buy stop fill করে। Stop doji-র low-এর নিচে; দাম 2R পর্যন্ত যায়।"},
+     "bn": "৫ নম্বর candle প্রায় 2318.5-এ support তৈরি করে। ১১-১৭ নম্বর আবার সেখানে নামে। ১৮ নম্বর doji: open আর close প্রায় সমান, দুই দিকে wick, low support-এর সামান্য নিচে। ১৯ নম্বর doji-র high-এর উপরে close করে buy stop fill করে। Stop doji-র low-এর নিচে; price 2R পর্যন্ত যায়।"},
     [
         hline(support, "Support", BLUE),
         marker(5, "1st touch"),
@@ -79,7 +79,7 @@ meta = base_meta(
     "GBPUSD", "D1", "bullish", "loss",
     ["doji", "candlestick", "fail", "support", "descending-triangle", "pattern"],
     {"en": "Illustrative synthetic GBPUSD D1: support at 1.2600 is touched for the third time while each bounce makes a lower high. A doji forms and the next candle confirms, but price turns back and breaks support.",
-     "bn": "শিক্ষামূলক কাল্পনিক GBPUSD D1: 1.2600-এর support তৃতীয়বার ছোঁয়া হচ্ছে, আর প্রতিটি bounce আগের চেয়ে নিচু high বানাচ্ছে। একটি doji আসে, পরের candle confirm-ও করে, কিন্তু দাম ফিরে support ভেঙে দেয়।"},
+     "bn": "শিক্ষামূলক কাল্পনিক GBPUSD D1: 1.2600-এর support তৃতীয়বার ছোঁয়া হচ্ছে, আর প্রতিটি bounce আগের চেয়ে নিচু high বানাচ্ছে। একটি doji আসে, পরের candle confirm-ও করে, কিন্তু price ফিরে support ভেঙে দেয়।"},
     {"en": "Candles 4 and 9 test support at 1.2600; the bounces make lower highs (sellers press harder each time). Candle 15 is a clean doji on the third test. Candle 16 closes above its high and fills the buy stop, but the lower high is only a short distance above. Candle 17 turns down and the support breaks.",
      "bn": "৪ ও ৯ নম্বর candle 1.2600-এর support পরীক্ষা করে; bounce-গুলো lower high বানায় (প্রতিবার sellers আরও চাপ দেয়)। তৃতীয় পরীক্ষায় ১৫ নম্বর একটি পরিষ্কার doji। ১৬ নম্বর তার high-এর উপরে close করে buy stop fill করে, কিন্তু lower high খুব কাছেই। ১৭ নম্বর নিচে ঘোরে, support ভাঙে।"},
     [

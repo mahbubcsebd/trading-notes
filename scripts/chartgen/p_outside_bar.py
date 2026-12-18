@@ -31,7 +31,7 @@ meta = base_meta(
     "USDJPY", "H4", "bullish", "win",
     ["outside-bar", "price-action", "reversal", "support", "pattern"],
     {"en": "Illustrative synthetic USDJPY H4: on the second test of support, a candle trades below the previous low and the support, then above the previous high, and closes near its own high: a bullish outside bar. A buy stop above it fills and price rallies to 2R.",
-     "bn": "শিক্ষামূলক কাল্পনিক USDJPY H4: support-এর দ্বিতীয় পরীক্ষায় একটি candle আগের low আর support-এর নিচে নামে, তারপর আগের high-এর উপরে ওঠে, আর নিজের high-এর কাছে close করে: bullish outside bar। তার উপরে buy stop fill হয়, দাম 2R পর্যন্ত যায়।"},
+     "bn": "শিক্ষামূলক কাল্পনিক USDJPY H4: support-এর দ্বিতীয় পরীক্ষায় একটি candle আগের low আর support-এর নিচে নামে, তারপর আগের high-এর উপরে ওঠে, আর নিজের high-এর কাছে close করে: bullish outside bar। তার উপরে buy stop fill হয়, price 2R পর্যন্ত যায়।"},
     {"en": "Candle 4 marks support. Candles 10-14 fall back to it. Candle 15 takes out candle 14's low (and support), then its high, and closes in the top fifth of its range. Stops below support were swept and the whole range was reclaimed. Candle 16 breaks the outside bar high and fills the buy stop.",
      "bn": "৪ নম্বর candle support চিহ্নিত করে। ১০-১৪ নম্বর আবার সেখানে নামে। ১৫ নম্বর ১৪ নম্বরের low (আর support) ভাঙে, তারপর high-ও, আর নিজের range-এর উপরের এক-পঞ্চমাংশে close করে। Support-এর নিচের stop sweep হয়ে পুরো range ফিরে এসেছে। ১৬ নম্বর outside bar-এর high ভেঙে buy stop fill করে।"},
     [
@@ -68,7 +68,7 @@ print("prev", pv, "outside", ob, "entry", entry, "stop", stop, "target", target,
 
 meta = base_meta(
     "outside-bar-fail-01",
-    {"en": "Outside Bar With a Mid-Range Close in a Choppy Market", "bn": "এলোমেলো বাজারে মাঝখানে close করা outside bar"},
+    {"en": "Outside Bar With a Mid-Range Close in a Choppy Market", "bn": "এলোমেলো market-এ মাঝখানে close করা outside bar"},
     "EURUSD", "D1", "bullish", "loss",
     ["outside-bar", "price-action", "fail", "chop", "pattern"],
     {"en": "Illustrative synthetic EURUSD D1: in a wide, choppy range, a candle takes out both the previous high and low but closes near the middle of its own range. Bought on the high break, the trade is caught in two-sided volatility and stopped out below the outside bar low.",

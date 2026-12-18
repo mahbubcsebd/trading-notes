@@ -33,7 +33,7 @@ meta = base_meta(
     "XAUUSD", "H1", "bearish", "win",
     ["dark-cloud-cover", "candlestick", "resistance", "pattern"],
     {"en": "Illustrative synthetic XAUUSD H1: a long green candle runs up to an old high, then a red candle pokes above the level and closes about 70% down into the green body. The next candle breaks the dark cloud low; price falls to 2R.",
-     "bn": "শিক্ষামূলক কাল্পনিক XAUUSD H1: একটি লম্বা সবুজ candle পুরোনো high পর্যন্ত ওঠে, তারপর একটি লাল candle level-এর উপরে উঁকি দিয়ে সবুজ body-র প্রায় 70% পর্যন্ত নেমে close করে। পরের candle dark cloud-এর low ভাঙে; দাম 2R পর্যন্ত নামে।"},
+     "bn": "শিক্ষামূলক কাল্পনিক XAUUSD H1: একটি লম্বা সবুজ candle পুরোনো high পর্যন্ত ওঠে, তারপর একটি লাল candle level-এর উপরে উঁকি দিয়ে সবুজ body-র প্রায় 70% পর্যন্ত নেমে close করে। পরের candle dark cloud-এর low ভাঙে; price 2R পর্যন্ত নামে।"},
     {"en": "Candle 5 makes the old high. Candle 16 is a long green candle that closes just above it. Candle 17 opens at that close, wicks above the old high, then closes about 70% down into candle 16's body, but above its open: a dark cloud cover. Candle 18 breaks its low and fills the sell stop.",
      "bn": "৫ নম্বর candle পুরোনো high বানায়। ১৬ নম্বর একটি লম্বা সবুজ candle, close তার সামান্য উপরে। ১৭ নম্বর তার close-এ open করে, পুরোনো high-এর উপরে wick দেয়, তারপর ১৬ নম্বরের body-র প্রায় 70% পর্যন্ত নেমে close করে, কিন্তু তার open-এর উপরে: dark cloud cover। ১৮ নম্বর তার low ভেঙে sell stop fill করে।"},
     [

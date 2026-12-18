@@ -25,7 +25,7 @@
   },
   "notes": {
     "en": "Illustrative synthetic data (incl. synthetic tick volume), not a real market record.",
-    "bn": "শিক্ষামূলক কাল্পনিক ডেটা (tick volume-ও কাল্পনিক), বাস্তব মার্কেটের রেকর্ড নয়।"
+    "bn": "শিক্ষামূলক কাল্পনিক ডেটা (tick volume-ও কাল্পনিক), বাস্তব market-এর রেকর্ড নয়।"
   },
   "updatedAt": "2026-11-07T12:00:00Z",
   "annotations": [
@@ -73,12 +73,12 @@
   ],
   "explanation": {
     "en": "Volume Profile asks where trading was accepted (high volume) and where price moved through fast (low volume).",
-    "bn": "Volume Profile জিজ্ঞেস করে কোথায় trading গৃহীত হয়েছে (বেশি volume) আর কোথায় দাম দ্রুত পার হয়েছে (কম volume)।"
+    "bn": "Volume Profile জিজ্ঞেস করে কোথায় trading গৃহীত হয়েছে (বেশি volume) আর কোথায় price দ্রুত পার হয়েছে (কম volume)।"
   },
   "keyTakeaways": [
     {
       "en": "Value area = where the market agreed on price",
-      "bn": "Value area = যেখানে মার্কেট দামে একমত"
+      "bn": "Value area = যেখানে market price-এ একমত"
     }
   ],
   "pane": {

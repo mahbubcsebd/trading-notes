@@ -22,11 +22,11 @@
   ],
   "caption": {
     "en": "XAUUSD H1 (synthetic): the last down candle before a strong impulse (OB) and the gap the impulse leaves (FVG). The impulse closes above the previous high (BOS). Price returns to the FVG; buy at 2305.5, stop below the OB low.",
-    "bn": "XAUUSD H1 (কাল্পনিক): শক্তিশালী impulse-এর আগের শেষ down candle (OB) আর impulse-এর রেখে যাওয়া gap (FVG)। Impulse আগের high-এর ওপরে close করে (BOS)। দাম FVG-তে ফেরে; 2305.5-এ buy, stop OB low-র নিচে।"
+    "bn": "XAUUSD H1 (কাল্পনিক): শক্তিশালী impulse-এর আগের শেষ down candle (OB) আর impulse-এর রেখে যাওয়া gap (FVG)। Impulse আগের high-এর ওপরে close করে (BOS)। Price FVG-তে ফেরে; 2305.5-এ buy, stop OB low-র নিচে।"
   },
   "notes": {
     "en": "Illustrative synthetic data (incl. synthetic tick volume), not a real market record.",
-    "bn": "শিক্ষামূলক কাল্পনিক ডেটা (tick volume-ও কাল্পনিক), বাস্তব মার্কেটের রেকর্ড নয়।"
+    "bn": "শিক্ষামূলক কাল্পনিক ডেটা (tick volume-ও কাল্পনিক), বাস্তব market-এর রেকর্ড নয়।"
   },
   "updatedAt": "2026-11-07T18:00:00Z",
   "annotations": [
@@ -80,7 +80,7 @@
   ],
   "explanation": {
     "en": "OB and FVG are zones where the impulse started and where it moved too fast. The BOS is what makes them relevant; without it they are just a candle and a gap.",
-    "bn": "OB আর FVG হলো সেই zone যেখান থেকে impulse শুরু ও যেখানে দাম খুব দ্রুত গেছে। BOS-ই এদের প্রাসঙ্গিক করে; তা ছাড়া এগুলো শুধু একটি candle আর একটি gap।"
+    "bn": "OB আর FVG হলো সেই zone যেখান থেকে impulse শুরু ও যেখানে price খুব দ্রুত গেছে। BOS-ই এদের প্রাসঙ্গিক করে; তা ছাড়া এগুলো শুধু একটি candle আর একটি gap।"
   },
   "keyTakeaways": [
     {

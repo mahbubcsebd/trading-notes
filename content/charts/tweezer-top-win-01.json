@@ -21,11 +21,11 @@
   "lessonSlugs": [],
   "caption": {
     "en": "Illustrative synthetic EURUSD H4: price rallies back to an old high. A bullish candle and the next bearish candle print matching highs just above the level; the second closes below the first one's open. A sell stop under the pair fills and price falls to 2R.",
-    "bn": "শিক্ষামূলক কাল্পনিক EURUSD H4: দাম আবার পুরোনো high-এ ফেরে। একটি bullish candle আর পরের bearish candle level-এর সামান্য উপরে একই high দেয়; দ্বিতীয়টা প্রথমটার open-এর নিচে close করে। জোড়ার নিচে sell stop fill হয়, দাম 2R পর্যন্ত নামে।"
+    "bn": "শিক্ষামূলক কাল্পনিক EURUSD H4: price আবার পুরোনো high-এ ফেরে। একটি bullish candle আর পরের bearish candle level-এর সামান্য উপরে একই high দেয়; দ্বিতীয়টা প্রথমটার open-এর নিচে close করে। জোড়ার নিচে sell stop fill হয়, price 2R পর্যন্ত নামে।"
   },
   "notes": {
     "en": "Illustrative synthetic data, not a real market record.",
-    "bn": "শিক্ষামূলক কাল্পনিক ডেটা, বাস্তব মার্কেটের রেকর্ড নয়।"
+    "bn": "শিক্ষামূলক কাল্পনিক ডেটা, বাস্তব market-এর রেকর্ড নয়।"
   },
   "updatedAt": "2026-11-06T12:00:00Z",
   "annotations": [

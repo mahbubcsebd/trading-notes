@@ -21,7 +21,7 @@
   ],
   "caption": {
     "en": "Price jumps to 1.0935. A market order near 1.0932 would risk 57 pips for the same target. A limit at the 1.0905 retest risks 30 pips.",
-    "bn": "দাম 1.0935-এ লাফ দেয়। 1.0932-এর কাছে market order একই target-এ 57 pip ঝুঁকি নিত। 1.0905 retest-এ limit-এ ঝুঁকি 30 pip।"
+    "bn": "Price 1.0935-এ লাফ দেয়। 1.0932-এর কাছে market order একই target-এ 57 pip ঝুঁকি নিত। 1.0905 retest-এ limit-এ ঝুঁকি 30 pip।"
   },
   "notes": {
     "en": "Illustrative synthetic data.",
@@ -34,7 +34,7 @@
   "keyTakeaways": [
     {
       "en": "In a fast market, set the price instead of chasing it",
-      "bn": "দ্রুত বাজারে দাম তাড়া না করে দাম ঠিক করে রাখুন"
+      "bn": "দ্রুত market-এ price তাড়া না করে price ঠিক করে রাখুন"
     }
   ],
   "updatedAt": "2026-11-05T22:00:00Z",

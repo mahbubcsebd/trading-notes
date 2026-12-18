@@ -2,7 +2,7 @@
   "id": "smc-liq-01",
   "title": {
     "en": "Equal highs swept, then price falls",
-    "bn": "Equal high sweep, তারপর দাম নামে"
+    "bn": "Equal high sweep, তারপর price নামে"
   },
   "symbol": "XAUUSD",
   "timeframe": "H1",
@@ -22,11 +22,11 @@
   ],
   "caption": {
     "en": "XAUUSD H1 (synthetic): three touches of the same high, buy stops rest above. One bar runs above them and closes back below (sweep), then price falls.",
-    "bn": "XAUUSD H1 (কাল্পনিক): একই high তিনবার ছোঁয়া, ওপরে buy stop জমে। একটি bar সেগুলো ছাড়িয়ে আবার নিচে close হয় (sweep), তারপর দাম নামে।"
+    "bn": "XAUUSD H1 (কাল্পনিক): একই high তিনবার ছোঁয়া, ওপরে buy stop জমে। একটি bar সেগুলো ছাড়িয়ে আবার নিচে close হয় (sweep), তারপর price নামে।"
   },
   "notes": {
     "en": "Illustrative synthetic data (incl. synthetic tick volume), not a real market record.",
-    "bn": "শিক্ষামূলক কাল্পনিক ডেটা (tick volume-ও কাল্পনিক), বাস্তব মার্কেটের রেকর্ড নয়।"
+    "bn": "শিক্ষামূলক কাল্পনিক ডেটা (tick volume-ও কাল্পনিক), বাস্তব market-এর রেকর্ড নয়।"
   },
   "updatedAt": "2026-11-07T18:00:00Z",
   "annotations": [

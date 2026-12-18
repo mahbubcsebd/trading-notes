@@ -27,9 +27,9 @@ meta = base_meta(
     "USDJPY", "H1", "bearish", "win",
     ["spinning-top", "candlestick", "indecision", "resistance", "pattern"],
     {"en": "Illustrative synthetic USDJPY H1: price rallies back to an old high and prints a spinning top. The next candle closes below the spinning top low, which fills a sell stop. Price falls to 2R.",
-     "bn": "শিক্ষামূলক কাল্পনিক USDJPY H1: দাম আবার পুরোনো high-এ ফিরে একটি spinning top দেয়। পরের candle spinning top-এর low-এর নিচে close করে, sell stop fill হয়। দাম 2R পর্যন্ত নামে।"},
+     "bn": "শিক্ষামূলক কাল্পনিক USDJPY H1: price আবার পুরোনো high-এ ফিরে একটি spinning top দেয়। পরের candle spinning top-এর low-এর নিচে close করে, sell stop fill হয়। Price 2R পর্যন্ত নামে।"},
     {"en": "Candles 0-5 leave an old high. Candles 12-17 rally back into it. Candle 18 is a spinning top: a small body with wicks on both sides, right under the level. Candle 19 breaks and closes below its low, filling the sell stop. The stop sits above the spinning top high and the old high; price reaches 2R.",
-     "bn": "০-৫ নম্বর candle একটি পুরোনো high রেখে যায়। ১২-১৭ নম্বর আবার সেখানে ওঠে। ১৮ নম্বর spinning top: ছোট body, দুই দিকে wick, ঠিক level-এর নিচে। ১৯ নম্বর তার low ভেঙে নিচে close করে, sell stop fill হয়। Stop spinning top-এর high আর পুরোনো high-এর উপরে; দাম 2R পর্যন্ত নামে।"},
+     "bn": "০-৫ নম্বর candle একটি পুরোনো high রেখে যায়। ১২-১৭ নম্বর আবার সেখানে ওঠে। ১৮ নম্বর spinning top: ছোট body, দুই দিকে wick, ঠিক level-এর নিচে। ১৯ নম্বর তার low ভেঙে নিচে close করে, sell stop fill হয়। Stop spinning top-এর high আর পুরোনো high-এর উপরে; price 2R পর্যন্ত নামে।"},
     [
         hline(res, "Old high (resistance)", BLUE),
         marker(18, "Spinning top", below=False),

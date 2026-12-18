@@ -30,9 +30,9 @@ meta = base_meta(
     "XAUUSD", "D1", "bearish", "win",
     ["shooting-star", "candlestick", "resistance", "pattern"],
     {"en": "Illustrative synthetic XAUUSD D1: price rallies back to an old high and prints a shooting star whose upper wick pokes well above the level and closes near its low. The next candle breaks the low, filling a sell stop. Price falls to 2R.",
-     "bn": "শিক্ষামূলক কাল্পনিক XAUUSD D1: দাম আবার পুরোনো high-এ ফিরে একটি shooting star দেয়: উপরের wick level-এর অনেক ওপারে যায়, close low-এর কাছে। পরের candle low ভাঙে, sell stop fill হয়। দাম 2R পর্যন্ত নামে।"},
+     "bn": "শিক্ষামূলক কাল্পনিক XAUUSD D1: price আবার পুরোনো high-এ ফিরে একটি shooting star দেয়: উপরের wick level-এর অনেক ওপারে যায়, close low-এর কাছে। পরের candle low ভাঙে, sell stop fill হয়। Price 2R পর্যন্ত নামে।"},
     {"en": "Candle 5 makes the old high. Candles 11-15 rally back under it. Candle 16 is a shooting star: small body at the bottom, an upper wick far above the old high, almost no lower wick. Candle 17 breaks its low and fills the sell stop. The stop sits above the wick high; price reaches 2R.",
-     "bn": "৫ নম্বর candle পুরোনো high বানায়। ১১-১৫ নম্বর আবার তার নিচে ওঠে। ১৬ নম্বর shooting star: নিচে ছোট body, পুরোনো high-এর অনেক উপরে লম্বা wick, নিচে wick প্রায় নেই। ১৭ নম্বর তার low ভেঙে sell stop fill করে। Stop wick-এর high-এর উপরে; দাম 2R পর্যন্ত নামে।"},
+     "bn": "৫ নম্বর candle পুরোনো high বানায়। ১১-১৫ নম্বর আবার তার নিচে ওঠে। ১৬ নম্বর shooting star: নিচে ছোট body, পুরোনো high-এর অনেক উপরে লম্বা wick, নিচে wick প্রায় নেই। ১৭ নম্বর তার low ভেঙে sell stop fill করে। Stop wick-এর high-এর উপরে; price 2R পর্যন্ত নামে।"},
     [
         hline(res, "Old high (resistance)", BLUE),
         marker(16, "Shooting star", below=False),
@@ -79,9 +79,9 @@ meta = base_meta(
     "USDJPY", "H4", "bearish", "loss",
     ["shooting-star", "candlestick", "fail", "stop-placement", "pattern"],
     {"en": "Illustrative synthetic USDJPY H4: a valid shooting star at an old high, short on the low break. The stop was placed in the middle of the upper wick to improve R:R. Price retests into the wick, takes that stop, then falls as the idea predicted.",
-     "bn": "শিক্ষামূলক কাল্পনিক USDJPY H4: পুরোনো high-এ একটি সঠিক shooting star, low ভাঙলে short। R:R ভালো দেখাতে stop রাখা হয়েছিল উপরের wick-এর মাঝখানে। দাম wick-এ ফিরে সেই stop নেয়, তারপর ধারণা অনুযায়ী নিচে নামে।"},
+     "bn": "শিক্ষামূলক কাল্পনিক USDJPY H4: পুরোনো high-এ একটি সঠিক shooting star, low ভাঙলে short। R:R ভালো দেখাতে stop রাখা হয়েছিল উপরের wick-এর মাঝখানে। Price wick-এ ফিরে সেই stop নেয়, তারপর ধারণা অনুযায়ী নিচে নামে।"},
     {"en": "Candle 15 is a clean shooting star at the old high, and candle 16 breaks its low. The stop sat at the middle of the wick instead of above its high. Candle 17 retests into the wick and takes that stop. A stop above the wick high would have survived, and price later reached that wider 2R target too.",
-     "bn": "১৫ নম্বর পুরোনো high-এ পরিষ্কার shooting star, ১৬ নম্বর তার low ভাঙে। Stop wick-এর high-এর উপরে নয়, মাঝখানে ছিল। ১৭ নম্বর wick-এ ফিরে সেই stop নেয়। Wick high-এর উপরের stop টিকে যেত, আর দাম পরে সেই বড় 2R target-ও ছুঁয়েছে।"},
+     "bn": "১৫ নম্বর পুরোনো high-এ পরিষ্কার shooting star, ১৬ নম্বর তার low ভাঙে। Stop wick-এর high-এর উপরে নয়, মাঝখানে ছিল। ১৭ নম্বর wick-এ ফিরে সেই stop নেয়। Wick high-এর উপরের stop টিকে যেত, আর price পরে সেই বড় 2R target-ও ছুঁয়েছে।"},
     [
         hline(res, "Old high (resistance)", BLUE),
         marker(15, "Shooting star", below=False),
@@ -91,6 +91,6 @@ meta = base_meta(
         hline(proper_stop, "Proper stop (above wick)", RED, style="dotted"),
         hline(target, "Target 2R (tight)", GREEN),
     ],
-    {"en": "A stop inside the wick sits where price has already traded", "bn": "Wick-এর ভেতরের stop এমন জায়গায়, যেখানে দাম আগেই গেছে"},
+    {"en": "A stop inside the wick sits where price has already traded", "bn": "Wick-এর ভেতরের stop এমন জায়গায়, যেখানে price আগেই গেছে"},
 )
 save(meta, b, trade=dict(entry=entry, stop=stop, target=target, side="short", trigger_index=16, expect="loss"))

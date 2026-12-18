@@ -81,7 +81,7 @@
   ],
   "explanation": {
     "en": "Price never closed back below 1.0900, so the failure condition was never met. The trader sold a retest of a valid breakout. Loss 36 pips.",
-    "bn": "দাম 1.0900-এর নিচে ফিরে close করেনি, তাই failure-এর শর্ত পূরণই হয়নি। Trader একটি বৈধ breakout-এর retest-এ sell করেছিলেন। ক্ষতি 36 pip।"
+    "bn": "Price 1.0900-এর নিচে ফিরে close করেনি, তাই failure-এর শর্ত পূরণই হয়নি। Trader একটি বৈধ breakout-এর retest-এ sell করেছিলেন। ক্ষতি 36 pip।"
   },
   "keyTakeaways": [
     {

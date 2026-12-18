@@ -20,11 +20,11 @@
   "lessonSlugs": [],
   "caption": {
     "en": "Illustrative synthetic XAUUSD H1: a long green candle runs up to an old high, then a red candle pokes above the level and closes about 70% down into the green body. The next candle breaks the dark cloud low; price falls to 2R.",
-    "bn": "শিক্ষামূলক কাল্পনিক XAUUSD H1: একটি লম্বা সবুজ candle পুরোনো high পর্যন্ত ওঠে, তারপর একটি লাল candle level-এর উপরে উঁকি দিয়ে সবুজ body-র প্রায় 70% পর্যন্ত নেমে close করে। পরের candle dark cloud-এর low ভাঙে; দাম 2R পর্যন্ত নামে।"
+    "bn": "শিক্ষামূলক কাল্পনিক XAUUSD H1: একটি লম্বা সবুজ candle পুরোনো high পর্যন্ত ওঠে, তারপর একটি লাল candle level-এর উপরে উঁকি দিয়ে সবুজ body-র প্রায় 70% পর্যন্ত নেমে close করে। পরের candle dark cloud-এর low ভাঙে; price 2R পর্যন্ত নামে।"
   },
   "notes": {
     "en": "Illustrative synthetic data, not a real market record.",
-    "bn": "শিক্ষামূলক কাল্পনিক ডেটা, বাস্তব মার্কেটের রেকর্ড নয়।"
+    "bn": "শিক্ষামূলক কাল্পনিক ডেটা, বাস্তব market-এর রেকর্ড নয়।"
   },
   "updatedAt": "2026-11-06T12:00:00Z",
   "annotations": [

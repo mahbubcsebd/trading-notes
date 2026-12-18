@@ -33,7 +33,7 @@ meta = base_meta(
     "USDJPY", "H1", "bullish", "win",
     ["bullish-harami", "harami", "candlestick", "support", "pattern"],
     {"en": "Illustrative synthetic USDJPY H1: a long bearish candle drives into a support that held once. The next candle is small and stays inside its body: a bullish harami. A buy stop just above the mother candle's midpoint fills on the next candle; price rallies to 2R.",
-     "bn": "শিক্ষামূলক কাল্পনিক USDJPY H1: একটি লম্বা bearish candle আগে একবার ধরে রাখা support-এ নামে। পরের candle ছোট, তার body-র ভেতরেই থাকে: bullish harami। Mother candle-এর মাঝের ঠিক উপরের buy stop পরের candle-এ fill হয়; দাম 2R পর্যন্ত যায়।"},
+     "bn": "শিক্ষামূলক কাল্পনিক USDJPY H1: একটি লম্বা bearish candle আগে একবার ধরে রাখা support-এ নামে। পরের candle ছোট, তার body-র ভেতরেই থাকে: bullish harami। Mother candle-এর মাঝের ঠিক উপরের buy stop পরের candle-এ fill হয়; price 2R পর্যন্ত যায়।"},
     {"en": "Candle 4 marks support. Candle 15 is the long bearish mother candle into it. Candle 16 is a small bullish candle entirely inside the mother's body: selling has stalled. Candle 17 rises through the mother's midpoint and fills the buy stop; the stop sits under the mother's low.",
      "bn": "৪ নম্বর candle support চিহ্নিত করে। ১৫ নম্বর সেখানে লম্বা bearish mother candle। ১৬ নম্বর ছোট bullish candle, পুরোটা mother-এর body-র ভেতরে: selling থেমেছে। ১৭ নম্বর mother-এর মাঝ পার হয়ে buy stop fill করে; stop mother-এর low-এর নিচে।"},
     [
@@ -80,9 +80,9 @@ meta = base_meta(
     "XAUUSD", "D1", "bullish", "loss",
     ["bullish-harami", "harami", "candlestick", "fail", "target", "pattern"],
     {"en": "Illustrative synthetic XAUUSD D1: after a huge bearish day, a small harami forms low inside its body. The long fills above the harami high, rallies right up to the mother candle's open, is rejected there, and falls back through the stop. The 2R target lay beyond that obstacle.",
-     "bn": "শিক্ষামূলক কাল্পনিক XAUUSD D1: একটি বিশাল bearish দিনের পর তার body-র নিচের দিকে ছোট harami। Harami high-এর উপরে long fill হয়, দাম ঠিক mother candle-এর open পর্যন্ত ওঠে, সেখানে প্রত্যাখ্যাত হয়, তারপর stop ভেঙে নামে। 2R target ছিল সেই বাধার ওপারে।"},
+     "bn": "শিক্ষামূলক কাল্পনিক XAUUSD D1: একটি বিশাল bearish দিনের পর তার body-র নিচের দিকে ছোট harami। Harami high-এর উপরে long fill হয়, price ঠিক mother candle-এর open পর্যন্ত ওঠে, সেখানে প্রত্যাখ্যাত হয়, তারপর stop ভেঙে নামে। 2R target ছিল সেই বাধার ওপারে।"},
     {"en": "Candle 5 is a huge bearish mother candle. Candle 6 is a small harami near its low. The buy stop above the harami high fills on candle 7. But the mother's open sits only about 1.2R above the entry, while the 2R target lies beyond it. Candle 8 rallies into the mother's open, candle 9 is rejected, and price returns through the stop.",
-     "bn": "৫ নম্বর বিশাল bearish mother candle। ৬ নম্বর তার low-এর কাছে ছোট harami। Harami high-এর উপরের buy stop ৭ নম্বরে fill হয়। কিন্তু mother-এর open entry-র মাত্র প্রায় 1.2R উপরে, আর 2R target তার ওপারে। ৮ নম্বর mother-এর open পর্যন্ত ওঠে, ৯ নম্বর প্রত্যাখ্যাত হয়, দাম stop ভেঙে ফেরে।"},
+     "bn": "৫ নম্বর বিশাল bearish mother candle। ৬ নম্বর তার low-এর কাছে ছোট harami। Harami high-এর উপরের buy stop ৭ নম্বরে fill হয়। কিন্তু mother-এর open entry-র মাত্র প্রায় 1.2R উপরে, আর 2R target তার ওপারে। ৮ নম্বর mother-এর open পর্যন্ত ওঠে, ৯ নম্বর প্রত্যাখ্যাত হয়, price stop ভেঙে ফেরে।"},
     [
         hline(mo["o"], "Mother open (obstacle)", BLUE),
         marker(5, "Mother", below=False),

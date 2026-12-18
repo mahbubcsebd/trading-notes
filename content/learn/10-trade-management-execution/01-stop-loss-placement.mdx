@@ -18,7 +18,7 @@ updated: 2026-11-05
 
 # Stop Loss Placement: কোথায় বসালে idea ভুল প্রমাণ হয়
 
-Stop loss বসালেন, দাম ঠিক সেটি ছুঁয়ে ফিরে গেল, আর আপনার trade-এর idea-ই ঠিক ছিল। এই অভিজ্ঞতা বহু trader-এর। প্রায়ই সমস্যা stop থাকায় নয়, stop-এর জায়গায়।
+Stop loss বসালেন, price ঠিক সেটি ছুঁয়ে ফিরে গেল, আর আপনার trade-এর idea-ই ঠিক ছিল। এই অভিজ্ঞতা বহু trader-এর। প্রায়ই সমস্যা stop থাকায় নয়, stop-এর জায়গায়।
 
 ## এই লেখা পড়ে আপনি যা পারবেন
 
@@ -36,11 +36,11 @@ Stop loss বসালেন, দাম ঠিক সেটি ছুঁয়�
 
 ## Stop Loss কী
 
-**Stop loss হলো আগে থেকে ঠিক করা একটি দাম, যেখানে trade বন্ধ হবে। সঠিক stop হলো সেই জায়গা, যেখানে পৌঁছালে trade-এর পেছনের idea ভুল প্রমাণিত হয়।**
+**Stop loss হলো আগে থেকে ঠিক করা একটি price, যেখানে trade বন্ধ হবে। সঠিক stop হলো সেই জায়গা, যেখানে পৌঁছালে trade-এর পেছনের idea ভুল প্রমাণিত হয়।**
 
 ভাবুন নদীর বাঁধ। জল কতটা উঠলে বাঁধ ভাঙবে তা ঠিক না থাকলে বন্যা আসার পরে সিদ্ধান্ত নিতে হয়। Stop হলো সেই আগে ঠিক করা সীমা।
 
-Buy trade-এ stop সাধারণত গুরুত্বপূর্ণ swing low-এর নিচে, sell-এ swing high-এর ওপরে। সেখানে দাম পৌঁছালে structure ভেঙে গেছে।
+Buy trade-এ stop সাধারণত গুরুত্বপূর্ণ swing low-এর নিচে, sell-এ swing high-এর ওপরে। সেখানে price পৌঁছালে structure ভেঙে গেছে।
 
 ## Chart-এ কেমন দেখায়
 
@@ -81,8 +81,8 @@ Entry থেকে stop কত pip? [Ratio](/bn/learn/08-risk-management/03-risk
 ## উদাহরণ ১: যখন কাজ করে (কাল্পনিক)
 
 - **আগে থেকে ঠিক:** ঝুঁকি 1%, stop swing low-এর 12 pip নিচে, ratio 1:2।
-- **ফল:** Pullback swing low পর্যন্ত যায়নি, দাম target ছুঁয়েছে।
-- **শিক্ষা:** Stop-এর জায়গা চার্ট থেকে এসেছে, ইচ্ছা থেকে নয়।
+- **ফল:** Pullback swing low পর্যন্ত যায়নি, price target ছুঁয়েছে।
+- **শিক্ষা:** Stop-এর জায়গা chart থেকে এসেছে, ইচ্ছা থেকে নয়।
 
 (কাল্পনিক শিক্ষামূলক উদাহরণ। এটি real trade নয়।)
 
@@ -91,11 +91,11 @@ Entry থেকে stop কত pip? [Ratio](/bn/learn/08-risk-management/03-risk
 <Chart
   id="sl-too-tight-fail-01"
   height={440}
-  caption="EURUSD H1 (শিক্ষামূলক, কাল্পনিক উদাহরণ) — একই buy 1.0930, কিন্তু stop মাত্র 18 pip দূরে 1.0912। স্বাভাবিক pullback-এ stop কাটে, পরে দাম আগের target-এ পৌঁছায়।"
+  caption="EURUSD H1 (শিক্ষামূলক, কাল্পনিক উদাহরণ) — একই buy 1.0930, কিন্তু stop মাত্র 18 pip দূরে 1.0912। স্বাভাবিক pullback-এ stop কাটে, পরে price আগের target-এ পৌঁছায়।"
 />
 
 - **কী দেখা যাচ্ছিল:** একই setup, trader "ঝুঁকি কম" দেখাতে stop কাছে টেনেছেন।
-- **ফল:** Pullback-এ stop লেগেছে, তারপর দাম ওপরে গেছে।
+- **ফল:** Pullback-এ stop লেগেছে, তারপর price ওপরে গেছে।
 - **কেন ব্যর্থ:** Stop স্বাভাবিক noise-এর ভেতরে ছিল, structure-এর বাইরে নয়।
 - **শিক্ষা:** Idea ঠিক থাকলেও ভুল stop লোকসান ঘটায়।
 
@@ -124,7 +124,7 @@ Entry থেকে stop কত pip? [Ratio](/bn/learn/08-risk-management/03-risk
 
 ## কখন এটা কাজ করে না
 
-- **খবরের সময়:** দাম stop টপকে যেতে পারে ([Slippage](/bn/learn/10-trade-management-execution/04-slippage-requote-spread-widening))।
+- **খবরের সময়:** Price stop টপকে যেতে পারে ([Slippage](/bn/learn/10-trade-management-execution/04-slippage-requote-spread-widening))।
 - **Structure অস্পষ্ট হলে:** কোথায় idea ভুল তা বোঝা যায় না, trade এড়ান।
 - **Stop অত্যন্ত দূরে গেলে:** ratio বা lot অগ্রহণযোগ্য, trade বাদ দিন।
 - **Spread বেশি থাকলে:** stop আগেই লেগে যেতে পারে।
@@ -142,7 +142,7 @@ Entry থেকে stop কত pip? [Ratio](/bn/learn/08-risk-management/03-risk
 
 ## অনুশীলন
 
-Demo চার্টে তিনটি buy setup খুঁজুন। প্রতিটির stop structure-এর নিচে বসান, দূরত্ব মাপুন, তারপর 1% ঝুঁকিতে lot হিসাব করুন।
+Demo chart-এ তিনটি buy setup খুঁজুন। প্রতিটির stop structure-এর নিচে বসান, দূরত্ব মাপুন, তারপর 1% ঝুঁকিতে lot হিসাব করুন।
 
 ## কুইজ
 

@@ -23,11 +23,11 @@
   "lessonSlugs": [],
   "caption": {
     "en": "Illustrative synthetic GBPUSD H4: a clean three inside up forms after a drop, but a daily supply zone that already rejected price sits just under 1.5R above the entry. The long rallies into the zone, is rejected again, and the stop goes.",
-    "bn": "শিক্ষামূলক কাল্পনিক GBPUSD H4: পতনের পর একটি পরিষ্কার three inside up, কিন্তু একটি daily supply zone, যা আগেই দাম ফিরিয়ে দিয়েছে, entry থেকে 1.5R-এর সামান্য কম দূরে। Long zone পর্যন্ত ওঠে, আবার প্রত্যাখ্যাত হয়, stop যায়।"
+    "bn": "শিক্ষামূলক কাল্পনিক GBPUSD H4: পতনের পর একটি পরিষ্কার three inside up, কিন্তু একটি daily supply zone, যা আগেই price ফিরিয়ে দিয়েছে, entry থেকে 1.5R-এর সামান্য কম দূরে। Long zone পর্যন্ত ওঠে, আবার প্রত্যাখ্যাত হয়, stop যায়।"
   },
   "notes": {
     "en": "Illustrative synthetic data, not a real market record.",
-    "bn": "শিক্ষামূলক কাল্পনিক ডেটা, বাস্তব মার্কেটের রেকর্ড নয়।"
+    "bn": "শিক্ষামূলক কাল্পনিক ডেটা, বাস্তব market-এর রেকর্ড নয়।"
   },
   "updatedAt": "2026-11-06T12:00:00Z",
   "annotations": [
@@ -97,7 +97,7 @@
   ],
   "explanation": {
     "en": "Candles 0-5 rally into a daily supply zone and are rejected there. After a drop, candles 9-11 form a clean three inside up on H4. But the daily zone sits just under 1.5R above the entry, and the 2R target lies inside it. Candle 13 reaches the zone, candle 14 is rejected, and price falls through the stop.",
-    "bn": "০-৫ নম্বর candle একটি daily supply zone পর্যন্ত উঠে প্রত্যাখ্যাত হয়। পতনের পর ৯-১১ নম্বর H4-এ পরিষ্কার three inside up। কিন্তু daily zone entry থেকে 1.5R-এর সামান্য কম দূরে, আর 2R target তার ভেতরে। ১৩ নম্বর zone-এ পৌঁছায়, ১৪ নম্বর প্রত্যাখ্যাত হয়, দাম stop ভেঙে নামে।"
+    "bn": "০-৫ নম্বর candle একটি daily supply zone পর্যন্ত উঠে প্রত্যাখ্যাত হয়। পতনের পর ৯-১১ নম্বর H4-এ পরিষ্কার three inside up। কিন্তু daily zone entry থেকে 1.5R-এর সামান্য কম দূরে, আর 2R target তার ভেতরে। ১৩ নম্বর zone-এ পৌঁছায়, ১৪ নম্বর প্রত্যাখ্যাত হয়, price stop ভেঙে নামে।"
   },
   "keyTakeaways": [
     {

@@ -2,7 +2,7 @@
   "id": "trendline-uptrend-3touch-01",
   "title": {
     "en": "Valid Uptrend Trendline — 3 Touches, then Bounce",
-    "bn": "ভ্যালিড আপট্রেন্ড ট্রেন্ডলাইন — ৩ স্পর্শ ও বাউন্স"
+    "bn": "ভ্যালিড uptrend trendline — ৩ স্পর্শ ও বাউন্স"
   },
   "symbol": "EURUSD",
   "timeframe": "H1",
@@ -20,7 +20,7 @@
   ],
   "caption": {
     "en": "Touches 1-2 draw the line; touch 3 validates it; touch 4 is the bounce entry.",
-    "bn": "১ম-২য় স্পর্শে লাইন আঁকা, ৩য় স্পর্শে ভ্যালিড, ৪র্থ স্পর্শের বাউন্সে এন্ট্রি।"
+    "bn": "১ম-২য় স্পর্শে লাইন আঁকা, ৩য় স্পর্শে ভ্যালিড, ৪র্থ স্পর্শের বাউন্সে entry।"
   },
   "notes": {
     "en": "Illustrative synthetic data.",
@@ -242,7 +242,7 @@
   ],
   "explanation": {
     "en": "Price makes higher lows along one rising line. The first two lows only define the line; the third touch proves buyers keep defending the same slope. The fourth touch with a rejection candle is the low-risk bounce entry, stop just below the line.",
-    "bn": "প্রাইস একই ঊর্ধ্বমুখী লাইনে হায়ার লো বানাচ্ছে। প্রথম দুটি লো শুধু লাইন আঁকে; ৩য় স্পর্শ প্রমাণ করে বায়াররা একই ঢালে ডিফেন্ড করছে। ৪র্থ স্পর্শে রিজেকশন ক্যান্ডেল দেখে বাউন্স এন্ট্রি, স্টপ লাইনের সামান্য নিচে।"
+    "bn": "Price একই ঊর্ধ্বমুখী লাইনে হায়ার লো বানাচ্ছে। প্রথম দুটি লো শুধু লাইন আঁকে; ৩য় স্পর্শ প্রমাণ করে buyer-রা একই ঢালে ডিফেন্ড করছে। ৪র্থ স্পর্শে rejection candle দেখে বাউন্স entry, stop লাইনের সামান্য নিচে।"
   },
   "keyTakeaways": [
     {
@@ -251,7 +251,7 @@
     },
     {
       "en": "Enter on rejection, stop below the line",
-      "bn": "রিজেকশনে এন্ট্রি, স্টপ লাইনের নিচে"
+      "bn": "Rejection-এ entry, stop লাইনের নিচে"
     }
   ]
 }

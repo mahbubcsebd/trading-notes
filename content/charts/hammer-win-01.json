@@ -20,11 +20,11 @@
   "lessonSlugs": [],
   "caption": {
     "en": "Illustrative synthetic GBPUSD H4: price returns to a support that already held once, prints a hammer that dips below it and closes back above. The next candle breaks the hammer high.",
-    "bn": "শিক্ষামূলক কাল্পনিক GBPUSD H4: দাম আগে একবার ধরে রাখা support-এ ফেরে, hammer সামান্য নিচে নেমে আবার উপরে close করে। পরের candle hammer-এর high ভাঙে।"
+    "bn": "শিক্ষামূলক কাল্পনিক GBPUSD H4: price আগে একবার ধরে রাখা support-এ ফেরে, hammer সামান্য নিচে নেমে আবার উপরে close করে। পরের candle hammer-এর high ভাঙে।"
   },
   "notes": {
     "en": "Illustrative synthetic data, not a real market record.",
-    "bn": "শিক্ষামূলক কাল্পনিক ডেটা, বাস্তব মার্কেটের রেকর্ড নয়।"
+    "bn": "শিক্ষামূলক কাল্পনিক ডেটা, বাস্তব market-এর রেকর্ড নয়।"
   },
   "updatedAt": "2026-11-06T12:00:00Z",
   "annotations": [
@@ -73,7 +73,7 @@
   ],
   "explanation": {
     "en": "Candle 5 marks support at 1.2700. Candles 11-18 fall back to it. Candle 19 dips to 1.2668, below support, and closes near its high: a hammer. Candle 20 breaks the hammer high, filling a buy stop. The stop sits under the hammer low; price reaches 2R.",
-    "bn": "৫ নম্বর candle 1.2700-এ support তৈরি করে। ১১-১৮ নম্বর আবার সেখানে নামে। ১৯ নম্বর 1.2668 পর্যন্ত নেমে, support-এর নিচে গিয়ে, নিজের high-এর কাছে close করে: hammer। ২০ নম্বর hammer-এর high ভাঙে, buy stop fill হয়। Stop hammer low-এর নিচে; দাম 2R পর্যন্ত যায়।"
+    "bn": "৫ নম্বর candle 1.2700-এ support তৈরি করে। ১১-১৮ নম্বর আবার সেখানে নামে। ১৯ নম্বর 1.2668 পর্যন্ত নেমে, support-এর নিচে গিয়ে, নিজের high-এর কাছে close করে: hammer। ২০ নম্বর hammer-এর high ভাঙে, buy stop fill হয়। Stop hammer low-এর নিচে; price 2R পর্যন্ত যায়।"
   },
   "keyTakeaways": [
     {

@@ -2,14 +2,14 @@
   "id": "bearish-harami-01",
   "title": {
     "en": "Bearish Harami Inside Bar at Gold Resistance",
-    "bn": "গোল্ড রেজিস্ট্যান্সে বিয়ারিশ হারামি ইনসাইড বার"
+    "bn": "গোল্ড resistance-এ bearish হারামি ইনসাইড বার"
   },
   "symbol": "XAUUSD",
   "timeframe": "H4",
   "bias": "bearish",
   "caption": {
     "en": "Gold hits 2350 resistance, forming a Bearish Harami before plunging 200 pips.",
-    "bn": "গোল্ড ২৩৫০ রেজিস্ট্যান্সে পৌঁছানোর পর বিয়ারিশ হারামি তৈরি করে ২০০ পিপস সেল অফ হয়।"
+    "bn": "গোল্ড ২৩৫০ resistance-এ পৌঁছানোর পর bearish হারামি তৈরি করে ২০০ pips সেল অফ হয়।"
   },
   "candles": [
     {
@@ -100,20 +100,20 @@
   ],
   "notes": {
     "en": "The Mother Bar pushed hard into 2350, but the subsequent Inside Bar stayed entirely within its range, signaling momentum exhaustion.",
-    "bn": "মাদার বারটি ২৩৫০ লেভেলে উঠলেও পরবর্তী ইনসাইড বারটি সম্পূর্ণ তার ভেতরেই সীমাবদ্ধ থেকে বায়ারদের ক্লান্তি প্রকাশ করে।"
+    "bn": "মাদার বারটি ২৩৫০ level-এ উঠলেও পরবর্তী ইনসাইড বারটি সম্পূর্ণ তার ভেতরেই সীমাবদ্ধ থেকে buyer-দের ক্লান্তি প্রকাশ করে।"
   },
   "explanation": {
     "en": "A Bearish Harami acts as an inside-bar pause at key resistance. After an explosive green expansion candle, buyers failed to create a higher high, closing a small bearish body contained within the previous bar. When price breaks below the mother bar or inside bar low, aggressive selling cascades downward.",
-    "bn": "কী-রেজিস্ট্যান্সে বিয়ারিশ হারামি মূলত একটি মোমেন্টাম পজ বা দ্বিধা নির্দেশ করে। বিশাল গ্রিন ক্যান্ডেলের পর বায়াররা আর হাই তৈরি করতে পারেনি এবং ছোট লাল বডি আগের ক্যান্ডেলের পেটে বন্দি থাকে। ইনসাইড বারের লো ভাঙার পর প্রাতিষ্ঠানিক সেলাররা সেল অফ শুরু করে।"
+    "bn": "কী-resistance-এ bearish হারামি মূলত একটি momentum পজ বা দ্বিধা নির্দেশ করে। বিশাল গ্রিন candle-এর পর buyer-রা আর হাই তৈরি করতে পারেনি এবং ছোট লাল body আগের candle-এর পেটে বন্দি থাকে। ইনসাইড বারের লো ভাঙার পর প্রাতিষ্ঠানিক seller-রা সেল অফ শুরু করে।"
   },
   "keyTakeaways": [
     {
       "en": "Indicates momentum deceleration rather than instant trend change; requires trigger break.",
-      "bn": "এটি তাৎক্ষণিক রিভার্সালের চেয়ে মোমেন্টাম কমে যাওয়া নির্দেশ করে; তাই ট্রিগার ব্রেকের অপেক্ষা আবশ্যক।"
+      "bn": "এটি তাৎক্ষণিক reversal-এর চেয়ে momentum কমে যাওয়া নির্দেশ করে; তাই ট্রিগার ব্রেকের অপেক্ষা আবশ্যক।"
     },
     {
       "en": "Inside bar low break triggers conservative sell entries with tight stop loss at mother high.",
-      "bn": "ইনসাইড বারের লো ব্রেক করলে মাদার বারের হাইয়ে স্টপ লস দিয়ে টাইট রিস্কে সেল ট্রেড নেওয়া যায়।"
+      "bn": "ইনসাইড বারের লো ব্রেক করলে মাদার বারের হাইয়ে stop loss দিয়ে টাইট risk-এ সেল trade নেওয়া যায়।"
     }
   ],
   "entry": 2338,

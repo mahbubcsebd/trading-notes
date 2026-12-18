@@ -2,7 +2,7 @@
   "id": "shooting-star-01",
   "title": {
     "en": "Shooting Star at Resistance — Bearish Supply Rejection",
-    "bn": "রেজিস্ট্যান্সে শুটিং স্টার — বিয়ারিশ সাপ্লাই রিজেকশন"
+    "bn": "Resistance-এ শুটিং স্টার — bearish supply rejection"
   },
   "symbol": "XAUUSD",
   "timeframe": "H1",
@@ -22,11 +22,11 @@
   ],
   "caption": {
     "en": "Shooting star with long upper wick at resistance level proves violent rejection of higher prices.",
-    "bn": "রেজিস্ট্যান্স লেভেলে দীর্ঘ আপার উইক সহ শুটিং স্টার যা ওপরের প্রাইসে সেলারদের তীব্র বাধার প্রমাণ।"
+    "bn": "Resistance level-এ দীর্ঘ আপার wick সহ শুটিং স্টার যা ওপরের price-এ seller-দের তীব্র বাধার প্রমাণ।"
   },
   "notes": {
     "en": "Buyers pushed price up during the session, but heavy institutional supply rejected it back down near the open.",
-    "bn": "সেশনের মাঝে বায়াররা দাম অনেক ওপরে উঠালেও সাপ্লাই জোনের সেলাররা একে টেনে একদম ওপেনের নিচে নামিয়ে দেয়।"
+    "bn": "Session-এর মাঝে buyer-রা price অনেক ওপরে উঠালেও supply zone-এর seller-রা একে টেনে একদম open-এর নিচে নামিয়ে দেয়।"
   },
   "updatedAt": "2026-10-07T14:00:00Z",
   "candles": [
@@ -112,16 +112,16 @@
   ],
   "explanation": {
     "en": "A Shooting Star appears at the zenith of an uptrend or at key resistance. Price opens and rallies strongly, creating an impressive green bar during the session. However, when it encounters resting institutional sell orders, price is slammed downward to close near the low, leaving a long upper wick. This traps greedy breakout buyers at the very top.",
-    "bn": "শুটিং স্টার আপট্রেন্ডের চূড়ায় বা রেজিস্ট্যান্স লেভেলে দেখা যায়। সেশনের শুরুতে বায়াররা দাম অনেক ওপরে তুলে দিলেও সাপ্লাই জোনে পৌঁছানোর সাথে সাথে প্রাতিষ্ঠানিক সেলিং প্রেশারে তা ধসে পড়ে এবং সেশনের লো-এর কাছাকাছি ক্লোজ দেয়। দীর্ঘ ওপরের উইকটি রিটেইল বায়ারদের ফাঁদে পড়ার স্মৃতিচিহ্ন।"
+    "bn": "শুটিং স্টার uptrend-এর চূড়ায় বা resistance level-এ দেখা যায়। Session-এর শুরুতে বায়াররা price অনেক ওপরে তুলে দিলেও supply zone-এ পৌঁছানোর সাথে সাথে প্রাতিষ্ঠানিক সেলিং প্রেশারে তা ধসে পড়ে এবং session-এর লো-এর কাছাকাছি close দেয়। দীর্ঘ ওপরের wick-টি রিটেইল বায়ারদের ফাঁদে পড়ার স্মৃতিচিহ্ন।"
   },
   "keyTakeaways": [
     {
       "en": "Upper wick must be at least 2 to 3 times the size of the real body, with little to no lower wick.",
-      "bn": "ওপরের উইকটি অবশ্যই রিয়েল বডির ২ থেকে ৩ গুণ লম্বা হতে হবে এবং নিচের উইক প্রায় থাকবেই না।"
+      "bn": "ওপরের wick-টি অবশ্যই রিয়েল body-র ২ থেকে ৩ গুণ লম্বা হতে হবে এবং নিচের wick প্রায় থাকবেই না।"
     },
     {
       "en": "Sell entry triggers when the following candle breaks below the Shooting Star real body.",
-      "bn": "পরবর্তী ক্যান্ডেল শুটিং স্টারের বডির নিচে নামলে কনফার্মেশন সহ সেল এন্ট্রি ট্রিগার হয়।"
+      "bn": "পরবর্তী candle শুটিং স্টারের body-র নিচে নামলে confirmation সহ সেল entry ট্রিগার হয়।"
     }
   ],
   "entry": 2348,

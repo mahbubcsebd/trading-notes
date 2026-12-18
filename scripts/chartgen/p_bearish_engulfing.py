@@ -32,9 +32,9 @@ meta = base_meta(
     "USDJPY", "D1", "bearish", "win",
     ["bearish-engulfing", "engulfing", "candlestick", "retest", "trend", "pattern"],
     {"en": "Illustrative synthetic USDJPY D1: price breaks a floor, falls, then pulls back up into the old floor and prints a bearish engulfing there. A short at the engulfing close runs to 2R as the downtrend resumes.",
-     "bn": "শিক্ষামূলক কাল্পনিক USDJPY D1: দাম একটি floor ভেঙে নামে, তারপর পুরোনো floor-এ ফিরে সেখানে bearish engulfing দেয়। Engulfing-এর close-এ short, downtrend আবার চললে 2R।"},
+     "bn": "শিক্ষামূলক কাল্পনিক USDJPY D1: price একটি floor ভেঙে নামে, তারপর পুরোনো floor-এ ফিরে সেখানে bearish engulfing দেয়। Engulfing-এর close-এ short, downtrend আবার চললে 2R।"},
     {"en": "Candles 0-6 range above a floor; candle 7 breaks it. Candles 13-17 pull back into the old floor, now resistance. Candle 18 is a bearish engulfing: its body covers candle 17's body about four times over and closes near its low. Short at that close, stop above the engulfing high; candle 19 follows through and price reaches 2R.",
-     "bn": "০-৬ নম্বর candle একটি floor-এর উপরে range; ৭ নম্বর তা ভাঙে। ১৩-১৭ নম্বর পুরোনো floor-এ ফেরে, যা এখন resistance। ১৮ নম্বর bearish engulfing: body ১৭ নম্বরের body-র প্রায় চার গুণ বড় হয়ে তাকে ঢাকে, close low-এর কাছে। সেই close-এ short, stop engulfing high-এর উপরে; ১৯ নম্বর follow-through দেয়, দাম 2R পর্যন্ত নামে।"},
+     "bn": "০-৬ নম্বর candle একটি floor-এর উপরে range; ৭ নম্বর তা ভাঙে। ১৩-১৭ নম্বর পুরোনো floor-এ ফেরে, যা এখন resistance। ১৮ নম্বর bearish engulfing: body ১৭ নম্বরের body-র প্রায় চার গুণ বড় হয়ে তাকে ঢাকে, close low-এর কাছে। সেই close-এ short, stop engulfing high-এর উপরে; ১৯ নম্বর follow-through দেয়, price 2R পর্যন্ত নামে।"},
     [
         hline(floor, "Old floor (now resistance)", BLUE),
         marker(7, "Breakdown", below=False),
@@ -74,7 +74,7 @@ meta = base_meta(
     "XAUUSD", "H4", "bearish", "loss",
     ["bearish-engulfing", "engulfing", "candlestick", "fail", "time-stop", "pattern"],
     {"en": "Illustrative synthetic XAUUSD H4: a valid bearish engulfing at a fresh high, shorted at the close. For six candles price goes nowhere; a time stop would have closed it near breakeven. Holding on, the trade is stopped out when the rally resumes.",
-     "bn": "শিক্ষামূলক কাল্পনিক XAUUSD H4: নতুন high-এ সঠিক bearish engulfing, close-এ short। ছয় candle দাম কোথাও যায় না; time stop থাকলে প্রায় breakeven-এ বেরোনো যেত। ধরে রাখায় rally আবার শুরু হলে stop।"},
+     "bn": "শিক্ষামূলক কাল্পনিক XAUUSD H4: নতুন high-এ সঠিক bearish engulfing, close-এ short। ছয় candle price কোথাও যায় না; time stop থাকলে প্রায় breakeven-এ বেরোনো যেত। ধরে রাখায় rally আবার শুরু হলে stop।"},
     {"en": "Candle 8 engulfs candle 7 and closes near its low: a valid pattern. But candles 9-14 drift sideways around the entry instead of falling. A momentum idea that does not move within about 5-6 candles is weak; a time stop would have exited near breakeven. Candles 15-16 rally and take the full stop.",
      "bn": "৮ নম্বর ৭ নম্বরকে ঢেকে low-এর কাছে close করে: সঠিক pattern। কিন্তু ৯-১৪ নম্বর নামার বদলে entry-র আশেপাশে পাশাপাশি চলে। ৫-৬ candle-এ না নড়া momentum-ধারণা দুর্বল; time stop প্রায় breakeven-এ বের করে দিত। ১৫-১৬ নম্বর উঠে পুরো stop নেয়।"},
     [

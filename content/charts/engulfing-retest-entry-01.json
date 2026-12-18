@@ -15,7 +15,7 @@
   "lessonSlugs": ["04-bullish-engulfing"],
   "caption": {
     "en": "A strong bullish engulfing at support. Price pulls back to the middle of the engulfing body, where a limit order fills with a tight stop.",
-    "bn": "Support-এ শক্তিশালী bullish engulfing। দাম engulfing body-র মাঝামাঝি ফিরে আসে, সেখানে limit order fill হয় এবং stop ছোট থাকে।"
+    "bn": "Support-এ শক্তিশালী bullish engulfing। Price engulfing body-র মাঝামাঝি ফিরে আসে, সেখানে limit order fill হয় এবং stop ছোট থাকে।"
   },
   "notes": {
     "en": "Illustrative synthetic data.",
@@ -68,7 +68,7 @@
   ],
   "explanation": {
     "en": "Candle 7 is a clear bearish candle. Candle 8 opens below its close, closes near its own high and above candle 7's open. Candle 9 pulls back to the midpoint of candle 8's body, then price rises to the target.",
-    "bn": "৭ নম্বর স্পষ্ট bearish candle। ৮ নম্বর তার close-এর নিচে open করে, নিজের high-এর কাছে এবং ৭-এর open-এর উপরে close করে। ৯ নম্বর ৮-এর body-র মাঝামাঝি ফিরে আসে, তারপর দাম target-এ পৌঁছায়।"
+    "bn": "৭ নম্বর স্পষ্ট bearish candle। ৮ নম্বর তার close-এর নিচে open করে, নিজের high-এর কাছে এবং ৭-এর open-এর উপরে close করে। ৯ নম্বর ৮-এর body-র মাঝামাঝি ফিরে আসে, তারপর price target-এ পৌঁছায়।"
   },
   "keyTakeaways": [
     {

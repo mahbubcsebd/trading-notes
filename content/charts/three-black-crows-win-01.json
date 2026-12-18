@@ -21,11 +21,11 @@
   "lessonSlugs": [],
   "caption": {
     "en": "Illustrative synthetic EURUSD H1: after a rally and a flat top range, three long bearish candles each open at the previous close and close near their lows, breaking the range floor. A sell limit at 50% of the third body fills on the pullback; price falls to 2R.",
-    "bn": "শিক্ষামূলক কাল্পনিক EURUSD H1: rally আর উপরের সমতল range-এর পর তিনটি লম্বা bearish candle, প্রতিটি আগের close-এ open করে low-এর কাছে close, range-এর তলা ভাঙে। তৃতীয় body-র 50%-এ sell limit pullback-এ fill হয়; দাম 2R পর্যন্ত নামে।"
+    "bn": "শিক্ষামূলক কাল্পনিক EURUSD H1: rally আর উপরের সমতল range-এর পর তিনটি লম্বা bearish candle, প্রতিটি আগের close-এ open করে low-এর কাছে close, range-এর তলা ভাঙে। তৃতীয় body-র 50%-এ sell limit pullback-এ fill হয়; price 2R পর্যন্ত নামে।"
   },
   "notes": {
     "en": "Illustrative synthetic data, not a real market record.",
-    "bn": "শিক্ষামূলক কাল্পনিক ডেটা, বাস্তব মার্কেটের রেকর্ড নয়।"
+    "bn": "শিক্ষামূলক কাল্পনিক ডেটা, বাস্তব market-এর রেকর্ড নয়।"
   },
   "updatedAt": "2026-11-06T12:00:00Z",
   "annotations": [

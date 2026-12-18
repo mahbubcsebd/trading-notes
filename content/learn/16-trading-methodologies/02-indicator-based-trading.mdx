@@ -1,6 +1,6 @@
 ---
 title: "Indicator-Based Trading: সূত্র দিয়ে market মাপা — বাংলায় সহজ গাইড"
-description: "Indicator-Based Trading কী, moving average, RSI, MACD, ATR কীভাবে দাম মাপে, lag, whipsaw আর overfitting-এর সীমা: XAUUSD chart-এ উদাহরণসহ।"
+description: "Indicator-Based Trading কী, moving average, RSI, MACD, ATR কীভাবে price মাপে, lag, whipsaw আর overfitting-এর সীমা: XAUUSD chart-এ উদাহরণসহ।"
 level: beginner
 tags: [indicators, moving-average, rsi, macd, atr, methodology]
 instruments: [XAUUSD]
@@ -27,7 +27,7 @@ updated: 2026-11-07
 
 # Indicator-Based Trading: সূত্র দিয়ে market মাপা
 
-Price Action-এ আপনি নিজের চোখে বিচার করেন, "এই breakout কি শক্ত?" Indicator-Based Trading উল্টো পথ ধরে। এখানে বিচারের কাজটা একটি **সূত্রকে** দেওয়া হয়। সূত্র দাম নেয়, হিসাব করে, একটি রেখা বা সংখ্যা দেয়। আপনি শুধু নিয়ম মেনে চলেন।
+Price Action-এ আপনি নিজের চোখে বিচার করেন, "এই breakout কি শক্ত?" Indicator-Based Trading উল্টো পথ ধরে। এখানে বিচারের কাজটা একটি **সূত্রকে** দেওয়া হয়। সূত্র price নেয়, হিসাব করে, একটি রেখা বা সংখ্যা দেয়। আপনি শুধু নিয়ম মেনে চলেন।
 
 ## এক নজরে
 
@@ -53,7 +53,7 @@ Price Action-এ আপনি নিজের চোখে বিচার ক�
 
 Indicator-Based Trading-এর **কোনো একক প্রতিষ্ঠাতা নেই।** এটি অনেক আবিষ্কারের সমষ্টি।
 
-- **Moving average:** দামের গড় নিয়ে ঢেউ মসৃণ করার ধারণা বহু পুরোনো। কোনো একজনকে এর স্রষ্টা বলা যায় না।
+- **Moving average:** Price-এর গড় নিয়ে ঢেউ মসৃণ করার ধারণা বহু পুরোনো। কোনো একজনকে এর স্রষ্টা বলা যায় না।
 - **J. Welles Wilder Jr.:** তাঁর ১৯৭৮ সালের বই _New Concepts in Technical Trading Systems_-এ RSI, ATR ও আরও কিছু indicator এসেছে। আজকের default setting (যেমন RSI-এর ১৪ period) সেখান থেকে।
 - **MACD ও Bollinger Bands:** MACD তৈরি করেন Gerald Appel (১৯৭০-এর দশক), Bollinger Bands John Bollinger (১৯৮০-এর দশক)। পরিচিত default: MACD ১২-২৬-৯, Bollinger ২০ period ও ২ standard deviation।
 - **কম্পিউটার যুগ:** chart software আসার পর শত শত indicator তৈরি হয়েছে। এখন যে কেউ নিজের indicator লিখতে পারে।
@@ -67,8 +67,8 @@ Indicator-Based Trading-এর **কোনো একক প্রতিষ্ঠ
 তুলনা: ডাক্তার রোগীর কপালে হাত দিয়ে জ্বর আন্দাজ করতে পারেন। থার্মোমিটার সেটাকে একটি সংখ্যা বানায়। সংখ্যা নিখুঁত নয়, কিন্তু সবাই একই সংখ্যা দেখে।
 
 <Callout type="note">
-  Indicator নতুন কোনো তথ্য আনে না। এটি **একই দামকে** অন্যভাবে সাজায়। প্রতিটি
-  indicator দাম (আর কখনো volume) থেকে তৈরি। তাই এর কাজ সংক্ষেপ করা, ভবিষ্যৎ বলা
+  Indicator নতুন কোনো তথ্য আনে না। এটি **একই price-কে** অন্যভাবে সাজায়। প্রতিটি
+  indicator price (আর কখনো volume) থেকে তৈরি। তাই এর কাজ সংক্ষেপ করা, ভবিষ্যৎ বলা
   নয়।
 </Callout>
 
@@ -78,11 +78,11 @@ Indicator-Based Trading-এর **কোনো একক প্রতিষ্ঠ
 
 ### ১. Trend indicator: Moving average
 
-**Moving average (MA) হলো শেষ কয়েকটি close-এর গড়, যা প্রতি candle-এ সামনে সরে।** SMA সব দামকে সমান গুরুত্ব দেয়। EMA সাম্প্রতিক দামকে বেশি গুরুত্ব দেয়, তাই দ্রুত সাড়া দেয়।
+**Moving average (MA) হলো শেষ কয়েকটি close-এর গড়, যা প্রতি candle-এ সামনে সরে।** SMA সব price-কে সমান গুরুত্ব দেয়। EMA সাম্প্রতিক price-কে বেশি গুরুত্ব দেয়, তাই দ্রুত সাড়া দেয়।
 
 তুলনা: গত ২০ দিনের গড় তাপমাত্রা। আজ এক দিন গরম হলেও গড় সামান্যই নড়ে। গড় দেখে ঋতু বোঝা যায়, আজকের আবহাওয়া নয়।
 
-সাধারণ নিয়ম: দাম MA-র ওপরে থাকলে uptrend, নিচে থাকলে downtrend। দুটি MA-র cross (যেমন EMA 20 ওপরে উঠে EMA 50 পেরোলে) trend বদলের সংকেত। বিস্তারিত: [Moving average ও crossover](/bn/learn/07-technical-indicators/01-moving-averages-crossover)।
+সাধারণ নিয়ম: price MA-র ওপরে থাকলে uptrend, নিচে থাকলে downtrend। দুটি MA-র cross (যেমন EMA 20 ওপরে উঠে EMA 50 পেরোলে) trend বদলের সংকেত। বিস্তারিত: [Moving average ও crossover](/bn/learn/07-technical-indicators/01-moving-averages-crossover)।
 
 ### ২. Momentum indicator: RSI
 
@@ -90,7 +90,7 @@ Indicator-Based Trading-এর **কোনো একক প্রতিষ্ঠ
 
 তুলনা: গাড়ির গতিমিটার। গতি বেশি মানে গাড়ি এখনই থামবে, এমন নয়। শুধু বোঝা যায় এটি দ্রুত চলছে।
 
-এখানেই সবচেয়ে বড় ভুল: **শক্ত trend-এ RSI দীর্ঘদিন ৭০-এর ওপরে থাকতে পারে।** Overbought মানে "বিক্রি করো" নয়। বেশি কাজের সংকেত **divergence**: দাম নতুন high করল, কিন্তু RSI আগের high ছুঁতে পারল না। বিস্তারিত: [RSI ও divergence](/bn/learn/07-technical-indicators/02-rsi-divergence)।
+এখানেই সবচেয়ে বড় ভুল: **শক্ত trend-এ RSI দীর্ঘদিন ৭০-এর ওপরে থাকতে পারে।** Overbought মানে "বিক্রি করো" নয়। বেশি কাজের সংকেত **divergence**: price নতুন high করল, কিন্তু RSI আগের high ছুঁতে পারল না। বিস্তারিত: [RSI ও divergence](/bn/learn/07-technical-indicators/02-rsi-divergence)।
 
 <CandleDiagram
   title="Bearish divergence"
@@ -123,9 +123,9 @@ Indicator-Based Trading-এর **কোনো একক প্রতিষ্ঠ
 
 ### ৫. Lagging বনাম leading
 
-**Lagging indicator ঘটনার পরে সাড়া দেয়; leading indicator আগে ইঙ্গিত দেওয়ার চেষ্টা করে।** MA-ভিত্তিক সবই lagging, কারণ গড় অতীত থেকে তৈরি। RSI divergence-কে অনেকে leading বলেন, কিন্তু সেটিও দামের পরেই আসে।
+**Lagging indicator ঘটনার পরে সাড়া দেয়; leading indicator আগে ইঙ্গিত দেওয়ার চেষ্টা করে।** MA-ভিত্তিক সবই lagging, কারণ গড় অতীত থেকে তৈরি। RSI divergence-কে অনেকে leading বলেন, কিন্তু সেটিও price-এর পরেই আসে।
 
-সৎ কথা: **সব indicator কিছুটা lagging।** কারণ সব দাম থেকে হিসাব করা। দ্রুত সাড়া দিতে (ছোট period) গেলে সংকেত বেশি আসে, কিন্তু ভুলও বেশি। ধীর করলে (বড় period) ভুল কমে, কিন্তু দেরি বাড়ে। এটা দেওয়া-নেওয়ার ব্যাপার, সমাধান নেই।
+সৎ কথা: **সব indicator কিছুটা lagging।** কারণ সব price থেকে হিসাব করা। দ্রুত সাড়া দিতে (ছোট period) গেলে সংকেত বেশি আসে, কিন্তু ভুলও বেশি। ধীর করলে (বড় period) ভুল কমে, কিন্তু দেরি বাড়ে। এটা দেওয়া-নেওয়ার ব্যাপার, সমাধান নেই।
 
 | Period        | সুবিধা      | অসুবিধা                |
 | :------------ | :---------- | :--------------------- |
@@ -134,7 +134,7 @@ Indicator-Based Trading-এর **কোনো একক প্রতিষ্ঠ
 
 ### ৬. Whipsaw: range-এ ফাঁদ
 
-**Whipsaw হলো এমন অবস্থা, যখন sideways market-এ indicator বারবার উল্টো সংকেত দেয়।** Trend-follow করা indicator trend থাকলে ভালো চলে। Range-এ দাম এদিক-ওদিক ঘোরে, MA বারবার cross করে, প্রতিটি cross একটি ছোট লোকসান রেখে যায়।
+**Whipsaw হলো এমন অবস্থা, যখন sideways market-এ indicator বারবার উল্টো সংকেত দেয়।** Trend-follow করা indicator trend থাকলে ভালো চলে। Range-এ price এদিক-ওদিক ঘোরে, MA বারবার cross করে, প্রতিটি cross একটি ছোট লোকসান রেখে যায়।
 
 তুলনা: কাঠ কাটার করাত (saw) সামনে-পেছনে চলে। কাঠ না কেটেই ক্লান্ত হওয়া।
 
@@ -165,23 +165,23 @@ Indicator-Based Trading-এর **কোনো একক প্রতিষ্ঠ
 
 ### ধাপ ১: Range-এ প্রায় কিছুই বলে না
 
-দাম 2296–2344 range-এ ঘুরছে (ধূসর zone)। এই অংশে EMA 50 তখনো তৈরিই হয়নি (এর জন্য ৫০টি candle লাগে), আর EMA 20 দামের সাথে লেপ্টে আছে। কোনো পরিষ্কার trend সংকেত নেই। এখানে Indicator-Based পদ্ধতির সৎ উত্তর: "সংকেত নেই।"
+Price 2296–2344 range-এ ঘুরছে (ধূসর zone)। এই অংশে EMA 50 তখনো তৈরিই হয়নি (এর জন্য ৫০টি candle লাগে), আর EMA 20 price-এর সাথে লেপ্টে আছে। কোনো পরিষ্কার trend সংকেত নেই। এখানে Indicator-Based পদ্ধতির সৎ উত্তর: "সংকেত নেই।"
 
 ### ধাপ ২: Breakout-এর দশ bar পরে cross
 
-দাম range top ভেঙে 2346-এ close করে। কিন্তু **EMA 20, EMA 50-কে পেরোয় আরও দশটি candle পরে**, দাম তখন 2378-এ। অর্থাৎ breakout-এর entry-র তুলনায় প্রায় ৩২ ডলার পরে। Trend-এর নিশ্চয়তা পেলেন, কিন্তু অনেকটা পথ চলে যাওয়ার পর।
+Price range top ভেঙে 2346-এ close করে। কিন্তু **EMA 20, EMA 50-কে পেরোয় আরও দশটি candle পরে**, price তখন 2378-এ। অর্থাৎ breakout-এর entry-র তুলনায় প্রায় ৩২ ডলার পরে। Trend-এর নিশ্চয়তা পেলেন, কিন্তু অনেকটা পথ চলে যাওয়ার পর।
 
 ### ধাপ ৩: RSI overbought, তবু trend চলে
 
-Wave-এর উঁচুতে RSI প্রায় **76.8** (৭০-এর ওপরে)। কিন্তু দাম এরপরও 2454 থেকে আরও 2487-এ ওঠে। "Overbought = sell" নিয়মে এখানে sell করলে ভুল হতো।
+Wave-এর উঁচুতে RSI প্রায় **76.8** (৭০-এর ওপরে)। কিন্তু price এরপরও 2454 থেকে আরও 2487-এ ওঠে। "Overbought = sell" নিয়মে এখানে sell করলে ভুল হতো।
 
 ### ধাপ ৪: Bearish divergence
 
-শেষ high-এ দাম 2487, যা আগের 2454 থেকে উঁচু। কিন্তু RSI মাত্র প্রায় **71.6**, আগের 76.8 থেকে কম। দাম নতুন high করেছে, গতি করেনি: bearish divergence। এটিই এই chart-এ সবচেয়ে কাজের সংকেত।
+শেষ high-এ price 2487, যা আগের 2454 থেকে উঁচু। কিন্তু RSI মাত্র প্রায় **71.6**, আগের 76.8 থেকে কম। Price নতুন high করেছে, গতি করেনি: bearish divergence। এটিই এই chart-এ সবচেয়ে কাজের সংকেত।
 
 ### ধাপ ৫: নামার পরও EMA ওপরে
 
-দাম 2487 থেকে 2394-এ নেমেছে (প্রায় ৯৩ ডলার)। তবু EMA 20 (প্রায় 2425) এখনো EMA 50 (প্রায় 2417)-এর ওপরে। **Trend-এর indicator এখনো "bullish" বলছে**, যদিও দাম অনেকটা পড়ে গেছে। এই হলো lag।
+Price 2487 থেকে 2394-এ নেমেছে (প্রায় ৯৩ ডলার)। তবু EMA 20 (প্রায় 2425) এখনো EMA 50 (প্রায় 2417)-এর ওপরে। **Trend-এর indicator এখনো "bullish" বলছে**, যদিও price অনেকটা পড়ে গেছে। এই হলো lag।
 
 </Steps>
 
@@ -198,7 +198,7 @@ Indicator trade-এর শক্তি, নিয়ম **আগে থেকে
 | অংশ       | নিয়ম (সাধারণ রূপ)                                     | নিচের উদাহরণে (EURUSD H4) |
 | :-------- | :----------------------------------------------------- | :------------------------ |
 | Filter    | EMA 20 > EMA 50 এবং দুটিই ওপরমুখী (uptrend)            | দুটিই ওপরমুখী             |
-| Setup     | দাম নেমে EMA 20-তে আসে                                 | Pullback EMA 20 ছুঁয়েছে  |
+| Setup     | Price নেমে EMA 20-তে আসে                                 | Pullback EMA 20 ছুঁয়েছে  |
 | Entry     | Bullish candle EMA 20-এর ওপরে close করলে buy           | Bull candle-এ buy         |
 | Stop loss | Pullback low-এর নিচে                                   | 1.0943                    |
 | Target    | আগের high, বা stop-এর দূরত্বের নির্দিষ্ট গুণ (যেমন 2R) | 1.1057                    |
@@ -208,7 +208,7 @@ Indicator trade-এর শক্তি, নিয়ম **আগে থেকে
 <Chart
   id="ma-trend-pullback-01"
   height={420}
-  caption="EURUSD H4 (শিক্ষামূলক কাল্পনিক ডেটা) — EMA 20 EMA 50-এর ওপরে এবং ওপরমুখী। দাম EMA 20-তে নেমে bull candle-এ ওপরে close করেছে: buy, stop pullback low-এর নিচে 1.0943, target 1.1057।"
+  caption="EURUSD H4 (শিক্ষামূলক কাল্পনিক ডেটা) — EMA 20 EMA 50-এর ওপরে এবং ওপরমুখী। Price EMA 20-তে নেমে bull candle-এ ওপরে close করেছে: buy, stop pullback low-এর নিচে 1.0943, target 1.1057।"
 />
 
 <Callout type="warning">
@@ -231,7 +231,7 @@ Indicator trade-এর শক্তি, নিয়ম **আগে থেকে
 - **দেরিতে সংকেত (lag)।** Shared chart-এ EMA cross breakout-এর দশ bar পরে এসেছিল, আর নামার পরও cross করেনি।
 - **Range-এ whipsaw।** ছোট ক্ষতির সারি জমে বড় ক্ষতি হয়।
 - **Overfitting-এর ঝুঁকি।** Setting যত বেশি ঘোরাবেন, অতীতে তত ভালো দেখাবে, ভবিষ্যতে তত কম।
-- **একই তথ্য বহুবার গোনা।** RSI, MACD, Stochastic: তিনটিই একই দামের গতি মাপে। তিনটি একমত হলে মনে হয় তিনগুণ নিশ্চিত, আসলে একই সাক্ষী তিনবার ডাকা। দেখুন [Indicator overload](/bn/learn/07-technical-indicators/07-indicator-overload)।
+- **একই তথ্য বহুবার গোনা।** RSI, MACD, Stochastic: তিনটিই একই price-এর গতি মাপে। তিনটি একমত হলে মনে হয় তিনগুণ নিশ্চিত, আসলে একই সাক্ষী তিনবার ডাকা। দেখুন [Indicator overload](/bn/learn/07-technical-indicators/07-indicator-overload)।
 - **Volume indicator:** Spot Forex ও Gold-এ volume আসলে tick volume (প্রকৃত লেনদেন নয়)। এর ওপর তৈরি indicator-ও আনুমানিক।
 
 **প্রমাণের অবস্থা:** Technical trading rule নিয়ে গবেষণা মিশ্র। Park ও Irwin (2007)-এর পর্যালোচনা বলে, আধুনিক গবেষণার অনেকটাই technical rule-এ লাভ দেখিয়েছে, কিন্তু data snooping, লেনদেন খরচ আর পরে-বাছাই করা setting-এর সমস্যার কারণে সেই ফল নিয়ে সংশয় থেকে যায়। Setting বাছাই করার প্রক্রিয়াই overfitting তৈরি করে, এটি এই ক্ষেত্রের পরিচিত সমস্যা। **কোনো indicator নিশ্চিত লাভ দেয় না।**
@@ -241,7 +241,7 @@ Indicator trade-এর শক্তি, নিয়ম **আগে থেকে
 <Chart
   id="ma-chop-whipsaw-01"
   height={420}
-  caption="EURUSD H4 (শিক্ষামূলক কাল্পনিক ডেটা) — দাম sideways ঘোরে; EMA 9 বারবার EMA 21 কাটে। প্রতিটি cross একটি signal, কিন্তু লাভ আসার আগেই উল্টে যায়।"
+  caption="EURUSD H4 (শিক্ষামূলক কাল্পনিক ডেটা) — price sideways ঘোরে; EMA 9 বারবার EMA 21 কাটে। প্রতিটি cross একটি signal, কিন্তু লাভ আসার আগেই উল্টে যায়।"
 />
 
 এই chart শেখায়: indicator নিজে জানে না market trending না ranging। সেই সিদ্ধান্ত আপনাকে নিতে হবে, আর সেজন্যই শুধু indicator যথেষ্ট নয়।
@@ -253,7 +253,7 @@ Indicator trade-এর শক্তি, নিয়ম **আগে থেকে
 | স্পষ্ট নিয়ম ও backtest পছন্দ করেন           | প্রতিটি setup নিজে বিচার করে পড়তে চান            |
 | আবেগে সিদ্ধান্ত বদলে ফেলার প্রবণতা কমাতে চান | Entry যতটা সম্ভব আগে নিতে চান                     |
 | H4/D1-এ দিনে একবার chart দেখেন               | Range market-এ ছোট ক্ষতির সারি সহ্য করতে পারেন না |
-| পরে automation করতে চান                      | সব ঘটনার ব্যাখ্যা চান (কেন দাম নড়ল)              |
+| পরে automation করতে চান                      | সব ঘটনার ব্যাখ্যা চান (কেন price নড়ল)              |
 
 ## অন্য পদ্ধতির সাথে মেলানো
 
@@ -261,7 +261,7 @@ Indicator সবচেয়ে ভালো কাজ করে **সহায�
 
 - **Price Action + MA:** Price Action দিক ও level বলে; EMA 50 শুধু trend filter। দেখুন [Price Action](/bn/learn/16-trading-methodologies/01-price-action)।
 - **যেকোনো পদ্ধতি + ATR:** Stop-এর আকার মাপতে। ATR দিক বলে না, তাই কোনো পদ্ধতির সাথেই বিরোধ করে না।
-- **Volume Profile + VWAP:** দুটিই "ন্যায্য দাম" নিয়ে কথা বলে, তাই স্বাভাবিকভাবে মেলে। দেখুন [Volume ও VWAP](/bn/learn/07-technical-indicators/06-volume-vwap)।
+- **Volume Profile + VWAP:** দুটিই "ন্যায্য price" নিয়ে কথা বলে, তাই স্বাভাবিকভাবে মেলে। দেখুন [Volume ও VWAP](/bn/learn/07-technical-indicators/06-volume-vwap)।
 
 **যা মেশাবেন না:** একই ধরনের তিনটি indicator (দুটি oscillator + MACD)। এরা একই জিনিস মাপে, তাই নিশ্চিয়তা বাড়ে না, শুধু chart ভরে যায়।
 
@@ -316,7 +316,7 @@ XAUUSD H4-এর গত ছয় মাস ভাগ করুন: trending ন
 
 <KeyTakeaways>
 
-- Indicator দামকে সূত্রে সাজায়; নতুন তথ্য আনে না, ভবিষ্যৎও বলে না।
+- Indicator price-কে সূত্রে সাজায়; নতুন তথ্য আনে না, ভবিষ্যৎও বলে না।
 - তিন ধরন: trend (MA), momentum (RSI, MACD), volatility (ATR, Bollinger)।
 - সব indicator কিছুটা lagging; দ্রুত করলে noise বাড়ে, ধীর করলে দেরি।
 - Range-এ whipsaw, setting ঘোরালে overfitting: এই দুই ফাঁদ চিনে রাখুন।
@@ -339,7 +339,7 @@ XAUUSD H4-এর গত ছয় মাস ভাগ করুন: trending ন
 
 **২.** Trend: Moving average। Momentum: RSI বা MACD। Volatility: ATR বা Bollinger Bands।
 
-**৩.** না। শক্ত trend-এ RSI দীর্ঘদিন ৭০-এর ওপরে থাকতে পারে। বেশি কাজের সংকেত divergence (দাম নতুন high, RSI নয়)।
+**৩.** না। শক্ত trend-এ RSI দীর্ঘদিন ৭০-এর ওপরে থাকতে পারে। বেশি কাজের সংকেত divergence (price নতুন high, RSI নয়)।
 
 **৪.** Sideways market-এ indicator বারবার উল্টো সংকেত দেয়, প্রতিটি ছোট ক্ষতি রেখে যায়। Range বা choppy market-এ বেশি হয়।
 

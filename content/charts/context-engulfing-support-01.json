@@ -15,7 +15,7 @@
   "lessonSlugs": ["05-candle-context"],
   "caption": {
     "en": "Price tests support twice. The second test prints a bullish engulfing, and the next candle confirms.",
-    "bn": "দাম দুবার support ছোঁয়। দ্বিতীয়বারে bullish engulfing তৈরি হয়, পরের candle তা নিশ্চিত করে।"
+    "bn": "Price দুবার support ছোঁয়। দ্বিতীয়বারে bullish engulfing তৈরি হয়, পরের candle তা নিশ্চিত করে।"
   },
   "notes": {
     "en": "Illustrative synthetic data.",

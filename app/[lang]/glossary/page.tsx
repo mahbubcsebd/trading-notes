@@ -16,10 +16,10 @@ export async function generateMetadata({
     lang,
     path: "/glossary",
     title: isBn
-      ? "ট্রেডিং শব্দকোষ ও পরিভাষা"
+      ? "Trading শব্দকোষ ও পরিভাষা"
       : "Trading Glossary & Terminology",
     description: isBn
-      ? "ফরেক্স, গোল্ড, এসএমসি ও প্রাইস অ্যাকশনের গুরুত্বপূর্ণ ট্রেডিং পরিভাষার সহজ ও প্রফেশনাল বাংলা গাইড।"
+      ? "ফরেক্স, গোল্ড, এসএমসি ও price অ্যাকশনের গুরুত্বপূর্ণ trading পরিভাষার সহজ ও প্রফেশনাল বাংলা গাইড।"
       : "Comprehensive institutional and retail trading glossary with technical definitions, mechanics, and practical trading rules.",
   });
 }

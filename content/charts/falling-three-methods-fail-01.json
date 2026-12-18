@@ -22,11 +22,11 @@
   "lessonSlugs": [],
   "caption": {
     "en": "Illustrative synthetic USDJPY H1: after a long bearish candle, the three middle candles stay inside its range but swing with big wicks in both directions, each about half as wide as the first candle. The fifth candle closes just below the first one's close; the short fails as price snaps back.",
-    "bn": "শিক্ষামূলক কাল্পনিক USDJPY H1: একটি লম্বা bearish candle-এর পর মাঝের তিনটি candle তার range-এর ভেতরে থাকে, কিন্তু দুই দিকে বড় wick নিয়ে দোলে, প্রতিটি প্রথম candle-এর প্রায় অর্ধেক চওড়া। পঞ্চম candle প্রথমটার close-এর সামান্য নিচে close করে; দাম ফিরে এলে short ব্যর্থ।"
+    "bn": "শিক্ষামূলক কাল্পনিক USDJPY H1: একটি লম্বা bearish candle-এর পর মাঝের তিনটি candle তার range-এর ভেতরে থাকে, কিন্তু দুই দিকে বড় wick নিয়ে দোলে, প্রতিটি প্রথম candle-এর প্রায় অর্ধেক চওড়া। পঞ্চম candle প্রথমটার close-এর সামান্য নিচে close করে; price ফিরে এলে short ব্যর্থ।"
   },
   "notes": {
     "en": "Illustrative synthetic data, not a real market record.",
-    "bn": "শিক্ষামূলক কাল্পনিক ডেটা, বাস্তব মার্কেটের রেকর্ড নয়।"
+    "bn": "শিক্ষামূলক কাল্পনিক ডেটা, বাস্তব market-এর রেকর্ড নয়।"
   },
   "updatedAt": "2026-11-06T12:00:00Z",
   "annotations": [

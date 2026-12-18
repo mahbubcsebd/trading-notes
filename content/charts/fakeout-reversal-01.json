@@ -88,7 +88,7 @@
   ],
   "explanation": {
     "en": "Failure level is the 1.0900 top: price accepted above it for one candle only. Stop sits above the fake high 1.0932, risk 44 pips for 80 pips of target (about 1.8R). Trapped buyers add selling pressure on the way down.",
-    "bn": "Failure level হলো 1.0900 top: দাম মাত্র একটি candle-এর জন্য ওপরে টিকেছিল। Stop fake high 1.0932-এর ওপরে, ঝুঁকি 44 pip, target 80 pip দূরে (প্রায় 1.8R)। আটকে পড়া ক্রেতাদের বিক্রি নিচে নামার সময় চাপ বাড়ায়।"
+    "bn": "Failure level হলো 1.0900 top: price মাত্র একটি candle-এর জন্য ওপরে টিকেছিল। Stop fake high 1.0932-এর ওপরে, ঝুঁকি 44 pip, target 80 pip দূরে (প্রায় 1.8R)। আটকে পড়া ক্রেতাদের বিক্রি নিচে নামার সময় চাপ বাড়ায়।"
   },
   "keyTakeaways": [
     {

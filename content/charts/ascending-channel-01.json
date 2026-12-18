@@ -2,7 +2,7 @@
   "id": "ascending-channel-01",
   "title": {
     "en": "Ascending Channel — Buy Low Edge, Take Profit at Top",
-    "bn": "অ্যাসেন্ডিং চ্যানেল — নিচের সীমায় বাই, উপরে প্রফিট"
+    "bn": "অ্যাসেন্ডিং চ্যানেল — নিচের সীমায় বাই, উপরে profit"
   },
   "symbol": "EURUSD",
   "timeframe": "H1",
@@ -19,7 +19,7 @@
   ],
   "caption": {
     "en": "Parallel lines: support trendline below, parallel resistance above.",
-    "bn": "দুটি সমান্তরাল লাইন: নিচে সাপোর্ট ট্রেন্ডলাইন, উপরে সমান্তরাল রেজিস্ট্যান্স।"
+    "bn": "দুটি সমান্তরাল লাইন: নিচে support trendline, উপরে সমান্তরাল resistance।"
   },
   "notes": {
     "en": "Illustrative synthetic data.",
@@ -233,16 +233,16 @@
   ],
   "explanation": {
     "en": "Draw the trendline first, then copy it parallel to the opposite swing highs. Price rotates between the two edges. Buy near the lower edge with a stop below it; take profit near the upper edge. A close outside either edge warns the channel is ending.",
-    "bn": "আগে ট্রেন্ডলাইন আঁকুন, তারপর সেটি সমান্তরালভাবে বিপরীত সুইং হাইতে কপি করুন। প্রাইস দুই সীমার মধ্যে ঘোরে। নিচের সীমায় বাই, স্টপ তার নিচে; উপরের সীমায় প্রফিট। যেকোনো সীমার বাইরে ক্লোজ মানে চ্যানেল শেষ হতে পারে।"
+    "bn": "আগে trendline আঁকুন, তারপর সেটি সমান্তরালভাবে বিপরীত swing হাইতে কপি করুন। Price দুই সীমার মধ্যে ঘোরে। নিচের সীমায় বাই, stop তার নিচে; উপরের সীমায় profit। যেকোনো সীমার বাইরে close মানে চ্যানেল শেষ হতে পারে।"
   },
   "keyTakeaways": [
     {
       "en": "Channel = trendline + parallel copy",
-      "bn": "চ্যানেল = ট্রেন্ডলাইন + সমান্তরাল কপি"
+      "bn": "চ্যানেল = trendline + সমান্তরাল কপি"
     },
     {
       "en": "Close outside an edge = warning",
-      "bn": "সীমার বাইরে ক্লোজ = সতর্কতা"
+      "bn": "সীমার বাইরে close = সতর্কতা"
     }
   ]
 }

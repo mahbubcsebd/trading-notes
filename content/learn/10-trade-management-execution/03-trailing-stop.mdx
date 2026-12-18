@@ -30,20 +30,20 @@ Trade ভালো চলছে, লাভ বাড়ছে। এখন দ�
 
 - **লাভ রক্ষা ও চাল চালানো একসঙ্গে।** Stop ওপরে ওঠে, trade চলতে থাকে।
 - **আগে লেখা নিয়ম আবেগ কমায়।** "এবার বের হই" ভাবনা নিয়মে বদলে যায়।
-- **ভুল trail দাম খরচ করে।** খুব কাছে হলে চাল ছাড়েন, খুব দূরে হলে লাভ ফেরত দেন।
+- **ভুল trail price খরচ করে।** খুব কাছে হলে চাল ছাড়েন, খুব দূরে হলে লাভ ফেরত দেন।
 
 পূর্বশর্ত: [Take Profit ও Partial Close](/bn/learn/10-trade-management-execution/02-take-profit-partial-close) এবং [ATR](/bn/learn/07-technical-indicators/04-atr-stop-size)।
 
 ## Trailing Stop কী
 
-**Trailing stop হলো এমন stop, যা দাম লাভের দিকে গেলে সঙ্গে সঙ্গে সরে, কিন্তু উল্টো দিকে কখনো সরে না।**
+**Trailing stop হলো এমন stop, যা price লাভের দিকে গেলে সঙ্গে সঙ্গে সরে, কিন্তু উল্টো দিকে কখনো সরে না।**
 
 ভাবুন সিঁড়ি ওঠা। প্রতি ধাপে পা রাখার আগের ধাপ আপনার নিরাপদ জায়গা। পিছলে গেলে আগের ধাপে থামেন, একেবারে নিচে নয়।
 
 | পদ্ধতি          | কীভাবে সরে                        | সুবিধা                  |
 | :-------------- | :-------------------------------- | :---------------------- |
 | Structure trail | প্রতিটি নতুন higher low-এর নিচে   | চালের গঠন মেনে চলে      |
-| ATR trail       | সর্বোচ্চ দামের নিচে ATR-এর গুণিতক | বাজারের গতির সঙ্গে মেলে |
+| ATR trail       | সর্বোচ্চ price-এর নিচে ATR-এর গুণিতক | Market-এর গতির সঙ্গে মেলে |
 | Moving average  | MA-এর নিচে close হলে              | সহজ, trend-ভিত্তিক      |
 
 ## Chart-এ কেমন দেখায়
@@ -66,7 +66,7 @@ Trade ভালো চলছে, লাভ বাড়ছে। এখন দ�
 
 ### ধাপ ২: নতুন higher low-এর অপেক্ষা
 
-দাম ওপরে গিয়ে pullback করে নতুন [higher low](/bn/learn/03-market-structure/02-trend-range-hhhl) তৈরি করুক।
+Price ওপরে গিয়ে pullback করে নতুন [higher low](/bn/learn/03-market-structure/02-trend-range-hhhl) তৈরি করুক।
 
 ### ধাপ ৩: Stop সরান
 
@@ -74,7 +74,7 @@ Trade ভালো চলছে, লাভ বাড়ছে। এখন দ�
 
 ### ধাপ ৪: কখনো পিছনে নয়
 
-Stop শুধু লাভের দিকে সরে। দাম নামলেও stop নামবে না।
+Stop শুধু লাভের দিকে সরে। Price নামলেও stop নামবে না।
 
 ### ধাপ ৫: Stop লাগলে বের হন
 
@@ -85,7 +85,7 @@ Stop শুধু লাভের দিকে সরে। দাম নাম�
 ## উদাহরণ ১: যখন কাজ করে (কাল্পনিক)
 
 - **আগে থেকে ঠিক:** ঝুঁকি 1%, শুরুর stop 30 pip।
-- **ফল:** দুটি higher low-এর নিচে stop উঠেছে। দাম উঁচুতে গিয়ে নেমে stop ছুঁয়েছে, প্রায় 64 pip (2R-এর বেশি) লাভ।
+- **ফল:** দুটি higher low-এর নিচে stop উঠেছে। Price উঁচুতে গিয়ে নেমে stop ছুঁয়েছে, প্রায় 64 pip (2R-এর বেশি) লাভ।
 - **শিক্ষা:** Structure trail স্বাভাবিক pullback সহ্য করেছে, আসল ভাঙনে বের করেছে।
 
 (কাল্পনিক শিক্ষামূলক উদাহরণ। এটি real trade নয়।)
@@ -95,7 +95,7 @@ Stop শুধু লাভের দিকে সরে। দাম নাম�
 <Chart
   id="trail-tight-fail-01"
   height={440}
-  caption="EURUSD H1 (শিক্ষামূলক, কাল্পনিক উদাহরণ) — একই trade ও একই candle, কিন্তু stop সর্বোচ্চ দামের মাত্র 12 pip নিচে trail করে। স্বাভাবিক pullback-এ প্রায় 44 pip লাভে বের হয়, তারপর trend আরও উঠে।"
+  caption="EURUSD H1 (শিক্ষামূলক, কাল্পনিক উদাহরণ) — একই trade ও একই candle, কিন্তু stop সর্বোচ্চ price-এর মাত্র 12 pip নিচে trail করে। স্বাভাবিক pullback-এ প্রায় 44 pip লাভে বের হয়, তারপর trend আরও উঠে।"
 />
 
 - **কী দেখা যাচ্ছিল:** একই চাল, একই entry।
@@ -128,8 +128,8 @@ Stop শুধু লাভের দিকে সরে। দাম নাম�
 
 ## কখন এটা কাজ করে না
 
-- **Range বাজারে:** trend নেই, trail বারবার কাটে।
-- **দ্রুত চালে gap হলে:** stop-এর দামে fill না-ও হতে পারে ([Slippage](/bn/learn/10-trade-management-execution/04-slippage-requote-spread-widening))।
+- **Range market-এ:** trend নেই, trail বারবার কাটে।
+- **দ্রুত চালে gap হলে:** stop-এর price-এ fill না-ও হতে পারে ([Slippage](/bn/learn/10-trade-management-execution/04-slippage-requote-spread-widening))।
 - **খুব সংক্ষিপ্ত trail হলে:** শুধু noise-এ বের হন।
 - **Trend শেষ হলে:** লাভ ফেরত যায়, তাই target-ও রাখুন।
 
@@ -153,7 +153,7 @@ Stop শুধু লাভের দিকে সরে। দাম নাম�
 1. Trailing stop কোন দিকে সরে?
 2. খুব কাছের trail-এর ক্ষতি কী?
 3. Structure trail-এ stop কোথায় যায়?
-4. Range বাজারে trailing কেন ভালো কাজ করে না?
+4. Range market-এ trailing কেন ভালো কাজ করে না?
 
 <details>
 <summary>উত্তর দেখুন</summary>
@@ -164,7 +164,7 @@ Stop শুধু লাভের দিকে সরে। দাম নাম�
 
 **৩.** নতুন higher low-এর সামান্য নিচে।
 
-**৪.** Trend নেই, দাম উঠানামা করে বারবার trail কেটে দেয়।
+**৪.** Trend নেই, price উঠানামা করে বারবার trail কেটে দেয়।
 
 </details>
 

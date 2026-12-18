@@ -16,7 +16,7 @@ updated: 2026-11-05
 
 # Order Types: Market, Limit, Stop ও সুরক্ষা-order
 
-রেস্টুরেন্টে আপনি বলতে পারেন "যা আছে এখনই দিন" (market), বা "দাম এত হলে দেবেন" (limit)। Trading-এ order-এর ধরনও তাই ঠিক করে আপনি কখন, কোন দামে ঢুকবেন। ভুল ধরন বাছলে দিক ঠিক থাকলেও লাভ হারাবেন।
+রেস্টুরেন্টে আপনি বলতে পারেন "যা আছে এখনই দিন" (market), বা "Price এত হলে দেবেন" (limit)। Trading-এ order-এর ধরনও তাই ঠিক করে আপনি কখন, কোন price-এ ঢুকবেন। ভুল ধরন বাছলে দিক ঠিক থাকলেও লাভ হারাবেন।
 
 ## এই লেখা পড়ে আপনি যা পারবেন
 
@@ -27,7 +27,7 @@ updated: 2026-11-05
 
 ## কেন এটি জরুরি
 
-- **Entry-র দাম ফল বদলায়।** [Slippage](/bn/learn/10-trade-management-execution/04-slippage-requote-spread-widening) ও R:R সবই এর ওপর।
+- **Entry-র price ফল বদলায়।** [Slippage](/bn/learn/10-trade-management-execution/04-slippage-requote-spread-widening) ও R:R সবই এর ওপর।
 - **Stop ছাড়া trade বিপজ্জনক।** [Stop](/bn/learn/10-trade-management-execution/01-stop-loss-placement) ভুল জায়গা মানেই ঝুঁকির হিসাব বিগড়ে যাওয়া।
 - **Platform-এ ভুল বোতাম** আসল ক্ষতি ডেকে আনে।
 
@@ -37,32 +37,32 @@ updated: 2026-11-05
 
 **Order হলো broker-কে দেওয়া নির্দেশ: কী কিনবেন বা বেচবেন, কত, কোন শর্তে।**
 
-| Order      | কখন কার্যকর                      | দামের সাপেক্ষে অবস্থান |
+| Order      | কখন কার্যকর                      | Price-এর সাপেক্ষে অবস্থান |
 | :--------- | :------------------------------- | :--------------------- |
-| Market     | এখনই, বর্তমান দামে               | —                      |
-| Buy limit  | দাম নেমে নির্দিষ্ট স্তরে পৌঁছালে | বর্তমান দামের **নিচে** |
-| Sell limit | দাম উঠে নির্দিষ্ট স্তরে পৌঁছালে  | বর্তমান দামের **ওপরে** |
-| Buy stop   | দাম উঠে নির্দিষ্ট স্তর ছাড়ালে   | বর্তমান দামের **ওপরে** |
-| Sell stop  | দাম নেমে নির্দিষ্ট স্তর ছাড়ালে  | বর্তমান দামের **নিচে** |
-| Stop-limit | স্টপ ছুঁলে limit order সক্রিয়   | platform-ভেদে ভিন্ন    |
+| Market     | এখনই, বর্তমান price-এ               | —                      |
+| Buy limit  | Price নেমে নির্দিষ্ট স্তরে পৌঁছালে | বর্তমান price-এর **নিচে** |
+| Sell limit | Price উঠে নির্দিষ্ট স্তরে পৌঁছালে  | বর্তমান price-এর **ওপরে** |
+| Buy stop   | Price উঠে নির্দিষ্ট স্তর ছাড়ালে   | বর্তমান price-এর **ওপরে** |
+| Sell stop  | Price নেমে নির্দিষ্ট স্তর ছাড়ালে  | বর্তমান price-এর **নিচে** |
+| Stop-limit | Stop ছুঁলে limit order সক্রিয়   | platform-ভেদে ভিন্ন    |
 
-**সংক্ষেপে:** Limit = ভালো দামে কেনা/বেচা (দামের বিপরীতে অপেক্ষা)। Stop = দাম একটি স্তর ছুঁলে গতির সঙ্গে ঢোকা।
+**সংক্ষেপে:** Limit = ভালো price-এ কেনা/বেচা (price-এর বিপরীতে অপেক্ষা)। Stop = price একটি স্তর ছুঁলে গতির সঙ্গে ঢোকা।
 
 **সুরক্ষা-order:**
 
 - **Stop loss (SL):** ক্ষতি সীমিত করতে অবস্থান বন্ধ হওয়ার স্তর।
 - **Take profit (TP):** লাভ ধরে রাখার স্তর।
-- **Trailing stop:** দাম অনুকূলে গেলে stop আপনাআপনি সরে ([Trailing Stop](/bn/learn/10-trade-management-execution/03-trailing-stop))।
+- **Trailing stop:** Price অনুকূলে গেলে stop আপনাআপনি সরে ([Trailing Stop](/bn/learn/10-trade-management-execution/03-trailing-stop))।
 
 ## Chart-এ কেমন দেখায়
 
 <Chart
   id="order-buy-limit-win-01"
   height={440}
-  caption="EURUSD H1 (শিক্ষামূলক, কাল্পনিক উদাহরণ) — দাম 1.0950-এ, trader সেখানে কিনতে চান না। 1.0900-এ buy limit অপেক্ষা করে; দাম নেমে এসে fill হয়, trade target 1.0950 ছোঁয়।"
+  caption="EURUSD H1 (শিক্ষামূলক, কাল্পনিক উদাহরণ) — price 1.0950-এ, trader সেখানে কিনতে চান না। 1.0900-এ buy limit অপেক্ষা করে; price নেমে এসে fill হয়, trade target 1.0950 ছোঁয়।"
 />
 
-Limit order নিজেই ভালো দামে ঢোকায়। কিন্তু দাম সেই স্তরে না এলে fill হয় না।
+Limit order নিজেই ভালো price-এ ঢোকায়। কিন্তু price সেই স্তরে না এলে fill হয় না।
 
 ## ধাপে ধাপে: order বাছা
 
@@ -72,7 +72,7 @@ Limit order নিজেই ভালো দামে ঢোকায়। ক�
 
 Pullback-এ ঢোকা (limit) নাকি breakout-এ ঢোকা (stop)?
 
-### ধাপ ২: দামের সাপেক্ষে অবস্থান দেখুন
+### ধাপ ২: price-এর সাপেক্ষে অবস্থান দেখুন
 
 Buy limit নিচে, buy stop ওপরে। ভুল দিকে বসালে platform আপত্তি করে বা ভিন্ন আচরণ করে।
 
@@ -92,10 +92,10 @@ Order fill হওয়ার পরের নিয়ম আগে লেখ�
 
 ## উদাহরণ ১: যখন কাজ করে (কাল্পনিক)
 
-- **Setup:** Uptrend-এ pullback; দাম 1.0950, trader 1.0900-এর support-এ কিনতে চান।
+- **Setup:** Uptrend-এ pullback; price 1.0950, trader 1.0900-এর support-এ কিনতে চান।
 - **কাজ:** Buy limit 1.0900, stop 1.0875, target 1.0950।
-- **ফল:** দাম নেমে 1.0900-এ fill, তারপর ওঠে target ছুঁয়েছে। +2R।
-- **শিক্ষা:** Limit ভালো দামে ঢোকায় ও stop ছোট রাখে।
+- **ফল:** Price নেমে 1.0900-এ fill, তারপর ওঠে target ছুঁয়েছে। +2R।
+- **শিক্ষা:** Limit ভালো price-এ ঢোকায় ও stop ছোট রাখে।
 
 (কাল্পনিক শিক্ষামূলক উদাহরণ। এটি real trade নয়।)
 
@@ -104,10 +104,10 @@ Order fill হওয়ার পরের নিয়ম আগে লেখ�
 <Chart
   id="order-buy-stop-fail-01"
   height={440}
-  caption="EURUSD H1 (শিক্ষামূলক, কাল্পনিক উদাহরণ) — 1.0960-এ buy stop range high ভাঙলে চালু হয়। ভাঙন ক্ষণস্থায়ী, দাম range-এর ভেতরে ফিরে 1.0930-এর stop ছুঁয়েছে।"
+  caption="EURUSD H1 (শিক্ষামূলক, কাল্পনিক উদাহরণ) — 1.0960-এ buy stop range high ভাঙলে চালু হয়। ভাঙন ক্ষণস্থায়ী, price range-এর ভেতরে ফিরে 1.0930-এর stop ছুঁয়েছে।"
 />
 
-- **কী ঘটল:** Range-এর ওপরে buy stop; দাম সংক্ষিপ্ত ভেঙে ফিরে এল।
+- **কী ঘটল:** Range-এর ওপরে buy stop; price সংক্ষিপ্ত ভেঙে ফিরে এল।
 - **ফল:** Fill হয়ে stop লেগেছে, -1R।
 - **কেন ব্যর্থ:** Stop order breakout হলে আপনাকে ঢোকায়, ভুয়া breakout-এও। কোনো ফিল্টার ছিল না।
 - **শিক্ষা:** Breakout order-এর সঙ্গে নিশ্চিতকরণের নিয়ম (যেমন close ও retest) রাখুন। ([Fake Breakout](/bn/learn/06-trend-chart-patterns/04-fake-breakout))
@@ -128,17 +128,17 @@ Order fill হওয়ার পরের নিয়ম আগে লেখ�
 
 <Callout type="tip">
   খবরের আগে সব pending order cancel করার অভ্যাস করুন। খবরের লাফে order
-  অপ্রত্যাশিত দামে fill হতে পারে।
+  অপ্রত্যাশিত price-এ fill হতে পারে।
 </Callout>
 
 <Callout type="note">
-  Limit order-এ দাম আপনার স্তরে ঠিক পৌঁছে ফিরে গেলেও fill না-ও হতে পারে (queue ও
+  Limit order-এ price আপনার স্তরে ঠিক পৌঁছে ফিরে গেলেও fill না-ও হতে পারে (queue ও
   spread-এর কারণে)। Fill-এর নিশ্চয়তা নেই।
 </Callout>
 
 ## কখন এটা কাজ করে না
 
-- **অতি-দ্রুত বাজারে:** Stop order আপনার স্তর থেকে দূরে fill হতে পারে (slippage)।
+- **অতি-দ্রুত market-এ:** Stop order আপনার স্তর থেকে দূরে fill হতে পারে (slippage)।
 - **Platform-ভেদে ভিন্ন সংজ্ঞা:** Stop-limit ও অন্যান্য ধরন platform অনুযায়ী আলাদা; নিজের platform-এর সহায়তা পড়ুন।
 - **সব broker সব order দেয় না:** বিশেষত OCO ও কিছু শর্তসাপেক্ষ order।
 
@@ -146,8 +146,8 @@ Order fill হওয়ার পরের নিয়ম আগে লেখ�
 
 <KeyTakeaways>
 
-- Market = এখনই; limit = ভালো দামে অপেক্ষা; stop = স্তর ছুঁলে ঢোকা।
-- Buy limit দামের নিচে, buy stop ওপরে।
+- Market = এখনই; limit = ভালো price-এ অপেক্ষা; stop = স্তর ছুঁলে ঢোকা।
+- Buy limit price-এর নিচে, buy stop ওপরে।
 - Stop loss ও take profit order-এর সঙ্গেই।
 - Limit-এ fill নিশ্চিত নয়; stop-এ ভুয়া breakout সম্ভব।
 
@@ -155,11 +155,11 @@ Order fill হওয়ার পরের নিয়ম আগে লেখ�
 
 ## অনুশীলন
 
-Demo-তে একটি buy limit ও একটি buy stop বসান (দামের নিচে ও ওপরে), উভয়ে ছোট lot ও stop সহ। কোনটি আগে fill হলো এবং কেন, লিখুন।
+Demo-তে একটি buy limit ও একটি buy stop বসান (price-এর নিচে ও ওপরে), উভয়ে ছোট lot ও stop সহ। কোনটি আগে fill হলো এবং কেন, লিখুন।
 
 ## কুইজ
 
-1. Buy limit দামের নিচে না ওপরে?
+1. Buy limit price-এর নিচে না ওপরে?
 2. Stop order কেন ভুয়া breakout-এ ঢোকাতে পারে?
 3. Limit order-এর দুর্বলতা কী?
 4. খবরের আগে pending order নিয়ে কী করবেন?
@@ -169,9 +169,9 @@ Demo-তে একটি buy limit ও একটি buy stop বসান (দ�
 
 **১.** নিচে।
 
-**২.** কারণ এটি দাম স্তর ছুঁলেই ট্রিগার হয়, ভাঙন টিকবে কি না দেখে না।
+**২.** কারণ এটি price স্তর ছুঁলেই ট্রিগার হয়, ভাঙন টিকবে কি না দেখে না।
 
-**৩.** দাম না এলে fill হয় না।
+**৩.** Price না এলে fill হয় না।
 
 **৪.** Cancel করবেন।
 

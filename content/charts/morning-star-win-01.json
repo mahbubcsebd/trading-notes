@@ -21,11 +21,11 @@
   "lessonSlugs": [],
   "caption": {
     "en": "Illustrative synthetic GBPUSD H1: a long bearish candle into support, a doji that dips below it, then a long bullish candle closing about 72% into the first candle's body. Long at the third close, stop under the star; price reaches 2R.",
-    "bn": "শিক্ষামূলক কাল্পনিক GBPUSD H1: support পর্যন্ত লম্বা bearish candle, তার নিচে উঁকি দেওয়া একটি doji, তারপর প্রথম candle-এর body-র প্রায় 72% পর্যন্ত ওঠা লম্বা bullish candle। তৃতীয় close-এ long, stop star-এর নিচে; দাম 2R পর্যন্ত যায়।"
+    "bn": "শিক্ষামূলক কাল্পনিক GBPUSD H1: support পর্যন্ত লম্বা bearish candle, তার নিচে উঁকি দেওয়া একটি doji, তারপর প্রথম candle-এর body-র প্রায় 72% পর্যন্ত ওঠা লম্বা bullish candle। তৃতীয় close-এ long, stop star-এর নিচে; price 2R পর্যন্ত যায়।"
   },
   "notes": {
     "en": "Illustrative synthetic data, not a real market record.",
-    "bn": "শিক্ষামূলক কাল্পনিক ডেটা, বাস্তব মার্কেটের রেকর্ড নয়।"
+    "bn": "শিক্ষামূলক কাল্পনিক ডেটা, বাস্তব market-এর রেকর্ড নয়।"
   },
   "updatedAt": "2026-11-06T12:00:00Z",
   "annotations": [

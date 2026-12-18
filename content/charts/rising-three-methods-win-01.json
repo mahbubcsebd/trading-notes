@@ -21,11 +21,11 @@
   "lessonSlugs": [],
   "caption": {
     "en": "Illustrative synthetic GBPUSD D1: in an uptrend, a long bullish day is followed by three small bearish days that stay in the upper half of its range, then a long bullish day closing above the first one's close. Long at that close, stop under the pullback; price reaches 2R.",
-    "bn": "শিক্ষামূলক কাল্পনিক GBPUSD D1: uptrend-এ একটি লম্বা bullish দিন, তারপর তিনটি ছোট bearish দিন তার range-এর উপরের অর্ধেকে থাকে, তারপর একটি লম্বা bullish দিন প্রথমটার close-এর উপরে close করে। সেই close-এ long, stop pullback-এর নিচে; দাম 2R পর্যন্ত যায়।"
+    "bn": "শিক্ষামূলক কাল্পনিক GBPUSD D1: uptrend-এ একটি লম্বা bullish দিন, তারপর তিনটি ছোট bearish দিন তার range-এর উপরের অর্ধেকে থাকে, তারপর একটি লম্বা bullish দিন প্রথমটার close-এর উপরে close করে। সেই close-এ long, stop pullback-এর নিচে; price 2R পর্যন্ত যায়।"
   },
   "notes": {
     "en": "Illustrative synthetic data, not a real market record.",
-    "bn": "শিক্ষামূলক কাল্পনিক ডেটা, বাস্তব মার্কেটের রেকর্ড নয়।"
+    "bn": "শিক্ষামূলক কাল্পনিক ডেটা, বাস্তব market-এর রেকর্ড নয়।"
   },
   "updatedAt": "2026-11-06T12:00:00Z",
   "annotations": [

@@ -2,14 +2,14 @@
   "id": "inverted-hammer-01",
   "title": {
     "en": "Inverted Hammer at Support Floor",
-    "bn": "সাপোর্ট ফ্লোরে ইনভার্টেড হ্যামার — বুলিশ প্রেশার টেস্ট"
+    "bn": "Support ফ্লোরে ইনভার্টেড হ্যামার — bullish প্রেশার টেস্ট"
   },
   "symbol": "EURUSD",
   "timeframe": "H4",
   "bias": "bullish",
   "caption": {
     "en": "EURUSD tests 1.0750 support floor, forming an Inverted Hammer before reversing 140 pips higher.",
-    "bn": "EURUSD ১.০৭৫০ সাপোর্টে ইনভার্টেড হ্যামার তৈরি করে বায়ারদের উপস্থিতি পরীক্ষা করে এবং ১৪০ পিপস ওপরে ওঠে।"
+    "bn": "EURUSD ১.০৭৫০ support-এ ইনভার্টেড হ্যামার তৈরি করে বায়ারদের উপস্থিতি পরীক্ষা করে এবং ১৪০ pips ওপরে ওঠে।"
   },
   "candles": [
     {
@@ -94,20 +94,20 @@
   ],
   "notes": {
     "en": "Long upper shadow shows buyers tested higher prices. Even though price retraced, buyers successfully prevented new lows.",
-    "bn": "লম্বা ওপরের উইক প্রমাণ করে বায়াররা ওপরের প্রাইস টেস্ট করেছে এবং সেলারদের নতুন লো তৈরিতে বাঁধা দিয়েছে।"
+    "bn": "লম্বা ওপরের wick প্রমাণ করে বায়াররা ওপরের price টেস্ট করেছে এবং seller-দের নতুন লো তৈরিতে বাঁধা দিয়েছে।"
   },
   "explanation": {
     "en": "The Inverted Hammer occurs at the bottom of a downtrend. It features a small lower body and a long upper shadow. This reveals that buyers made a decisive, aggressive attempt to push prices higher. Although sellers pushed price back down before the close, the inability of sellers to push price to new lows demonstrates that the selling pressure has dried up.",
-    "bn": "ডাউনট্রেন্ডের নিচে ইনভার্টেড হ্যামার তৈরি হয় যার ওপরের উইক লম্বা এবং বডি নিচে ছোট থাকে। এর মানে হলো সেশনের মাঝে বায়াররা এক দফায় অনেক ওপরে দাম নিয়ে গিয়েছিল। সেলাররা শেষ মুহূর্তে কিছুটা নামালেও নতুন লো বানাতে পারেনি। পরের ক্যান্ডেল গ্রিন হলে ট্রেন্ড আপ হয়ে যায়।"
+    "bn": "Downtrend-এর নিচে ইনভার্টেড হ্যামার তৈরি হয় যার ওপরের wick লম্বা এবং body নিচে ছোট থাকে। এর মানে হলো session-এর মাঝে বায়াররা এক দফায় অনেক ওপরে price নিয়ে গিয়েছিল। Seller-রা শেষ মুহূর্তে কিছুটা নামালেও নতুন লো বানাতে পারেনি। পরের candle গ্রিন হলে trend আপ হয়ে যায়।"
   },
   "keyTakeaways": [
     {
       "en": "Upper shadow must be at least twice the real body height with minimal lower wick.",
-      "bn": "ওপরের উইকটি অবশ্যই রিয়েল বডির চেয়ে অন্তত দ্বিগুণ লম্বা হতে হবে এবং নিচের উইক অতি ক্ষুদ্র হবে।"
+      "bn": "ওপরের wick-টি অবশ্যই রিয়েল body-র চেয়ে অন্তত দ্বিগুণ লম্বা হতে হবে এবং নিচের wick অতি ক্ষুদ্র হবে।"
     },
     {
       "en": "Requires a bullish candle close above the pattern high for validated entry trigger.",
-      "bn": "প্যাটার্নের হাইয়ের উপরে পরবর্তী ক্যান্ডেল গ্রিন হয়ে ক্লোজ দিলে তবেই নিশ্চিত বাই এন্ট্রি পাওয়া যায়।"
+      "bn": "Pattern-এর হাইয়ের উপরে পরবর্তী candle গ্রিন হয়ে close দিলে তবেই নিশ্চিত বাই entry পাওয়া যায়।"
     }
   ],
   "entry": 1.077,

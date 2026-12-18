@@ -2,7 +2,7 @@
   "id": "cb-priced-in-01",
   "title": {
     "en": "Priced In: The Spike Reverses",
-    "bn": "আগেই দামে ধরা: spike উল্টে যায়"
+    "bn": "আগেই price-এ ধরা: spike উল্টে যায়"
   },
   "symbol": "EURUSD",
   "timeframe": "H1",
@@ -21,7 +21,7 @@
   ],
   "caption": {
     "en": "Synthetic EURUSD H1. USD strength was already priced in during the fall. The decision matches expectation, a short spike up fades and the drop resumes.",
-    "bn": "কাল্পনিক EURUSD H1। USD-র শক্তি আগের পতনেই দামে ধরা ছিল। সিদ্ধান্ত প্রত্যাশামতো হওয়ায় ছোট spike মিলিয়ে গিয়ে পতন চলতে থাকে।"
+    "bn": "কাল্পনিক EURUSD H1। USD-র শক্তি আগের পতনেই price-এ ধরা ছিল। সিদ্ধান্ত প্রত্যাশামতো হওয়ায় ছোট spike মিলিয়ে গিয়ে পতন চলতে থাকে।"
   },
   "notes": {
     "en": "Illustrative synthetic data.",
@@ -29,7 +29,7 @@
   },
   "explanation": {
     "en": "When news matches expectation, price often has nothing new to price in.",
-    "bn": "খবর প্রত্যাশার সমান হলে দামে নতুন কিছু যোগ হয় না।"
+    "bn": "খবর প্রত্যাশার সমান হলে price-এ নতুন কিছু যোগ হয় না।"
   },
   "keyTakeaways": [
     {

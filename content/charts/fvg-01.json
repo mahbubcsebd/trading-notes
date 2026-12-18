@@ -2,7 +2,7 @@
   "id": "fvg-01",
   "title": {
     "en": "Fair Value Gap (FVG) — Inefficiency Fill & Continuation",
-    "bn": "ফেয়ার ভ্যালু গ্যাপ (FVG) — প্রাইস ইমব্যালান্স ফিল ও রি-লঞ্চ"
+    "bn": "Fair value gap (FVG) — price ইমব্যালান্স ফিল ও রি-লঞ্চ"
   },
   "symbol": "EURUSD",
   "timeframe": "M15",
@@ -22,11 +22,11 @@
   ],
   "caption": {
     "en": "3-candle FVG formed on strong impulse; price returns to mitigate Consequent Encroachment (50%).",
-    "bn": "৩ ক্যান্ডেলের তীব্র গতিতে তৈরি FVG; প্রাইস ৫০% কনসিকোয়েন্ট এনক্রোচমেন্ট ফিল করে পুনরায় ছুটতে থাকে।"
+    "bn": "৩ candle-এর তীব্র গতিতে তৈরি FVG; price ৫০% কনসিকোয়েন্ট এনক্রোচমেন্ট ফিল করে পুনরায় ছুটতে থাকে।"
   },
   "notes": {
     "en": "The gap between Candle 1 high and Candle 3 low forms an unfilled liquidity void. Price retraced precisely to the 50% midpoint before continuing.",
-    "bn": "১ম ক্যান্ডেলের হাই এবং ৩য় ক্যান্ডেলের লো-এর মধ্যকার ফাঁকা স্থানটিই FVG। প্রাইস ৫০% ফিল করে নতুন মুভ শুরু করেছে।"
+    "bn": "১ম candle-এর হাই এবং ৩য় candle-এর লো-এর মধ্যকার ফাঁকা স্থানটিই FVG। Price ৫০% ফিল করে নতুন মুভ শুরু করেছে।"
   },
   "updatedAt": "2026-10-09T10:00:00Z",
   "candles": [
@@ -153,7 +153,7 @@
   ],
   "explanation": {
     "en": "A Fair Value Gap occurs when aggressive institutional displacement creates a 3-candle imbalance where Candle 1 high does not overlap Candle 3 low. The market algorithm seeks delivery efficiency and pulls price back into this void. When price taps the Consequent Encroachment (50% of the FVG), smart money adds to their positions, driving price toward external liquidity.",
-    "bn": "ফেয়ার ভ্যালু গ্যাপ তৈরি হয় যখন অতিরিক্ত প্রাতিষ্ঠানিক মোমেন্টামের কারণে ১ম ক্যান্ডেলের হাই এবং ৩য় ক্যান্ডেলের লো একে অপরকে ওভারল্যাপ করতে পারে না। মার্কেট অ্যালগরিদম প্রাইসকে ব্যালান্স করতে এই শূন্যস্থানে ফিরে আসে। বিশেষ করে গ্যাপের ৫০% লেভেল স্পর্শ করার সাথে সাথে বড় প্লেয়াররা নতুন পজিশন নিয়ে মার্কেটকে ট্রেন্ডে এগিয়ে নেয়।"
+    "bn": "ফেয়ার ভ্যালু gap তৈরি হয় যখন অতিরিক্ত প্রাতিষ্ঠানিক momentum-এর কারণে ১ম candle-এর হাই এবং ৩য় candle-এর লো একে অপরকে ওভারল্যাপ করতে পারে না। Market অ্যালগরিদম price-কে ব্যালান্স করতে এই শূন্যস্থানে ফিরে আসে। বিশেষ করে gap-এর ৫০% level স্পর্শ করার সাথে সাথে বড় প্লেয়াররা নতুন position নিয়ে market-কে trend-এ এগিয়ে নেয়।"
   },
   "keyTakeaways": [
     {
@@ -162,7 +162,7 @@
     },
     {
       "en": "If candle bodies close completely through the FVG, the gap is invalidated and becomes a breaker.",
-      "bn": "যদি কোনো ক্যান্ডেলের বডি FVG পার হয়ে সম্পূর্ণ বাইরে ক্লোজ দেয়, তবে সেটআপটি বাতিল হয়ে যায়।"
+      "bn": "যদি কোনো candle-এর body FVG পার হয়ে সম্পূর্ণ বাইরে close দেয়, তবে setup-টি বাতিল হয়ে যায়।"
     }
   ],
   "entry": 1.0855,

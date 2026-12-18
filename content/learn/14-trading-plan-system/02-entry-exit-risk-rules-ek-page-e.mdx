@@ -37,7 +37,7 @@ updated: 2026-11-05
 
 | গোষ্ঠী | প্রশ্ন                  | নিয়মের ধরন (কাল্পনিক উদাহরণ)                                           |
 | :----- | :---------------------- | :---------------------------------------------------------------------- |
-| Entry  | সব শর্ত মিলেছে?         | H1 close resistance-এর ওপরে; দাম retest করেছে; bullish rejection candle |
+| Entry  | সব শর্ত মিলেছে?         | H1 close resistance-এর ওপরে; price retest করেছে; bullish rejection candle |
 | Exit   | কোথায় ভুল, কোথায় লাভ? | Stop retest low-এর 5 pip নিচে; target 2R; target-এর আগে stop সরানো নয়  |
 | Risk   | কত ঝুঁকি?               | Account-এর 1%; lot = ঝুঁকির টাকা ÷ stop pip মূল্য                       |
 
@@ -51,7 +51,7 @@ updated: 2026-11-05
   caption="EURUSD H1 (শিক্ষামূলক, কাল্পনিক উদাহরণ) — নিয়ম: H1 close resistance-এর ওপরে, retest-এ buy, stop 30 pip নিচে, target 2R। সব মিলেছে বলে 1.0968-এ entry।"
 />
 
-লক্ষ্য করুন, entry-র আগেই তিনটি দাম জানা ছিল: entry, stop, target। Trade চলাকালীন কিছু নতুন ঠিক করতে হয়নি।
+লক্ষ্য করুন, entry-র আগেই তিনটি price জানা ছিল: entry, stop, target। Trade চলাকালীন কিছু নতুন ঠিক করতে হয়নি।
 
 ## ধাপে ধাপে: নিয়ম লেখা
 
@@ -82,9 +82,9 @@ Stop দূরে সরানো, size বাড়ানো, plan-এর ব�
 ## উদাহরণ ১: যখন কাজ করে (কাল্পনিক)
 
 - **নিয়ম:** H1 close 1.0960-এর ওপরে, retest-এ buy, stop 30 pip, target 2R।
-- **চলাকালীন:** Breakout-এর পর দাম নেমে 1.0960 ছুঁল। Rejection candle হলো। Buy 1.0968, stop 1.0938, target 1.1028।
+- **চলাকালীন:** Breakout-এর পর price নেমে 1.0960 ছুঁল। Rejection candle হলো। Buy 1.0968, stop 1.0938, target 1.1028।
 - **ফল:** Target ছুঁয়েছে, +2R।
-- **শিক্ষা:** তিনটি দামই আগে ঠিক ছিল। জেতার কারণ সৌভাগ্য নয়, পুনরাবৃত্তিযোগ্য প্রক্রিয়া।
+- **শিক্ষা:** তিনটি price-ই আগে ঠিক ছিল। জেতার কারণ সৌভাগ্য নয়, পুনরাবৃত্তিযোগ্য প্রক্রিয়া।
 
 (কাল্পনিক শিক্ষামূলক উদাহরণ। এটি real trade নয়।)
 
@@ -93,13 +93,13 @@ Stop দূরে সরানো, size বাড়ানো, plan-এর ব�
 <Chart
   id="plan-rule-broken-loss-01"
   height={440}
-  caption="EURUSD H1 (শিক্ষামূলক, কাল্পনিক উদাহরণ) — নিয়ম 'retest-এ buy'। Trader breakout candle ধরে 1.1000-এ ঢুকলেন; দাম পুরোনো resistance-এ ফিরে stop ছুঁল।"
+  caption="EURUSD H1 (শিক্ষামূলক, কাল্পনিক উদাহরণ) — নিয়ম 'retest-এ buy'। Trader breakout candle ধরে 1.1000-এ ঢুকলেন; price পুরোনো resistance-এ ফিরে stop ছুঁল।"
 />
 
 - **কী দেখা যাচ্ছিল:** একই setup। কিন্তু retest-এর অপেক্ষা সইল না, breakout candle-এই buy।
 - **ফল:** Buy 1.1000, stop 1.0970 লেগেছে, -1R।
-- **কেন ব্যর্থ:** একটি শর্ত (retest) বাদ পড়ায় entry দাম থেকে দূরে সরল। স্বাভাবিক pullback-ই stop ছুঁয়ে দিল।
-- **শিক্ষা:** Setup ঠিক থাকলেও একটি নিয়ম বাদ দিলে ফল বদলায়। এই loss "বাজারের দোষ" নয়, "নিয়ম ভাঙার ফল"।
+- **কেন ব্যর্থ:** একটি শর্ত (retest) বাদ পড়ায় entry price থেকে দূরে সরল। স্বাভাবিক pullback-ই stop ছুঁয়ে দিল।
+- **শিক্ষা:** Setup ঠিক থাকলেও একটি নিয়ম বাদ দিলে ফল বদলায়। এই loss "Market-এর দোষ" নয়, "নিয়ম ভাঙার ফল"।
 
 (কাল্পনিক শিক্ষামূলক উদাহরণ। এটি real trade নয়।)
 
@@ -129,7 +129,7 @@ Stop দূরে সরানো, size বাড়ানো, plan-এর ব�
 ## কখন এটা কাজ করে না
 
 - **নিয়ম যত্ন করে লিখেও setup পরীক্ষা না করলে:** লিখিত ভুল নিয়ম ভুলই।
-- **খবরের মুহূর্তে:** দাম লাফালে entry ও stop লিখিত দামে নাও হতে পারে ([slippage](/bn/learn/10-trade-management-execution/04-slippage-requote-spread-widening))।
+- **খবরের মুহূর্তে:** Price লাফালে entry ও stop লিখিত price-এ নাও হতে পারে ([slippage](/bn/learn/10-trade-management-execution/04-slippage-requote-spread-widening))।
 - **অতিরিক্ত নিয়ম হলে:** দশটির বেশি শর্ত প্রায় কখনো একসঙ্গে মেলে না, ফলে কোনো trade-ই হয় না।
 
 ## সারসংক্ষেপ
@@ -161,7 +161,7 @@ Stop দূরে সরানো, size বাড়ানো, plan-এর ব�
 
 **২.** ঢুকবেন না। সব শর্ত "হ্যাঁ" হতে হবে।
 
-**৩.** কারণ বাজার বদলায়; যুক্তি (swing low, retest low) থাকলে stop অর্থপূর্ণ থাকে।
+**৩.** কারণ market বদলায়; যুক্তি (swing low, retest low) থাকলে stop অর্থপূর্ণ থাকে।
 
 **৪.** Retest-এর অপেক্ষা না করে breakout candle-এ ঢোকা, অর্থাৎ নিয়ম ভাঙা।
 

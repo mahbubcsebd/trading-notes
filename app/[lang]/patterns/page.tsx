@@ -18,10 +18,10 @@ export async function generateMetadata({
     lang,
     path: "/patterns",
     title: isBn
-      ? "ক্যান্ডেলস্টিক প্যাটার্ন লাইব্রেরি ও অ্যানাটমি"
+      ? "Candlestick pattern লাইব্রেরি ও অ্যানাটমি"
       : "Candlestick Pattern Library & Anatomy",
     description: isBn
-      ? "ক্যান্ডেলস্টিকের সংজ্ঞা, অ্যানাটমি, কাঠামো ভিত্তিক একক ক্যান্ডেল, ২ ও ৩ ক্যান্ডেল প্যাটার্ন এবং ডায়নামিক প্রাইস অ্যাকশন কোড ভিজ্যুয়ালাইজার।"
+      ? "Candlestick-এর সংজ্ঞা, অ্যানাটমি, কাঠামো ভিত্তিক একক candle, ২ ও ৩ candle pattern এবং ডায়নামিক price অ্যাকশন কোড ভিজ্যুয়ালাইজার।"
       : "Comprehensive candlestick pattern curriculum with vector dynamic candles, OHLC anatomy, structure rules, and interactive charts.",
   });
 }

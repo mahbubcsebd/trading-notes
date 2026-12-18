@@ -2,7 +2,7 @@
   "id": "trade-setup-gbpusd-01",
   "title": {
     "en": "GBPUSD Trade Setup — Asian Range Sweep & Mitigation",
-    "bn": "GBPUSD ট্রেড সেটআপ — এশিয়ান হাই সুইপ ও অর্ডার ব্লক মিটিগেশন"
+    "bn": "GBPUSD trade setup — এশিয়ান হাই sweep ও order block মিটিগেশন"
   },
   "symbol": "GBPUSD",
   "timeframe": "H1",
@@ -22,11 +22,11 @@
   ],
   "caption": {
     "en": "GBPUSD short setup executed at London high mitigation, moved to breakeven after TP1.",
-    "bn": "লন্ডন হাই মিটিগেশনে GBPUSD শর্ট এক্সিকিউশন; TP1 হিটের পর স্টপ ব্রেক-ইভেনে স্থানান্তর।"
+    "bn": "লন্ডন হাই মিটিগেশনে GBPUSD শর্ট এক্সিকিউশন; TP1 হিটের পর stop breakeven-এ স্থানান্তর।"
   },
   "notes": {
     "en": "Trade triggered at 1.2740 OB mitigation. Hit TP1 (+25 pips), moved stop to breakeven, and remainder was stopped out at BE during NY chop.",
-    "bn": "১.২৭৪০ OB মিটিগেশনে এন্ট্রি। TP1 হিটের পর (+২৫ পিপস) স্টপ ব্রেক-ইভেনে নেওয়া হয় এবং বাকি অংশ BE-তে ক্লোজ হয়।"
+    "bn": "১.২৭৪০ OB মিটিগেশনে entry। TP1 হিটের পর (+২৫ pips) stop breakeven-এ নেওয়া হয় এবং বাকি অংশ BE-তে close হয়।"
   },
   "updatedAt": "2026-10-07T12:00:00Z",
   "candles": [
@@ -105,16 +105,16 @@
   ],
   "explanation": {
     "en": "This setup illustrates disciplined trade management on GBPUSD. Price swept the Asian Session High at the London open and printed a bearish Order Block at 1.2740. A limit sell order was executed upon mitigation. Price reached TP1 (+25 pips) at the Asian equilibrium, prompting the trader to secure 50% profits and move the stop loss to entry. When New York volatility chopped back, the remaining position exited at zero risk.",
-    "bn": "GBPUSD-তে শৃঙ্খলাবদ্ধ ট্রেড ম্যানেজমেন্টের চমৎকার উদাহরণ। লন্ডন ওপেনে এশিয়ান হাই সুইপ করে ১.২৭৪০-এ বিয়ারিশ অর্ডার ব্লক তৈরি হয়। মিটিগেশনে সেল এন্ট্রি নিয়ে ২৫ পিপস লাভে ৫০% প্রফিট বুক করা হয় এবং স্টপ লস ব্রেক-ইভেনে নেওয়া হয়। পরবর্তীতে নিউ ইয়র্ক সেশনের চপিতে বাকি অংশ শূন্য ঝুঁকিতে বের হয়ে যায়।"
+    "bn": "GBPUSD-তে শৃঙ্খলাবদ্ধ trade ম্যানেজমেন্টের চমৎকার উদাহরণ। লন্ডন open-এ এশিয়ান হাই sweep করে ১.২৭৪০-এ bearish order block তৈরি হয়। মিটিগেশনে সেল entry নিয়ে ২৫ pips লাভে ৫০% profit বুক করা হয় এবং stop loss breakeven-এ নেওয়া হয়। পরবর্তীতে নিউ ইয়র্ক session-এর চপিতে বাকি অংশ শূন্য ঝুঁকিতে বের হয়ে যায়।"
   },
   "keyTakeaways": [
     {
       "en": "Moving stop loss to breakeven after TP1 guarantees that a winning trade can never turn into a loss.",
-      "bn": "TP1 পাওয়ার পর স্টপ লস ব্রেক-ইভেনে নেওয়া নিশ্চিত করে যে লাভজনক ট্রেড কখনোই লসে রূপ নেবে না।"
+      "bn": "TP1 পাওয়ার পর stop loss breakeven-এ নেওয়া নিশ্চিত করে যে লাভজনক trade কখনোই লসে রূপ নেবে না।"
     },
     {
       "en": "Breakeven exits are wins of capital preservation, never view them as failures.",
-      "bn": "ব্রেক-ইভেন এক্সিট মানে মূলধন রক্ষা পাওয়া; একে কখনোই ব্যর্থতা ভাববেন না।"
+      "bn": "Breakeven exit মানে মূলধন রক্ষা পাওয়া; একে কখনোই ব্যর্থতা ভাববেন না।"
     }
   ],
   "entry": 1.274,

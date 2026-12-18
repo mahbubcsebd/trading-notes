@@ -21,7 +21,7 @@
  ],
  "caption": {
   "en": "After a base, price breaks higher and the MACD line crosses above its signal at bar 44. Stop under the recent swing low, target 2R.",
-  "bn": "Base-এর পরে দাম ওপরে ভাঙে এবং 44 নম্বর bar-এ MACD line signal-এর ওপরে cross করে। Stop সাম্প্রতিক swing low-এর নিচে, target 2R।"
+  "bn": "Base-এর পরে price ওপরে ভাঙে এবং 44 নম্বর bar-এ MACD line signal-এর ওপরে cross করে। Stop সাম্প্রতিক swing low-এর নিচে, target 2R।"
  },
  "notes": {
   "en": "Illustrative synthetic data.",
@@ -34,7 +34,7 @@
  "keyTakeaways": [
   {
    "en": "A MACD cross is useful when price already shows a trend turn",
-   "bn": "MACD cross কাজে লাগে যখন দাম নিজেই trend ঘোরার ইঙ্গিত দেয়"
+   "bn": "MACD cross কাজে লাগে যখন price নিজেই trend ঘোরার ইঙ্গিত দেয়"
   }
  ],
  "updatedAt": "2026-11-05T22:00:00Z",

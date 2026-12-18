@@ -34,7 +34,7 @@ meta = base_meta(
     "GBPUSD", "H4", "bearish", "win",
     ["bearish-harami", "harami", "candlestick", "resistance", "pattern"],
     {"en": "Illustrative synthetic GBPUSD H4: a long bullish candle runs into an old high, then a doji forms inside the top of its body: a bearish harami cross. The next candle falls through the mother's midpoint, filling a sell stop; price drops to 2R.",
-     "bn": "শিক্ষামূলক কাল্পনিক GBPUSD H4: একটি লম্বা bullish candle পুরোনো high-এ পৌঁছায়, তারপর তার body-র উপরের দিকে একটি doji: bearish harami cross। পরের candle mother-এর মাঝ ভেদ করে নামে, sell stop fill হয়; দাম 2R পর্যন্ত নামে।"},
+     "bn": "শিক্ষামূলক কাল্পনিক GBPUSD H4: একটি লম্বা bullish candle পুরোনো high-এ পৌঁছায়, তারপর তার body-র উপরের দিকে একটি doji: bearish harami cross। পরের candle mother-এর মাঝ ভেদ করে নামে, sell stop fill হয়; price 2R পর্যন্ত নামে।"},
     {"en": "Candle 5 makes the old high. Candle 15 is a long bullish mother candle up to it. Candle 16 is a doji inside the top of the mother's body: buying has stalled at the level. Candle 17 falls through the mother's midpoint and fills the sell stop; the stop sits above the mother's high.",
      "bn": "৫ নম্বর candle পুরোনো high বানায়। ১৫ নম্বর সেখানে পর্যন্ত লম্বা bullish mother candle। ১৬ নম্বর mother-এর body-র উপরের দিকে একটি doji: level-এ buying থেমেছে। ১৭ নম্বর mother-এর মাঝ ভেদ করে sell stop fill করে; stop mother-এর high-এর উপরে।"},
     [

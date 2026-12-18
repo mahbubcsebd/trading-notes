@@ -31,9 +31,9 @@ meta = base_meta(
     "XAUUSD", "H4", "bearish", "win",
     ["hanging-man", "candlestick", "resistance", "confirmation", "pattern"],
     {"en": "Illustrative synthetic XAUUSD H4: price rallies back under an old high and prints a hanging man. The next candle closes well below the hanging man's body; the short is taken on that close. Price falls to 2R.",
-     "bn": "শিক্ষামূলক কাল্পনিক XAUUSD H4: দাম আবার পুরোনো high-এর নিচে ফিরে একটি hanging man দেয়। পরের candle hanging man-এর body-র অনেক নিচে close করে; সেই close-এ short। দাম 2R পর্যন্ত নামে।"},
+     "bn": "শিক্ষামূলক কাল্পনিক XAUUSD H4: price আবার পুরোনো high-এর নিচে ফিরে একটি hanging man দেয়। পরের candle hanging man-এর body-র অনেক নিচে close করে; সেই close-এ short। Price 2R পর্যন্ত নামে।"},
     {"en": "Candle 5 makes the old high. Candles 11-15 rally back under it. Candle 16 is a hanging man: small body at the top, lower wick about five times the body, almost no upper wick. Candle 17 closes well below its body, the confirmation. Short on that close, stop above the hanging man high; price reaches 2R.",
-     "bn": "৫ নম্বর candle পুরোনো high বানায়। ১১-১৫ নম্বর আবার তার নিচে ওঠে। ১৬ নম্বর hanging man: উপরে ছোট body, নিচের wick body-র প্রায় পাঁচ গুণ, উপরে wick প্রায় নেই। ১৭ নম্বর তার body-র অনেক নিচে close করে, এটাই confirmation। সেই close-এ short, stop hanging man-এর high-এর উপরে; দাম 2R পর্যন্ত নামে।"},
+     "bn": "৫ নম্বর candle পুরোনো high বানায়। ১১-১৫ নম্বর আবার তার নিচে ওঠে। ১৬ নম্বর hanging man: উপরে ছোট body, নিচের wick body-র প্রায় পাঁচ গুণ, উপরে wick প্রায় নেই। ১৭ নম্বর তার body-র অনেক নিচে close করে, এটাই confirmation। সেই close-এ short, stop hanging man-এর high-এর উপরে; price 2R পর্যন্ত নামে।"},
     [
         hline(res, "Old high (resistance)", BLUE),
         marker(16, "Hanging man", below=False),

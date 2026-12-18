@@ -22,11 +22,11 @@
   "lessonSlugs": [],
   "caption": {
     "en": "Illustrative synthetic EURUSD D1: an evening star completes on Friday and the short is taken at the close. Over the weekend news moves the market; Monday opens above the stop, so the stop fills at the open and the loss is larger than 1R.",
-    "bn": "শিক্ষামূলক কাল্পনিক EURUSD D1: শুক্রবার একটি evening star সম্পূর্ণ হয়, close-এ short। Weekend-এ খবরে বাজার নড়ে; সোমবার stop-এর উপরে open, তাই stop open-এর দামে fill হয় আর লোকসান 1R-এর বেশি।"
+    "bn": "শিক্ষামূলক কাল্পনিক EURUSD D1: শুক্রবার একটি evening star সম্পূর্ণ হয়, close-এ short। Weekend-এ খবরে market নড়ে; সোমবার stop-এর উপরে open, তাই stop open-এর price-এ fill হয় আর লোকসান 1R-এর বেশি।"
   },
   "notes": {
     "en": "Illustrative synthetic data, not a real market record.",
-    "bn": "শিক্ষামূলক কাল্পনিক ডেটা, বাস্তব মার্কেটের রেকর্ড নয়।"
+    "bn": "শিক্ষামূলক কাল্পনিক ডেটা, বাস্তব market-এর রেকর্ড নয়।"
   },
   "updatedAt": "2026-11-06T12:00:00Z",
   "annotations": [
@@ -82,7 +82,7 @@
   ],
   "explanation": {
     "en": "Candles 7-9 (Wednesday to Friday) form an evening star, and the short is opened at Friday's close. Candle 10, Monday, opens above the stop: Forex rarely gaps during the week, but it can at the weekend open. The stop order fills at the first available price, about 1.4R away instead of 1R.",
-    "bn": "৭-৯ নম্বর candle (বুধবার থেকে শুক্রবার) evening star বানায়, শুক্রবারের close-এ short। ১০ নম্বর, সোমবার, stop-এর উপরে open করে: সপ্তাহের মাঝে Forex-এ gap কম, কিন্তু weekend open-এ হতে পারে। Stop order প্রথম পাওয়া দামে fill হয়, 1R-এর বদলে প্রায় 1.4R।"
+    "bn": "৭-৯ নম্বর candle (বুধবার থেকে শুক্রবার) evening star বানায়, শুক্রবারের close-এ short। ১০ নম্বর, সোমবার, stop-এর উপরে open করে: সপ্তাহের মাঝে Forex-এ gap কম, কিন্তু weekend open-এ হতে পারে। Stop order প্রথম পাওয়া price-এ fill হয়, 1R-এর বদলে প্রায় 1.4R।"
   },
   "keyTakeaways": [
     {

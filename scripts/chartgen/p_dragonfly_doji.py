@@ -29,9 +29,9 @@ meta = base_meta(
     "EURUSD", "H4", "bullish", "win",
     ["dragonfly-doji", "doji", "candlestick", "support", "pattern"],
     {"en": "Illustrative synthetic EURUSD H4: on the second test of support, a dragonfly doji dips well below the level and closes back at its open and high. The next candle closes above it, filling a buy stop. Price reaches 2R.",
-     "bn": "শিক্ষামূলক কাল্পনিক EURUSD H4: support-এর দ্বিতীয় পরীক্ষায় একটি dragonfly doji level-এর অনেক নিচে নেমে আবার নিজের open ও high-এ close করে। পরের candle তার উপরে close করে buy stop fill করে। দাম 2R পর্যন্ত যায়।"},
+     "bn": "শিক্ষামূলক কাল্পনিক EURUSD H4: support-এর দ্বিতীয় পরীক্ষায় একটি dragonfly doji level-এর অনেক নিচে নেমে আবার নিজের open ও high-এ close করে। পরের candle তার উপরে close করে buy stop fill করে। Price 2R পর্যন্ত যায়।"},
     {"en": "Candle 5 marks support. Candles 11-15 fall back to it. Candle 16 is a dragonfly doji: open, high and close almost equal, a long lower wick through support. Candle 17 closes above its high and fills the buy stop. The stop sits under the wick low; price reaches 2R.",
-     "bn": "৫ নম্বর candle support চিহ্নিত করে। ১১-১৫ নম্বর আবার সেখানে নামে। ১৬ নম্বর dragonfly doji: open, high আর close প্রায় সমান, support ভেদ করে লম্বা নিচের wick। ১৭ নম্বর তার high-এর উপরে close করে buy stop fill করে। Stop wick-এর low-এর নিচে; দাম 2R পর্যন্ত যায়।"},
+     "bn": "৫ নম্বর candle support চিহ্নিত করে। ১১-১৫ নম্বর আবার সেখানে নামে। ১৬ নম্বর dragonfly doji: open, high আর close প্রায় সমান, support ভেদ করে লম্বা নিচের wick। ১৭ নম্বর তার high-এর উপরে close করে buy stop fill করে। Stop wick-এর low-এর নিচে; price 2R পর্যন্ত যায়।"},
     [
         hline(support, "Support", BLUE),
         marker(5, "1st touch"),
@@ -66,7 +66,7 @@ meta = base_meta(
     {"en": "Illustrative synthetic USDJPY D1: after nine days of rally, a dragonfly doji prints at the high. A buy stop above it fills when the next candle pokes higher, but that candle closes red and the decline breaks the wick low.",
      "bn": "শিক্ষামূলক কাল্পনিক USDJPY D1: নয় দিনের rally-র পর চূড়ায় একটি dragonfly doji। পরের candle উপরে উঁকি দিলে buy stop fill হয়, কিন্তু সেই candle লাল close করে আর পতন wick-এর low ভেঙে দেয়।"},
     {"en": "Candles 0-8 rally hard. Candle 9 has the dragonfly shape, but it sits at the top of a run, not at support: the long lower wick shows sellers were already able to drive price far down. Candle 10 fills the buy stop and closes lower. Candle 11 hits the stop.",
-     "bn": "০-৮ নম্বর candle জোরে ওঠে। ৯ নম্বরের আকার dragonfly, কিন্তু এটা support-এ নয়, দৌড়ের চূড়ায়: লম্বা নিচের wick দেখায় sellers ইতিমধ্যে দাম অনেক নিচে নামাতে পেরেছে। ১০ নম্বর buy stop fill করে নিচে close করে। ১১ নম্বর stop ছোঁয়।"},
+     "bn": "০-৮ নম্বর candle জোরে ওঠে। ৯ নম্বরের আকার dragonfly, কিন্তু এটা support-এ নয়, দৌড়ের চূড়ায়: লম্বা নিচের wick দেখায় sellers ইতিমধ্যে price অনেক নিচে নামাতে পেরেছে। ১০ নম্বর buy stop fill করে নিচে close করে। ১১ নম্বর stop ছোঁয়।"},
     [
         marker(9, "Dragonfly at the top", below=False),
         marker(10, "Red close", below=False),

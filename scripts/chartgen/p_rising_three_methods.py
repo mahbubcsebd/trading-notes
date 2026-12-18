@@ -30,7 +30,7 @@ meta = base_meta(
     "GBPUSD", "D1", "bullish", "win",
     ["rising-three-methods", "candlestick", "continuation", "trend", "pattern"],
     {"en": "Illustrative synthetic GBPUSD D1: in an uptrend, a long bullish day is followed by three small bearish days that stay in the upper half of its range, then a long bullish day closing above the first one's close. Long at that close, stop under the pullback; price reaches 2R.",
-     "bn": "শিক্ষামূলক কাল্পনিক GBPUSD D1: uptrend-এ একটি লম্বা bullish দিন, তারপর তিনটি ছোট bearish দিন তার range-এর উপরের অর্ধেকে থাকে, তারপর একটি লম্বা bullish দিন প্রথমটার close-এর উপরে close করে। সেই close-এ long, stop pullback-এর নিচে; দাম 2R পর্যন্ত যায়।"},
+     "bn": "শিক্ষামূলক কাল্পনিক GBPUSD D1: uptrend-এ একটি লম্বা bullish দিন, তারপর তিনটি ছোট bearish দিন তার range-এর উপরের অর্ধেকে থাকে, তারপর একটি লম্বা bullish দিন প্রথমটার close-এর উপরে close করে। সেই close-এ long, stop pullback-এর নিচে; price 2R পর্যন্ত যায়।"},
     {"en": "Candles 0-5 are an uptrend. Candle 6 is a long bullish candle. Candles 7-9 are three small bearish candles that never go below the middle of candle 6: a calm pause, not selling pressure. Candle 10 is a long bullish candle that closes above candle 6's close. Long at that close, stop under the pullback low.",
      "bn": "০-৫ নম্বর candle uptrend। ৬ নম্বর লম্বা bullish candle। ৭-৯ নম্বর তিনটি ছোট bearish candle, ৬ নম্বরের মাঝের নিচে কখনো যায় না: শান্ত বিরতি, selling চাপ নয়। ১০ নম্বর লম্বা bullish candle, ৬ নম্বরের close-এর উপরে close করে। সেই close-এ long, stop pullback-এর low-এর নিচে।"},
     [

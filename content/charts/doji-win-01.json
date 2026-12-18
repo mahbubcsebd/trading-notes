@@ -21,11 +21,11 @@
   "lessonSlugs": [],
   "caption": {
     "en": "Illustrative synthetic XAUUSD H1: price falls back to a support that held once and prints a doji. The next candle closes above the doji high, filling a buy stop. Price rallies to 2R.",
-    "bn": "শিক্ষামূলক কাল্পনিক XAUUSD H1: দাম আগে একবার ধরে রাখা support-এ ফিরে একটি doji দেয়। পরের candle doji-র high-এর উপরে close করে, buy stop fill হয়। দাম 2R পর্যন্ত ওঠে।"
+    "bn": "শিক্ষামূলক কাল্পনিক XAUUSD H1: price আগে একবার ধরে রাখা support-এ ফিরে একটি doji দেয়। পরের candle doji-র high-এর উপরে close করে, buy stop fill হয়। Price 2R পর্যন্ত ওঠে।"
   },
   "notes": {
     "en": "Illustrative synthetic data, not a real market record.",
-    "bn": "শিক্ষামূলক কাল্পনিক ডেটা, বাস্তব মার্কেটের রেকর্ড নয়।"
+    "bn": "শিক্ষামূলক কাল্পনিক ডেটা, বাস্তব market-এর রেকর্ড নয়।"
   },
   "updatedAt": "2026-11-06T12:00:00Z",
   "annotations": [
@@ -81,7 +81,7 @@
   ],
   "explanation": {
     "en": "Candle 5 marks support near 2318.5. Candles 11-17 fall back to it. Candle 18 is a doji: open and close almost equal, wicks on both sides, low just under support. Candle 19 closes above the doji high and fills the buy stop. The stop sits under the doji low; price reaches 2R.",
-    "bn": "৫ নম্বর candle প্রায় 2318.5-এ support তৈরি করে। ১১-১৭ নম্বর আবার সেখানে নামে। ১৮ নম্বর doji: open আর close প্রায় সমান, দুই দিকে wick, low support-এর সামান্য নিচে। ১৯ নম্বর doji-র high-এর উপরে close করে buy stop fill করে। Stop doji-র low-এর নিচে; দাম 2R পর্যন্ত যায়।"
+    "bn": "৫ নম্বর candle প্রায় 2318.5-এ support তৈরি করে। ১১-১৭ নম্বর আবার সেখানে নামে। ১৮ নম্বর doji: open আর close প্রায় সমান, দুই দিকে wick, low support-এর সামান্য নিচে। ১৯ নম্বর doji-র high-এর উপরে close করে buy stop fill করে। Stop doji-র low-এর নিচে; price 2R পর্যন্ত যায়।"
   },
   "keyTakeaways": [
     {

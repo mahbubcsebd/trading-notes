@@ -22,11 +22,11 @@
   "lessonSlugs": [],
   "caption": {
     "en": "Illustrative synthetic USDJPY D1: price breaks a floor, falls, then pulls back up into the old floor and prints a bearish engulfing there. A short at the engulfing close runs to 2R as the downtrend resumes.",
-    "bn": "শিক্ষামূলক কাল্পনিক USDJPY D1: দাম একটি floor ভেঙে নামে, তারপর পুরোনো floor-এ ফিরে সেখানে bearish engulfing দেয়। Engulfing-এর close-এ short, downtrend আবার চললে 2R।"
+    "bn": "শিক্ষামূলক কাল্পনিক USDJPY D1: price একটি floor ভেঙে নামে, তারপর পুরোনো floor-এ ফিরে সেখানে bearish engulfing দেয়। Engulfing-এর close-এ short, downtrend আবার চললে 2R।"
   },
   "notes": {
     "en": "Illustrative synthetic data, not a real market record.",
-    "bn": "শিক্ষামূলক কাল্পনিক ডেটা, বাস্তব মার্কেটের রেকর্ড নয়।"
+    "bn": "শিক্ষামূলক কাল্পনিক ডেটা, বাস্তব market-এর রেকর্ড নয়।"
   },
   "updatedAt": "2026-11-06T12:00:00Z",
   "annotations": [
@@ -75,7 +75,7 @@
   ],
   "explanation": {
     "en": "Candles 0-6 range above a floor; candle 7 breaks it. Candles 13-17 pull back into the old floor, now resistance. Candle 18 is a bearish engulfing: its body covers candle 17's body about four times over and closes near its low. Short at that close, stop above the engulfing high; candle 19 follows through and price reaches 2R.",
-    "bn": "০-৬ নম্বর candle একটি floor-এর উপরে range; ৭ নম্বর তা ভাঙে। ১৩-১৭ নম্বর পুরোনো floor-এ ফেরে, যা এখন resistance। ১৮ নম্বর bearish engulfing: body ১৭ নম্বরের body-র প্রায় চার গুণ বড় হয়ে তাকে ঢাকে, close low-এর কাছে। সেই close-এ short, stop engulfing high-এর উপরে; ১৯ নম্বর follow-through দেয়, দাম 2R পর্যন্ত নামে।"
+    "bn": "০-৬ নম্বর candle একটি floor-এর উপরে range; ৭ নম্বর তা ভাঙে। ১৩-১৭ নম্বর পুরোনো floor-এ ফেরে, যা এখন resistance। ১৮ নম্বর bearish engulfing: body ১৭ নম্বরের body-র প্রায় চার গুণ বড় হয়ে তাকে ঢাকে, close low-এর কাছে। সেই close-এ short, stop engulfing high-এর উপরে; ১৯ নম্বর follow-through দেয়, price 2R পর্যন্ত নামে।"
   },
   "keyTakeaways": [
     {

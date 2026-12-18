@@ -22,11 +22,11 @@
   "lessonSlugs": [],
   "caption": {
     "en": "Illustrative synthetic GBPUSD H1: after a range breakout, price pulls back to the old ceiling and prints a bullish engulfing there. A buy limit at 50% of the engulfing body fills two candles later and price rallies to 2R.",
-    "bn": "শিক্ষামূলক কাল্পনিক GBPUSD H1: range breakout-এর পর দাম পুরোনো ceiling-এ ফিরে সেখানে একটি bullish engulfing দেয়। Engulfing body-র 50%-এ buy limit দুই candle পরে fill হয়, দাম 2R পর্যন্ত ওঠে।"
+    "bn": "শিক্ষামূলক কাল্পনিক GBPUSD H1: range breakout-এর পর price পুরোনো ceiling-এ ফিরে সেখানে একটি bullish engulfing দেয়। Engulfing body-র 50%-এ buy limit দুই candle পরে fill হয়, price 2R পর্যন্ত ওঠে।"
   },
   "notes": {
     "en": "Illustrative synthetic data, not a real market record.",
-    "bn": "শিক্ষামূলক কাল্পনিক ডেটা, বাস্তব মার্কেটের রেকর্ড নয়।"
+    "bn": "শিক্ষামূলক কাল্পনিক ডেটা, বাস্তব market-এর রেকর্ড নয়।"
   },
   "updatedAt": "2026-11-06T12:00:00Z",
   "annotations": [

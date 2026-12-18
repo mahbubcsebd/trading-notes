@@ -26,7 +26,7 @@
   },
   "notes": {
     "en": "Illustrative synthetic data, not a real market record.",
-    "bn": "শিক্ষামূলক কাল্পনিক ডেটা, বাস্তব মার্কেটের রেকর্ড নয়।"
+    "bn": "শিক্ষামূলক কাল্পনিক ডেটা, বাস্তব market-এর রেকর্ড নয়।"
   },
   "updatedAt": "2026-11-06T12:00:00Z",
   "annotations": [
@@ -82,7 +82,7 @@
   ],
   "explanation": {
     "en": "Candles 0-9 are already a long, steep decline. Candles 10-12 are three black crows by shape, but they come late and the third one lands right on a major support. Nison warns that crows after a long decline can mean the market is oversold. Candle 13 bounces hard and the rally takes the stop.",
-    "bn": "০-৯ নম্বর candle ইতিমধ্যে লম্বা, খাড়া পতন। ১০-১২ নম্বর আকারে three black crows, কিন্তু দেরিতে এসেছে, আর তৃতীয়টা ঠিক একটি বড় support-এ নামে। Nison সতর্ক করেছেন: লম্বা পতনের পর crows মানে বাজার oversold হতে পারে। ১৩ নম্বর জোরে bounce করে, rally stop নেয়।"
+    "bn": "০-৯ নম্বর candle ইতিমধ্যে লম্বা, খাড়া পতন। ১০-১২ নম্বর আকারে three black crows, কিন্তু দেরিতে এসেছে, আর তৃতীয়টা ঠিক একটি বড় support-এ নামে। Nison সতর্ক করেছেন: লম্বা পতনের পর crows মানে market oversold হতে পারে। ১৩ নম্বর জোরে bounce করে, rally stop নেয়।"
   },
   "keyTakeaways": [
     {

@@ -28,9 +28,9 @@ meta = base_meta(
     "EURUSD", "H1", "bullish", "win",
     ["marubozu", "candlestick", "breakout", "range", "pattern"],
     {"en": "Illustrative synthetic EURUSD H1: after twelve candles inside a range, a bullish marubozu closes well above the range top. Price pulls back to the middle of its body, fills a buy limit and continues higher.",
-     "bn": "শিক্ষামূলক কাল্পনিক EURUSD H1: বারোটি candle range-এর ভেতরে থাকার পর একটি bullish marubozu range-এর উপরে স্পষ্টভাবে close করে। দাম তার body-র মাঝামাঝি ফিরে buy limit fill করে, তারপর উপরে যায়।"},
+     "bn": "শিক্ষামূলক কাল্পনিক EURUSD H1: বারোটি candle range-এর ভেতরে থাকার পর একটি bullish marubozu range-এর উপরে স্পষ্টভাবে close করে। Price তার body-র মাঝামাঝি ফিরে buy limit fill করে, তারপর উপরে যায়।"},
     {"en": "Candles 0-11 build a range. Candle 12 is a marubozu: almost no wicks, body about four times the earlier candles, close far above the range top. The buy limit sits at 50% of its body, the stop under its low. Candle 15 fills the order; price reaches 2R.",
-     "bn": "০-১১ নম্বর candle একটি range তৈরি করে। ১২ নম্বর marubozu: প্রায় wick নেই, body আগের candle-গুলোর প্রায় চার গুণ, close range-এর অনেক উপরে। Buy limit body-র 50%-এ, stop তার low-এর নিচে। ১৫ নম্বর order fill করে; দাম 2R পর্যন্ত যায়।"},
+     "bn": "০-১১ নম্বর candle একটি range তৈরি করে। ১২ নম্বর marubozu: প্রায় wick নেই, body আগের candle-গুলোর প্রায় চার গুণ, close range-এর অনেক উপরে। Buy limit body-র 50%-এ, stop তার low-এর নিচে। ১৫ নম্বর order fill করে; price 2R পর্যন্ত যায়।"},
     [
         hline(round(range_top, 5), "Range top", BLUE),
         marker(12, "Marubozu"),

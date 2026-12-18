@@ -15,11 +15,11 @@
   ],
   "title": {
     "en": "Downtrend: LH and LL",
-    "bn": "ডাউনট্রেন্ড: LH ও LL"
+    "bn": "Downtrend: LH ও LL"
   },
   "caption": {
     "en": "Each swing high (LH) and swing low (LL) is lower than the one before.",
-    "bn": "প্রতিটি সুইং হাই (LH) ও সুইং লো (LL) আগেরটির চেয়ে নিচু।"
+    "bn": "প্রতিটি swing হাই (LH) ও swing লো (LL) আগেরটির চেয়ে নিচু।"
   },
   "notes": {
     "en": "Illustrative synthetic data.",
@@ -347,12 +347,12 @@
   ],
   "explanation": {
     "en": "Lower highs and lower lows in sequence define a downtrend.",
-    "bn": "পরপর LH ও LL মিলে ডাউনট্রেন্ড তৈরি করে।"
+    "bn": "পরপর LH ও LL মিলে downtrend তৈরি করে।"
   },
   "keyTakeaways": [
     {
       "en": "Downtrend = LH + LL",
-      "bn": "ডাউনট্রেন্ড = LH + LL"
+      "bn": "Downtrend = LH + LL"
     }
   ]
 }

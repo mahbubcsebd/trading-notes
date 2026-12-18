@@ -2,7 +2,7 @@
   "id": "bos-choch-01",
   "title": {
     "en": "BOS into CHoCH — Institutional Market Structure Shift",
-    "bn": "BOS থেকে CHoCH — প্রাতিষ্ঠানিক মার্কেট স্ট্রাকচার শিফট"
+    "bn": "BOS থেকে CHoCH — প্রাতিষ্ঠানিক market structure শিফট"
   },
   "symbol": "XAUUSD",
   "timeframe": "H4",
@@ -23,11 +23,11 @@
   ],
   "caption": {
     "en": "Consecutive BOS confirms bear trend, followed by a bullish CHoCH signaling structural trend reversal.",
-    "bn": "ধারাবাহিক BOS ডাউনট্রেন্ড নিশ্চিত করে, এরপর বুলিশ CHoCH ট্রু রিভার্সালের সংকেত দেয়।"
+    "bn": "ধারাবাহিক BOS downtrend নিশ্চিত করে, এরপর bullish CHoCH ট্রু reversal-এর সংকেত দেয়।"
   },
   "notes": {
     "en": "After repeated Break of Structure (BOS) making Lower Lows, price decisively closes above the prior Lower High, producing a Change of Character (CHoCH).",
-    "bn": "টানা লোয়ার লো তৈরি করে BOS কনফার্মেশনের পর, প্রাইস পূর্ববর্তী লোয়ার হাইয়ের উপরে বডি ক্লোজ দিয়ে প্রথমবার CHoCH তৈরি করে।"
+    "bn": "টানা লোয়ার লো তৈরি করে BOS confirmation-এর পর, price পূর্ববর্তী লোয়ার হাইয়ের উপরে body close দিয়ে প্রথমবার CHoCH তৈরি করে।"
   },
   "updatedAt": "2026-10-08T10:00:00Z",
   "candles": [
@@ -162,16 +162,16 @@
   ],
   "explanation": {
     "en": "Market structure dictates the macro order flow. Downtrend continuation is verified by Break of Structure (BOS) below prior swing lows. When smart money absorbs all sell liquidity and forcefully breaks the most recent Lower High with a candle body close, the structure shifts to bullish (CHoCH). This is the earliest high-probability signal to flip your bias from short to long.",
-    "bn": "মার্কেট স্ট্রাকচারই হলো স্মার্ট মানির গতিবিধি বোঝার মূল ভিত্তি। ডাউনট্রেন্ডে সুইং লো ভেঙে ক্যান্ডেল ক্লোজ দিলে তাকে BOS বলে। যখন বড় প্রতিষ্ঠানগুলো লিকুইডিটি নিয়ে সর্বশেষ লোয়ার হাইয়ের ওপরে ক্যান্ডেল ক্লোজ করায়, তখন স্ট্রাকচার বদলে যায় এবং একে CHoCH বলা হয়। এটি ডাউনট্রেন্ড শেষ হওয়ার সবচেয়ে নির্ভরযোগ্য প্রমাণ।"
+    "bn": "Market structure-ই হলো স্মার্ট মানির গতিবিধি বোঝার মূল ভিত্তি। Downtrend-এ swing লো ভেঙে candle close দিলে তাকে BOS বলে। যখন বড় প্রতিষ্ঠানগুলো liquidity নিয়ে সর্বশেষ লোয়ার হাইয়ের ওপরে candle close করায়, তখন structure বদলে যায় এবং একে CHoCH বলা হয়। এটি downtrend শেষ হওয়ার সবচেয়ে নির্ভরযোগ্য প্রমাণ।"
   },
   "keyTakeaways": [
     {
       "en": "Always demand a candle body close across the swing point; wicks are mere liquidity sweeps.",
-      "bn": "সুইং হাই/লো ভাঙার ক্ষেত্রে বডি ক্লোজ বাধ্যতামূলক; শুধু উইক দিয়ে পার হলে তা লিকুইডিটি সুইপ।"
+      "bn": "Swing হাই/লো ভাঙার ক্ষেত্রে body close বাধ্যতামূলক; শুধু wick দিয়ে পার হলে তা liquidity sweep।"
     },
     {
       "en": "Never buy immediately at the CHoCH break; wait for the pullback into the discount Order Block or FVG.",
-      "bn": "CHoCH ব্রেক হওয়ার সাথে সাথে বাই করবেন না; ডিসকাউন্ট অর্ডার ব্লক বা FVG-তে রিটেস্টের অপেক্ষা করুন।"
+      "bn": "CHoCH ব্রেক হওয়ার সাথে সাথে বাই করবেন না; ডিসকাউন্ট order block বা FVG-তে retest-এর অপেক্ষা করুন।"
     }
   ],
   "entry": 2362,

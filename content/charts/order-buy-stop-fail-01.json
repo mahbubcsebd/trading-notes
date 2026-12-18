@@ -21,7 +21,7 @@
   ],
   "caption": {
     "en": "A buy stop at 1.0960 triggers when price breaks the range high. The break is brief, price falls back inside the range, and the stop at 1.0930 is hit.",
-    "bn": "1.0960-এ buy stop range high ভাঙলে চালু হয়। ভাঙন ক্ষণস্থায়ী, দাম range-এর ভেতরে ফিরে আসে, 1.0930-এর stop লাগে।"
+    "bn": "1.0960-এ buy stop range high ভাঙলে চালু হয়। ভাঙন ক্ষণস্থায়ী, price range-এর ভেতরে ফিরে আসে, 1.0930-এর stop লাগে।"
   },
   "notes": {
     "en": "Illustrative synthetic data.",

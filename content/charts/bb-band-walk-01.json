@@ -21,7 +21,7 @@
  ],
  "caption": {
   "en": "In a strong trend price closes on or above the upper band 4 times. A sell at the first touch (bar 25) is stopped out as the walk continues.",
-  "bn": "শক্তিশালী trend-এ দাম 4 বার upper band-এর ওপরে বা গায়ে close করে। প্রথম স্পর্শে (25 নম্বর bar) sell করলে stop কাটে, কারণ walk চলতেই থাকে।"
+  "bn": "শক্তিশালী trend-এ price 4 বার upper band-এর ওপরে বা গায়ে close করে। প্রথম স্পর্শে (25 নম্বর bar) sell করলে stop কাটে, কারণ walk চলতেই থাকে।"
  },
  "notes": {
   "en": "Illustrative synthetic data.",
@@ -29,7 +29,7 @@
  },
  "explanation": {
   "en": "A touch of the upper band is not a reversal signal. In a trend price can ride the band for many candles.",
-  "bn": "Upper band ছোঁয়া reversal signal নয়। Trend-এ দাম অনেক candle ধরে band ধরে চলতে পারে।"
+  "bn": "Upper band ছোঁয়া reversal signal নয়। Trend-এ price অনেক candle ধরে band ধরে চলতে পারে।"
  },
  "keyTakeaways": [
   {

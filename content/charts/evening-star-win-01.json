@@ -21,11 +21,11 @@
   "lessonSlugs": [],
   "caption": {
     "en": "Illustrative synthetic USDJPY D1: a long bullish day into an old high, a doji that pokes above it, then a long bearish day closing about 70% down into the first body. Short at the third close, stop above the star; price falls to 2R.",
-    "bn": "শিক্ষামূলক কাল্পনিক USDJPY D1: পুরোনো high পর্যন্ত একটি লম্বা bullish দিন, তার উপরে উঁকি দেওয়া একটি doji, তারপর প্রথম body-র প্রায় 70% পর্যন্ত নামা লম্বা bearish দিন। তৃতীয় close-এ short, stop star-এর উপরে; দাম 2R পর্যন্ত নামে।"
+    "bn": "শিক্ষামূলক কাল্পনিক USDJPY D1: পুরোনো high পর্যন্ত একটি লম্বা bullish দিন, তার উপরে উঁকি দেওয়া একটি doji, তারপর প্রথম body-র প্রায় 70% পর্যন্ত নামা লম্বা bearish দিন। তৃতীয় close-এ short, stop star-এর উপরে; price 2R পর্যন্ত নামে।"
   },
   "notes": {
     "en": "Illustrative synthetic data, not a real market record.",
-    "bn": "শিক্ষামূলক কাল্পনিক ডেটা, বাস্তব মার্কেটের রেকর্ড নয়।"
+    "bn": "শিক্ষামূলক কাল্পনিক ডেটা, বাস্তব market-এর রেকর্ড নয়।"
   },
   "updatedAt": "2026-11-06T12:00:00Z",
   "annotations": [

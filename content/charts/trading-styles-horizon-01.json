@@ -2,7 +2,7 @@
   "id": "trading-styles-horizon-01",
   "title": {
     "en": "Same Market, Different Holding Periods",
-    "bn": "একই বাজার, ভিন্ন ধরে রাখার সময়"
+    "bn": "একই market, ভিন্ন ধরে রাখার সময়"
   },
   "symbol": "EURUSD",
   "timeframe": "H1",
@@ -21,7 +21,7 @@
   ],
   "caption": {
     "en": "A scalper may hold a trade for minutes and aim for a few pips; a swing trader holds across days for a much larger move. The same price path serves both, with different stops, sizes and attention.",
-    "bn": "Scalper মিনিটের জন্য ধরে কয়েক pip চান; swing trader কয়েক দিন ধরে অনেক বড় move চান। একই দামের পথ দুজনেরই, কিন্তু stop, size ও মনোযোগ আলাদা।"
+    "bn": "Scalper মিনিটের জন্য ধরে কয়েক pip চান; swing trader কয়েক দিন ধরে অনেক বড় move চান। একই price-এর পথ দুজনেরই, কিন্তু stop, size ও মনোযোগ আলাদা।"
   },
   "notes": {
     "en": "Illustrative synthetic data.",

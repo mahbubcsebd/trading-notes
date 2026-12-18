@@ -30,7 +30,7 @@ Chart-এ দুটি রেখা আর একগাদা ছোট-বড�
 
 ## কেন এটি জরুরি
 
-- **Momentum-এর দিক বদল ধরে।** দাম এখনো ওপরে, কিন্তু গতি কমছে, এটি MACD-তে আগে ধরা পড়ে।
+- **Momentum-এর দিক বদল ধরে।** Price এখনো ওপরে, কিন্তু গতি কমছে, এটি MACD-তে আগে ধরা পড়ে।
 - **একটি indicator, তিনটি তথ্য।** দিক, গতি ও তার পরিবর্তন।
 - **ভুল ব্যবহারে ক্ষতি।** Range-এ crossover ক্রমাগত ক্ষতি করে।
 
@@ -57,20 +57,20 @@ Chart-এ দুটি রেখা আর একগাদা ছোট-বড�
 <Chart
   id="macd-cross-trend-01"
   height={460}
-  caption="EURUSD H4 (শিক্ষামূলক, কাল্পনিক উদাহরণ) — base-এর পরে দাম ওপরে ভাঙে এবং ৪৪ নম্বর candle-এ MACD line signal-এর ওপরে cross করে। Buy 1.0895, stop 1.0844, target 1.0997।"
+  caption="EURUSD H4 (শিক্ষামূলক, কাল্পনিক উদাহরণ) — base-এর পরে price ওপরে ভাঙে এবং ৪৪ নম্বর candle-এ MACD line signal-এর ওপরে cross করে। Buy 1.0895, stop 1.0844, target 1.0997।"
 />
 
 লক্ষ্য করুন:
 
 1. Histogram নেগেটিভ থেকে শূন্য পার করে পজিটিভ হয়েছে।
 2. Crossover শূন্য রেখার **নিচে** ঘটেছে (MACD −0.00042, signal −0.00059)। এর মানে downtrend-এর গতি কমে এখন উল্টো ঘুরছে।
-3. দামে ইতিমধ্যে higher low ও ওপরে ভাঙা দেখা যাচ্ছে। MACD সেটি নিশ্চিত করছে, একা সিদ্ধান্ত দিচ্ছে না।
+3. Price-এ ইতিমধ্যে higher low ও ওপরে ভাঙা দেখা যাচ্ছে। MACD সেটি নিশ্চিত করছে, একা সিদ্ধান্ত দিচ্ছে না।
 
 ## ধাপে ধাপে: MACD crossover trade
 
 <Steps>
 
-### ধাপ ১: দামে পরিবর্তনের চিহ্ন খুঁজুন
+### ধাপ ১: price-এ পরিবর্তনের চিহ্ন খুঁজুন
 
 Higher low, structure break বা level ধরে রাখা। MACD একা যথেষ্ট নয়।
 
@@ -96,11 +96,11 @@ Candle চলাকালীন histogram বদলায়। Close পর্�
 
 উপরের chart:
 
-- **কী দেখা যাচ্ছিল:** base থেকে ভেঙে দাম 1.0895, MACD ও signal দুটিই শূন্যের নিচে কিন্তু ওপরে উঠছে।
+- **কী দেখা যাচ্ছিল:** base থেকে ভেঙে price 1.0895, MACD ও signal দুটিই শূন্যের নিচে কিন্তু ওপরে উঠছে।
 - **Entry:** buy 1.0895 (৪৪ নম্বর)।
 - **Stop:** 1.0844, swing low-এর নিচে। ঝুঁকি 51 pip।
 - **Target:** 1.0997, ৫৯ নম্বর candle ছুঁয়েছে।
-- **শিক্ষা:** MACD crossover তখনই কাজ করেছে যখন দাম নিজেই ঘুরছিল।
+- **শিক্ষা:** MACD crossover তখনই কাজ করেছে যখন price নিজেই ঘুরছিল।
 
 (কাল্পনিক শিক্ষামূলক উদাহরণ। এটি real trade নয়, কোনো ফলই গ্যারান্টি নয়।)
 
@@ -109,10 +109,10 @@ Candle চলাকালীন histogram বদলায়। Close পর্�
 <Chart
   id="macd-range-whipsaw-01"
   height={460}
-  caption="EURUSD H4 (শিক্ষামূলক, কাল্পনিক উদাহরণ) — sideways বাজারে histogram শূন্যের কাছে ঘোরে, ৩৭, ৪৭, ৫৬, ৬৬ নম্বরে crossover।"
+  caption="EURUSD H4 (শিক্ষামূলক, কাল্পনিক উদাহরণ) — sideways market-এ histogram শূন্যের কাছে ঘোরে, ৩৭, ৪৭, ৫৬, ৬৬ নম্বরে crossover।"
 />
 
-- **কী দেখা যাচ্ছিল:** দাম 1.0830-1.0890 range-এ, histogram ছোট, শূন্য রেখার দুই পাশে দ্রুত বদলাচ্ছে।
+- **কী দেখা যাচ্ছিল:** Price 1.0830-1.0890 range-এ, histogram ছোট, শূন্য রেখার দুই পাশে দ্রুত বদলাচ্ছে।
 - **Signal:** ৩৭-এ sell 1.0847, ৪৭-এ buy 1.0861, ৫৬-এ sell 1.0854, ৬৬-এ buy 1.0857।
 - **ফল:** পরবর্তী cross-এ বন্ধ করলে −14, −7 ও −3 pip, মোট −24 pip, spread ও commission ছাড়া।
 - **কেন ব্যর্থ:** প্রতিবার signal আসার সময় swing প্রায় শেষ। ক্ষতি ছোট, কিন্তু spread যোগ করলে প্রতিটি হারে।
@@ -124,7 +124,7 @@ Candle চলাকালীন histogram বদলায়। Close পর্�
 
 | ভুল                               | কেন হয়                 | কী করবেন                       |
 | :-------------------------------- | :---------------------- | :----------------------------- |
-| প্রতিটি crossover-এ trade         | সহজ নিয়ম               | আগে দামে trend-এর চিহ্ন দেখুন  |
+| প্রতিটি crossover-এ trade         | সহজ নিয়ম               | আগে price-এ trend-এর চিহ্ন দেখুন  |
 | Candle চলাকালীন histogram-এ entry | তাড়া                   | close-এর অপেক্ষা করুন          |
 | Stop MACD-র ভিত্তিতে ঠিক করা      | indicator-কে সব মনে করা | swing low-এর নিচে বসান         |
 | Settings বদলানো                   | ভালো ফল খোঁজা           | 12-26-9 ধরে থাকুন              |
@@ -139,7 +139,7 @@ Candle চলাকালীন histogram বদলায়। Close পর্�
 
 <Callout type="tip">
   MACD-তেও [divergence](/bn/learn/07-technical-indicators/02-rsi-divergence)
-  দেখা যায়: দাম নতুন high, MACD নিচু high। একই নিয়ম, একই সতর্কতা।
+  দেখা যায়: price নতুন high, MACD নিচু high। একই নিয়ম, একই সতর্কতা।
 </Callout>
 
 <Callout type="warning">
@@ -159,7 +159,7 @@ Candle চলাকালীন histogram বদলায়। Close পর্�
 
 - MACD = EMA 12 − EMA 26; signal = তার EMA 9; histogram = দুইয়ের পার্থক্য।
 - Histogram গতি বাড়ছে না কমছে দেখায়।
-- Crossover কাজ করে যখন দামও ঘুরছে।
+- Crossover কাজ করে যখন price-ও ঘুরছে।
 - সমতল histogram ও ঘন ঘন cross মানে বাইরে থাকুন।
 
 </KeyTakeaways>
@@ -180,7 +180,7 @@ TradingView-এ MACD (12, 26, 9) বসান। একটি trend-এর অ�
 
 **১.** MACD line ও signal line-এর পার্থক্য, অর্থাৎ গতি বাড়ছে না কমছে।
 
-**২.** MACD পিছিয়ে থাকে এবং range-এ ঘন ঘন ভুল cross দেয়, তাই দামের structure-এর নিশ্চিতকরণ লাগে।
+**২.** MACD পিছিয়ে থাকে এবং range-এ ঘন ঘন ভুল cross দেয়, তাই price-এর structure-এর নিশ্চিতকরণ লাগে।
 
 **৩.** Histogram সমতল ও শূন্যের কাছে, ঘন ঘন cross।
 

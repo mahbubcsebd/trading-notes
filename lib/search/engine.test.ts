@@ -60,6 +60,11 @@ describe("tokenize", () => {
 });
 
 describe("search", () => {
+  it("maps an old Bangla spelling to the English keyword", () => {
+    const [result] = search(index, "ক্যান্ডেল");
+    expect(result.url).toBe("/bn/patterns/hammer");
+  });
+
   it("finds Bangla text by word prefix", () => {
     const [result] = search(index, "ঝুঁকি");
     expect(result.url).toBe("/bn/learn/risk");

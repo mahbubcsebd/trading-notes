@@ -29,12 +29,12 @@
   },
   "explanation": {
     "en": "A surprise relative to expectation moves price, and the drift after the spike shows the new direction.",
-    "bn": "প্রত্যাশার সঙ্গে ফারাকই দাম নাড়ায়। Spike-এর পরের ধীর চালই নতুন দিক দেখায়।"
+    "bn": "প্রত্যাশার সঙ্গে ফারাকই price নাড়ায়। Spike-এর পরের ধীর চালই নতুন দিক দেখায়।"
   },
   "keyTakeaways": [
     {
       "en": "Price reacts to the surprise, not the headline",
-      "bn": "দাম headline-এ নয়, প্রত্যাশার ফারাকে সাড়া দেয়"
+      "bn": "Price headline-এ নয়, প্রত্যাশার ফারাকে সাড়া দেয়"
     }
   ],
   "updatedAt": "2026-11-05T22:00:00Z",

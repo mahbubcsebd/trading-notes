@@ -2,7 +2,7 @@
   "id": "trendline-fakeout-01",
   "title": {
     "en": "Trendline Fakeout — Wick Below, Close Back Above",
-    "bn": "ট্রেন্ডলাইন ফেকআউট — উইক নিচে, ক্লোজ আবার উপরে"
+    "bn": "Trendline fakeout — wick নিচে, close আবার উপরে"
   },
   "symbol": "EURUSD",
   "timeframe": "H1",
@@ -19,7 +19,7 @@
   ],
   "caption": {
     "en": "Price pierces the line with a wick but closes back above it: not a real break.",
-    "bn": "প্রাইস উইক দিয়ে লাইন ভেদ করে কিন্তু আবার উপরে ক্লোজ: আসল ব্রেক নয়।"
+    "bn": "Price wick দিয়ে লাইন ভেদ করে কিন্তু আবার উপরে close: আসল ব্রেক নয়।"
   },
   "notes": {
     "en": "Illustrative synthetic data.",
@@ -220,16 +220,16 @@
   ],
   "explanation": {
     "en": "Candle 19 dips under the trendline but closes back above it. Traders who sold the wick are trapped; later candles continue up. Waiting for a body close beyond the line plus a failed retest avoids this trap.",
-    "bn": "১৯ নম্বর ক্যান্ডেল লাইনের নিচে নামলেও আবার উপরে ক্লোজ হয়েছে। যারা উইকে সেল নিয়েছিল তারা ফাঁদে পড়েছে; পরের ক্যান্ডেলগুলো আবার উপরে গেছে। লাইনের বাইরে বডি ক্লোজ ও ব্যর্থ রিটেস্টের জন্য অপেক্ষা করলে এই ফাঁদ এড়ানো যেত।"
+    "bn": "১৯ নম্বর candle লাইনের নিচে নামলেও আবার উপরে close হয়েছে। যারা wick-এ সেল নিয়েছিল তারা ফাঁদে পড়েছে; পরের candle-গুলো আবার উপরে গেছে। লাইনের বাইরে body close ও ব্যর্থ retest-এর জন্য অপেক্ষা করলে এই ফাঁদ এড়ানো যেত।"
   },
   "keyTakeaways": [
     {
       "en": "Wick break is not a real break",
-      "bn": "উইক ব্রেক মানে আসল ব্রেক নয়"
+      "bn": "Wick ব্রেক মানে আসল ব্রেক নয়"
     },
     {
       "en": "Wait for body close + retest",
-      "bn": "বডি ক্লোজ ও রিটেস্টের অপেক্ষা করুন"
+      "bn": "Body close ও retest-এর অপেক্ষা করুন"
     }
   ]
 }

@@ -32,7 +32,7 @@ meta = base_meta(
     "EURUSD", "H4", "bearish", "win",
     ["tweezer-top", "tweezer", "candlestick", "resistance", "pattern"],
     {"en": "Illustrative synthetic EURUSD H4: price rallies back to an old high. A bullish candle and the next bearish candle print matching highs just above the level; the second closes below the first one's open. A sell stop under the pair fills and price falls to 2R.",
-     "bn": "শিক্ষামূলক কাল্পনিক EURUSD H4: দাম আবার পুরোনো high-এ ফেরে। একটি bullish candle আর পরের bearish candle level-এর সামান্য উপরে একই high দেয়; দ্বিতীয়টা প্রথমটার open-এর নিচে close করে। জোড়ার নিচে sell stop fill হয়, দাম 2R পর্যন্ত নামে।"},
+     "bn": "শিক্ষামূলক কাল্পনিক EURUSD H4: price আবার পুরোনো high-এ ফেরে। একটি bullish candle আর পরের bearish candle level-এর সামান্য উপরে একই high দেয়; দ্বিতীয়টা প্রথমটার open-এর নিচে close করে। জোড়ার নিচে sell stop fill হয়, price 2R পর্যন্ত নামে।"},
     {"en": "Candle 5 makes the old high. Candles 11-14 rally back to it. Candle 15 runs to a high just above the level; candle 16 tests the same high within half a pip and closes below candle 15's open. A tweezer top that is also a bearish engulfing. Candle 17 breaks the low and fills the sell stop; the stop sits above the shared high.",
      "bn": "৫ নম্বর candle পুরোনো high বানায়। ১১-১৪ নম্বর আবার সেখানে ওঠে। ১৫ নম্বর level-এর সামান্য উপরে একটি high দেয়; ১৬ নম্বর আধা pip-এর মধ্যে একই high পরীক্ষা করে ১৫ নম্বরের open-এর নিচে close করে। Tweezer top, যা একই সঙ্গে bearish engulfing। ১৭ নম্বর low ভেঙে sell stop fill করে; stop যৌথ high-এর উপরে।"},
     [

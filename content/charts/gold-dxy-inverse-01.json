@@ -22,7 +22,7 @@
   ],
   "caption": {
     "en": "Synthetic XAUUSD H1 with a synthetic DXY pane. Gold is priced in dollars, so a stronger dollar tends to push gold lower.",
-    "bn": "কাল্পনিক XAUUSD H1, নিচে কাল্পনিক DXY। Gold ডলারে দামি হয়, তাই শক্তিশালী ডলার gold-কে নিচে ঠেলে।"
+    "bn": "কাল্পনিক XAUUSD H1, নিচে কাল্পনিক DXY। Gold-এর price ডলারে নির্ধারিত হয়, তাই শক্তিশালী ডলার gold-কে নিচে ঠেলে।"
   },
   "notes": {
     "en": "Illustrative synthetic data.",

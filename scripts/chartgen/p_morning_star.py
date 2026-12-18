@@ -43,7 +43,7 @@ meta = base_meta(
     "GBPUSD", "H1", "bullish", "win",
     ["morning-star", "candlestick", "three-candle", "support", "pattern"],
     {"en": "Illustrative synthetic GBPUSD H1: a long bearish candle into support, a doji that dips below it, then a long bullish candle closing about 72% into the first candle's body. Long at the third close, stop under the star; price reaches 2R.",
-     "bn": "শিক্ষামূলক কাল্পনিক GBPUSD H1: support পর্যন্ত লম্বা bearish candle, তার নিচে উঁকি দেওয়া একটি doji, তারপর প্রথম candle-এর body-র প্রায় 72% পর্যন্ত ওঠা লম্বা bullish candle। তৃতীয় close-এ long, stop star-এর নিচে; দাম 2R পর্যন্ত যায়।"},
+     "bn": "শিক্ষামূলক কাল্পনিক GBPUSD H1: support পর্যন্ত লম্বা bearish candle, তার নিচে উঁকি দেওয়া একটি doji, তারপর প্রথম candle-এর body-র প্রায় 72% পর্যন্ত ওঠা লম্বা bullish candle। তৃতীয় close-এ long, stop star-এর নিচে; price 2R পর্যন্ত যায়।"},
     {"en": "Candle 4 marks support. Candle 14 is a long bearish candle into it. Candle 15 is a doji that trades below support: the star. Candle 16 is a long bullish candle that closes about 72% back into candle 14's body. The three together form a morning doji star. Long at candle 16's close, stop under the star's low.",
      "bn": "৪ নম্বর candle support চিহ্নিত করে। ১৪ নম্বর সেখানে লম্বা bearish candle। ১৫ নম্বর একটি doji, support-এর নিচে যায়: star। ১৬ নম্বর লম্বা bullish candle, ১৪ নম্বরের body-র প্রায় 72% পর্যন্ত ফিরে close করে। তিনটি মিলে morning doji star। ১৬ নম্বরের close-এ long, stop star-এর low-এর নিচে।"},
     [

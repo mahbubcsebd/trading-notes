@@ -2,14 +2,14 @@
   "id": "tweezer-top-01",
   "title": {
     "en": "Tweezer Top Double Rejection at Resistance",
-    "bn": "EURUSD রেজিস্ট্যান্সে টুইজার টপ — ডাবল হাই রিজেকশন"
+    "bn": "EURUSD resistance-এ টুইজার টপ — ডাবল হাই rejection"
   },
   "symbol": "EURUSD",
   "timeframe": "H4",
   "bias": "bearish",
   "caption": {
     "en": "EURUSD forms identical highs at 1.0950 resistance, triggering a 160-pip decline.",
-    "bn": "১.০৯৫০ কী-রেজিস্ট্যান্সে হুবহু সমান জোড়া হাই তৈরি করে ১৬০ পিপসের ডাউনট্রেন্ড শুরু করে।"
+    "bn": "১.০৯৫০ কী-resistance-এ হুবহু সমান জোড়া হাই তৈরি করে ১৬০ pips-এর downtrend শুরু করে।"
   },
   "candles": [
     {
@@ -100,20 +100,20 @@
   ],
   "notes": {
     "en": "Two consecutive candles with identical highs at key resistance. First candle bullish, second candle bearish.",
-    "bn": "রেজিস্ট্যান্সে পরপর দুটি ক্যান্ডেলের হাই সমান। ১ম ক্যান্ডেল গ্রিন, ২য় ক্যান্ডেল রেড।"
+    "bn": "Resistance-এ পরপর দুটি candle-এর হাই সমান। ১ম candle গ্রিন, ২য় candle রেড।"
   },
   "explanation": {
     "en": "A Tweezer Top is a two-candle bearish reversal formation characterized by two consecutive candles hitting the exact same ceiling price. Candle 1 rallies into resistance. Candle 2 pushes to the exact same high, but meets immediate institutional selling pressure and closes down. The inability of buyers to push even a single pip higher confirms a distribution ceiling.",
-    "bn": "টুইজার টপ হলো দুই ক্যান্ডেলের বিয়ারিশ রিভার্সাল যেখানে পরপর দুটি ক্যান্ডেল হুবহু একই সর্বোচ্চ প্রাইস লেভেল টেস্ট করে। ১ম ক্যান্ডেল বায়ারদের শক্তিতে ওপরে উঠলেও ২য় ক্যান্ডেল একই হাই থেকে প্রচণ্ড সেলিং প্রেশারে নিচে নেমে লাল হয়ে ক্লোজ হয়। বায়ারদের আর ১ পিপও ওপরে তুলতে না পারা প্রমাণ করে সিলিংয়ে সেলাররা দাঁড়িয়ে আছে।"
+    "bn": "টুইজার টপ হলো দুই candle-এর bearish reversal যেখানে পরপর দুটি candle হুবহু একই সর্বোচ্চ price level টেস্ট করে। ১ম candle বায়ারদের শক্তিতে ওপরে উঠলেও ২য় candle একই হাই থেকে প্রচণ্ড সেলিং প্রেশারে নিচে নেমে লাল হয়ে close হয়। বায়ারদের আর ১ pip-ও ওপরে তুলতে না পারা প্রমাণ করে সিলিংয়ে seller-রা দাঁড়িয়ে আছে।"
   },
   "keyTakeaways": [
     {
       "en": "Twin highs at resistance show heavy limit sell orders waiting to absorb buy momentum.",
-      "bn": "রেজিস্ট্যান্সে জোড়া হাই প্রমাণ করে সেখানে বিপুল পরিমাণ লিমিট সেল অর্ডার অপেক্ষা করছিল।"
+      "bn": "Resistance-এ জোড়া হাই প্রমাণ করে সেখানে বিপুল পরিমাণ লিমিট সেল অর্ডার অপেক্ষা করছিল।"
     },
     {
       "en": "Enter short on Candle 2 close with stop loss placed with a 3-pip buffer above the twin highs.",
-      "bn": "২য় ক্যান্ডেল ক্লোজে সেল এন্ট্রি নিন এবং টুইন হাইয়ের ৩ পিপস ওপরে স্টপ লস রাখুন।"
+      "bn": "২য় candle close-এ সেল entry নিন এবং টুইন হাইয়ের ৩ pips ওপরে stop loss রাখুন।"
     }
   ],
   "entry": 1.093,

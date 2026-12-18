@@ -21,7 +21,7 @@
   ],
   "caption": {
     "en": "Same reconstruction. Buying at 2347.36 just after the spike, stop 12 points below, is stopped on the pullback, and then price rises further without the trader.",
-    "bn": "একই পুনর্গঠন। Spike-এর ঠিক পরে 2347.36-এ buy, 12 পয়েন্ট নিচে stop, pullback-এ stop খায়; তারপর দাম আরও ওঠে, trader ছাড়াই।"
+    "bn": "একই পুনর্গঠন। Spike-এর ঠিক পরে 2347.36-এ buy, 12 পয়েন্ট নিচে stop, pullback-এ stop খায়; তারপর price আরও ওঠে, trader ছাড়াই।"
   },
   "notes": {
     "en": "Illustrative synthetic data.",
@@ -29,12 +29,12 @@
   },
   "explanation": {
     "en": "Chasing after a shock puts the entry at the worst price for the stop, and normal pullbacks hit it.",
-    "bn": "ধাক্কার পর ধাওয়ায় entry stop-এর জন্য সবচেয়ে খারাপ দামে পড়ে, স্বাভাবিক pullback-ই তা ছুঁয়ে ফেলে।"
+    "bn": "ধাক্কার পর ধাওয়ায় entry stop-এর জন্য সবচেয়ে খারাপ price-এ পড়ে, স্বাভাবিক pullback-ই তা ছুঁয়ে ফেলে।"
   },
   "keyTakeaways": [
     {
       "en": "Being right about the direction is not enough; the entry price matters",
-      "bn": "দিক ঠিক হওয়া যথেষ্ট নয়; entry-র দামও গুরুত্বপূর্ণ"
+      "bn": "দিক ঠিক হওয়া যথেষ্ট নয়; entry-র price-ও গুরুত্বপূর্ণ"
     }
   ],
   "updatedAt": "2026-11-05T22:00:00Z",

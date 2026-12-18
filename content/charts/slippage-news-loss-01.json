@@ -2,7 +2,7 @@
   "id": "slippage-news-loss-01",
   "title": {
     "en": "Slippage: Stop Filled Far From Its Price",
-    "bn": "Slippage: stop তার দাম থেকে অনেক দূরে fill হয়েছে"
+    "bn": "Slippage: stop তার price থেকে অনেক দূরে fill হয়েছে"
   },
   "symbol": "EURUSD",
   "timeframe": "H1",
@@ -29,7 +29,7 @@
   },
   "explanation": {
     "en": "A stop is a request to close at the next available price, not a guaranteed price.",
-    "bn": "Stop মানে পরের পাওয়া দামে বন্ধ করার অনুরোধ, নির্দিষ্ট দামের নিশ্চয়তা নয়।"
+    "bn": "Stop মানে পরের পাওয়া price-এ বন্ধ করার অনুরোধ, নির্দিষ্ট price-এর নিশ্চয়তা নয়।"
   },
   "keyTakeaways": [
     {

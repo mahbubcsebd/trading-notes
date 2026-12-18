@@ -21,7 +21,7 @@
   ],
   "caption": {
     "en": "Every rule was met: breakout close, retest, stop 30 pips, risk 1%. A brief dip to 1.0932 still hit the stop, and price then rallied without the trader. The loss is -1R, a cost of doing business.",
-    "bn": "প্রতিটি নিয়ম মিলেছিল: breakout close, retest, stop 30 pip, ঝুঁকি 1%। 1.0932 পর্যন্ত ক্ষণিক নামায় stop লাগে, তারপর দাম trader ছাড়াই উঠে যায়। -1R ব্যবসার স্বাভাবিক খরচ।"
+    "bn": "প্রতিটি নিয়ম মিলেছিল: breakout close, retest, stop 30 pip, ঝুঁকি 1%। 1.0932 পর্যন্ত ক্ষণিক নামায় stop লাগে, তারপর price trader ছাড়াই উঠে যায়। -1R ব্যবসার স্বাভাবিক খরচ।"
   },
   "notes": {
     "en": "Illustrative synthetic data.",

@@ -24,7 +24,7 @@ meta = base_meta(
     "GBPUSD", "D1", "bullish", "win",
     ["inside-bar", "price-action", "continuation", "trend", "pattern"],
     {"en": "Illustrative synthetic GBPUSD D1: in a steady uptrend, a strong bullish mother bar is followed by a smaller bar entirely inside its range. The next day breaks the inside bar's high, filling a buy stop in the trend direction; price reaches 2R.",
-     "bn": "শিক্ষামূলক কাল্পনিক GBPUSD D1: একটানা uptrend-এ একটি শক্তিশালী bullish mother bar, তারপর একটি ছোট bar পুরোটা তার range-এর ভেতরে। পরের দিন inside bar-এর high ভাঙে, trend-এর দিকে buy stop fill হয়; দাম 2R পর্যন্ত যায়।"},
+     "bn": "শিক্ষামূলক কাল্পনিক GBPUSD D1: একটানা uptrend-এ একটি শক্তিশালী bullish mother bar, তারপর একটি ছোট bar পুরোটা তার range-এর ভেতরে। পরের দিন inside bar-এর high ভাঙে, trend-এর দিকে buy stop fill হয়; price 2R পর্যন্ত যায়।"},
     {"en": "Candles 0-6 are an uptrend. Candle 7 is a large bullish mother bar. Candle 8's high and low both sit inside candle 7's range: an inside bar, a pause after the push. Candle 9 breaks the inside bar high and fills the buy stop; the stop sits below the inside bar low.",
      "bn": "০-৬ নম্বর candle uptrend। ৭ নম্বর বড় bullish mother bar। ৮ নম্বরের high আর low দুটোই ৭ নম্বরের range-এর ভেতরে: inside bar, ধাক্কার পরের বিরতি। ৯ নম্বর inside bar-এর high ভেঙে buy stop fill করে; stop inside bar-এর low-এর নিচে।"},
     [
@@ -71,7 +71,7 @@ meta = base_meta(
     "XAUUSD", "H1", "bullish", "loss",
     ["inside-bar", "price-action", "fail", "fakey", "false-breakout", "pattern"],
     {"en": "Illustrative synthetic XAUUSD H1: an inside bar forms right under an old high. A buy stop above it fills when price pokes above the high, but the candle closes back inside the range. The next candle breaks the inside bar low and the stop goes: a fakey.",
-     "bn": "শিক্ষামূলক কাল্পনিক XAUUSD H1: পুরোনো high-এর ঠিক নিচে একটি inside bar। দাম high-এর উপরে উঁকি দিলে buy stop fill হয়, কিন্তু candle আবার range-এর ভেতরে close করে। পরের candle inside bar-এর low ভাঙে, stop যায়: fakey।"},
+     "bn": "শিক্ষামূলক কাল্পনিক XAUUSD H1: পুরোনো high-এর ঠিক নিচে একটি inside bar। Price high-এর উপরে উঁকি দিলে buy stop fill হয়, কিন্তু candle আবার range-এর ভেতরে close করে। পরের candle inside bar-এর low ভাঙে, stop যায়: fakey।"},
     {"en": "Candle 5 leaves an old high. Candle 12 is a mother bar into it; candle 13 is an inside bar just under the level. Candle 14 breaks above the inside bar and the old high, fills the buy stop, then closes back inside: a false break. Candle 15 breaks the inside bar low and takes the stop. Traders call this a fakey, and it often trades the other way.",
      "bn": "৫ নম্বর candle একটি পুরোনো high রেখে যায়। ১২ নম্বর সেখানে mother bar; ১৩ নম্বর level-এর ঠিক নিচে inside bar। ১৪ নম্বর inside bar আর পুরোনো high-এর উপরে উঠে buy stop fill করে, তারপর আবার ভেতরে close করে: ভুয়া break। ১৫ নম্বর inside bar-এর low ভেঙে stop নেয়। Trader-রা একে fakey বলে, আর এটা প্রায়ই উল্টো দিকে যায়।"},
     [

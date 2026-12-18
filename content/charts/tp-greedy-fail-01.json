@@ -21,7 +21,7 @@
   ],
   "caption": {
     "en": "Buy 1.0900, stop 1.0870, target 1.1000. Price reaches about +2R, but the trader waits for the full target. Price reverses and hits the stop.",
-    "bn": "Buy 1.0900, stop 1.0870, target 1.1000। দাম প্রায় +2R ছোঁয়, কিন্তু trader পুরো target-এর অপেক্ষায়। দাম উল্টে stop ছুঁয়েছে।"
+    "bn": "Buy 1.0900, stop 1.0870, target 1.1000। Price প্রায় +2R ছোঁয়, কিন্তু trader পুরো target-এর অপেক্ষায়। Price উল্টে stop ছুঁয়েছে।"
   },
   "notes": {
     "en": "Illustrative synthetic data.",

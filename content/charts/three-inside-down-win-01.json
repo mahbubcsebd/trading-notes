@@ -22,11 +22,11 @@
   "lessonSlugs": [],
   "caption": {
     "en": "Illustrative synthetic USDJPY H1: a long bullish candle into an old high, a small red harami inside it, then a third candle closing below the first candle's open. Short at the third close, stop above the mother's high; price falls to the target just above the swing low.",
-    "bn": "শিক্ষামূলক কাল্পনিক USDJPY H1: পুরোনো high পর্যন্ত একটি লম্বা bullish candle, তার ভেতরে ছোট লাল harami, তারপর তৃতীয় candle প্রথমটার open-এর নিচে close করে। তৃতীয় close-এ short, stop mother-এর high-এর উপরে; দাম swing low-এর ঠিক উপরের target পর্যন্ত নামে।"
+    "bn": "শিক্ষামূলক কাল্পনিক USDJPY H1: পুরোনো high পর্যন্ত একটি লম্বা bullish candle, তার ভেতরে ছোট লাল harami, তারপর তৃতীয় candle প্রথমটার open-এর নিচে close করে। তৃতীয় close-এ short, stop mother-এর high-এর উপরে; price swing low-এর ঠিক উপরের target পর্যন্ত নামে।"
   },
   "notes": {
     "en": "Illustrative synthetic data, not a real market record.",
-    "bn": "শিক্ষামূলক কাল্পনিক ডেটা, বাস্তব মার্কেটের রেকর্ড নয়।"
+    "bn": "শিক্ষামূলক কাল্পনিক ডেটা, বাস্তব market-এর রেকর্ড নয়।"
   },
   "updatedAt": "2026-11-06T12:00:00Z",
   "annotations": [

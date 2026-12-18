@@ -1,5 +1,5 @@
 ---
-title: "MT5 ও TradingView Setup: প্রথম সেটআপ ও নিরাপত্তা-সেটিংস"
+title: "MT5 ও TradingView Setup: প্রথম setup ও নিরাপত্তা-সেটিংস"
 description: "MetaTrader 5 ও TradingView কী কাজে লাগে, প্রথমবার কীভাবে chart সাজাবেন, alert বসাবেন, order দেওয়ার আগে কোন সেটিংস পরীক্ষা করবেন, আর lot ভুলের মতো সাধারণ বিপদ।"
 level: beginner
 tags: [mt5, tradingview, platform, setup, alerts, safety]
@@ -13,21 +13,21 @@ sources:
 updated: 2026-11-05
 ---
 
-# MT5 ও TradingView Setup: প্রথম সেটআপ ও নিরাপত্তা-সেটিংস
+# MT5 ও TradingView Setup: প্রথম setup ও নিরাপত্তা-সেটিংস
 
 Platform আপনার কাজের টেবিল। অগোছালো টেবিলে কাজ ধীর হয়, ভুল বোতামে চাপ পড়ে। প্রথম দিনে একটু সময় দিয়ে সাজালে পরে বছরভর সুবিধা। এই পাঠ সাধারণ ধাপ দেয়; মেনুর নাম সংস্করণ ও অ্যাপ অনুযায়ী কিছুটা আলাদা হতে পারে।
 
 ## এই লেখা পড়ে আপনি যা পারবেন
 
 - **MT5 ও TradingView-এর ভূমিকা** আলাদা করতে পারবেন।
-- **প্রথম chart সেটআপ** করতে পারবেন।
+- **প্রথম chart setup** করতে পারবেন।
 - **Alert** বসাতে পারবেন।
 - **Order-এর আগে নিরাপত্তা-সেটিংস** মিলিয়ে নিতে পারবেন।
 
 ## কেন এটি জরুরি
 
 - **ভুল সেটিংসে আসল ক্ষতি।** ভুল lot, ভুল symbol, ভুল দিক, সবই একটি বোতামের ব্যাপার।
-- **দক্ষ সেটআপ মনোযোগ বাঁচায়।** Alert থাকলে চার্টের সামনে বসে থাকতে হয় না।
+- **দক্ষ setup মনোযোগ বাঁচায়।** Alert থাকলে chart-এর সামনে বসে থাকতে হয় না।
 - **[Order Types](/bn/learn/02-broker-platform-setup/04-order-types) ও risk-হিসাব প্রয়োগের জায়গা।**
 
 পূর্বশর্ত: [Demo vs Live](/bn/learn/02-broker-platform-setup/02-demo-vs-live-account)।
@@ -37,13 +37,13 @@ Platform আপনার কাজের টেবিল। অগোছাল�
 | বিষয়   | MetaTrader 5 (MT5)                        | TradingView                                |
 | :------ | :---------------------------------------- | :----------------------------------------- |
 | মূল কাজ | Broker-এর সঙ্গে সরাসরি trading, EA চালানো | উন্নত chart, বিশ্লেষণ, alert, ভাবনা শেয়ার |
-| Order   | সরাসরি broker-এ                           | সমর্থিত broker সংযুক্ত করলে চার্ট থেকে     |
+| Order   | সরাসরি broker-এ                           | সমর্থিত broker সংযুক্ত করলে chart থেকে     |
 | শক্তি   | Execution, স্বয়ংক্রিয়করণ                | Chart-এর মান, drawing tools, সহজ alert     |
 | সীমা    | Chart অপেক্ষাকৃত সরল                      | সব broker সমর্থিত নয়                      |
 
 অনেকে TradingView-এ বিশ্লেষণ করে MT5-এ order দেন। দুটোই ঠিক; ঠিক আপনার সুবিধামতো।
 
-## প্রথম সেটআপ: সাধারণ ধাপ
+## প্রথম setup: সাধারণ ধাপ
 
 **MT5:**
 
@@ -57,20 +57,20 @@ Platform আপনার কাজের টেবিল। অগোছাল�
 
 1. Symbol (যেমন EURUSD) ও timeframe বাছুন।
 2. Drawing tools দিয়ে swing, level চিহ্নিত করুন।
-3. **Alert** বসান (দাম একটি level ছুঁলে বা ভাঙলে)।
+3. **Alert** বসান (price একটি level ছুঁলে বা ভাঙলে)।
 4. Broker সংযোগ থাকলে trading panel চালু করুন, তবে প্রথমে demo।
 
 ## Chart-এ কেমন দেখায়
 
-আপনার সাজানো chart-এ থাকবে: পরিষ্কার candle, সামান্য indicator, level-এর রেখা, আর alert-এর চিহ্ন। নিচের chart-এ একটি পরিষ্কার সেটআপের নমুনা: শুধু swing ও প্রয়োজনীয় level।
+আপনার সাজানো chart-এ থাকবে: পরিষ্কার candle, সামান্য indicator, level-এর রেখা, আর alert-এর চিহ্ন। নিচের chart-এ একটি পরিষ্কার setup-এর নমুনা: শুধু swing ও প্রয়োজনীয় level।
 
 <Chart
   id="chart-reading-trend-01"
   height={440}
-  caption="EURUSD H1 (শিক্ষামূলক, কাল্পনিক উদাহরণ) — পরিষ্কার সেটআপ: শুধু candle ও swing চিহ্ন। অতিরিক্ত indicator নেই, তাই সিদ্ধান্ত সহজ।"
+  caption="EURUSD H1 (শিক্ষামূলক, কাল্পনিক উদাহরণ) — পরিষ্কার setup: শুধু candle ও swing চিহ্ন। অতিরিক্ত indicator নেই, তাই সিদ্ধান্ত সহজ।"
 />
 
-## ধাপে ধাপে: নিরাপদ সেটআপ
+## ধাপে ধাপে: নিরাপদ setup
 
 <Steps>
 
@@ -99,7 +99,7 @@ Symbol ঠিক? দিক ঠিক? **Lot ঠিক?** Stop ও target বস
 ## উদাহরণ ১: যখন কাজ করে (কাল্পনিক)
 
 - **কী করলেন:** Trader TradingView-এ level চিহ্নিত করে alert বসালেন; MT5 demo-তে সংযুক্ত রাখলেন।
-- **চলাকালীন:** Alert বাজল; তিনি চার্ট খুলে checklist মেলালেন; MT5-এ order দিলেন, lot ও stop দ্বিতীয়বার দেখে।
+- **চলাকালীন:** Alert বাজল; তিনি chart খুলে checklist মেলালেন; MT5-এ order দিলেন, lot ও stop দ্বিতীয়বার দেখে।
 - **ফল:** পরিকল্পিত 1% ঝুঁকিতেই trade।
 - **শিক্ষা:** Alert মনোযোগ বাঁচায়, দ্বিতীয়বার দেখা ভুল ধরে।
 

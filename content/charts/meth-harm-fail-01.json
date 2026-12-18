@@ -2,7 +2,7 @@
   "id": "meth-harm-fail-01",
   "title": {
     "en": "Bearish Bat fails: price runs through X",
-    "bn": "Bearish Bat ব্যর্থ: দাম X পেরিয়ে যায়"
+    "bn": "Bearish Bat ব্যর্থ: price X পেরিয়ে যায়"
   },
   "symbol": "XAUUSD",
   "timeframe": "H1",
@@ -22,11 +22,11 @@
   ],
   "caption": {
     "en": "XAUUSD H1 (synthetic): textbook Bat ratios, sell at D (2410.9), but buying keeps going; price breaks X and the stop at 2424.0 is hit.",
-    "bn": "XAUUSD H1 (কাল্পনিক): বইয়ের মতো Bat ratio, D-তে (2410.9) sell, কিন্তু কেনা থামে না; দাম X ভাঙে, 2424.0-এ stop লাগে।"
+    "bn": "XAUUSD H1 (কাল্পনিক): বইয়ের মতো Bat ratio, D-তে (2410.9) sell, কিন্তু কেনা থামে না; price X ভাঙে, 2424.0-এ stop লাগে।"
   },
   "notes": {
     "en": "Illustrative synthetic data (incl. synthetic tick volume), not a real market record.",
-    "bn": "শিক্ষামূলক কাল্পনিক ডেটা (tick volume-ও কাল্পনিক), বাস্তব মার্কেটের রেকর্ড নয়।"
+    "bn": "শিক্ষামূলক কাল্পনিক ডেটা (tick volume-ও কাল্পনিক), বাস্তব market-এর রেকর্ড নয়।"
   },
   "updatedAt": "2026-11-07T12:00:00Z",
   "annotations": [
@@ -103,7 +103,7 @@
   ],
   "explanation": {
     "en": "Perfect ratios are not a reason for price to turn. The trend context was strongly up.",
-    "bn": "নিখুঁত ratio দাম ঘোরার কারণ নয়। Trend-এর প্রেক্ষাপট ছিল জোরালো ওপরে।"
+    "bn": "নিখুঁত ratio price ঘোরার কারণ নয়। Trend-এর প্রেক্ষাপট ছিল জোরালো ওপরে।"
   },
   "keyTakeaways": [
     {

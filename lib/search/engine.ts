@@ -1,3 +1,4 @@
+import { LEGACY_TERM_ALIASES } from "./legacy-aliases";
 import { normalize, tokenize } from "./tokenize";
 
 export type SearchSection = "learn" | "patterns" | "glossary" | "notes";
@@ -204,12 +205,21 @@ function scoreCandidates(
   return scored;
 }
 
+/** Map an old Bangla spelling (সাপোর্ট) to its English keyword. */
+function expandLegacyToken(token: string): string[] {
+  const alias = LEGACY_TERM_ALIASES[token];
+  return alias ? tokenize(alias) : [token];
+}
+
 export function search(
   index: SearchIndex,
   query: string,
   limit: number = DEFAULT_RESULT_LIMIT,
 ): SearchResult[] {
-  const tokens = [...new Set(tokenize(query))].slice(0, MAX_QUERY_TOKENS);
+  const tokens = [...new Set(tokenize(query).flatMap(expandLegacyToken))].slice(
+    0,
+    MAX_QUERY_TOKENS,
+  );
   if (tokens.length === 0) return [];
 
   const matches = tokens.map((t) => matchToken(index, t));

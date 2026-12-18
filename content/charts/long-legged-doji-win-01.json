@@ -22,11 +22,11 @@
   "lessonSlugs": [],
   "caption": {
     "en": "Illustrative synthetic USDJPY H4: price breaks out of a range, pulls back to the old ceiling and prints a long-legged doji there. The next candle closes above the doji high, filling a buy stop in the trend direction. Price reaches the target under the swing high.",
-    "bn": "শিক্ষামূলক কাল্পনিক USDJPY H4: দাম range ভেঙে উপরে যায়, পুরোনো ceiling-এ ফিরে সেখানে একটি long-legged doji দেয়। পরের candle doji-র high-এর উপরে close করে, trend-এর দিকে buy stop fill হয়। দাম swing high-এর নিচের target পর্যন্ত যায়।"
+    "bn": "শিক্ষামূলক কাল্পনিক USDJPY H4: price range ভেঙে উপরে যায়, পুরোনো ceiling-এ ফিরে সেখানে একটি long-legged doji দেয়। পরের candle doji-র high-এর উপরে close করে, trend-এর দিকে buy stop fill হয়। Price swing high-এর নিচের target পর্যন্ত যায়।"
   },
   "notes": {
     "en": "Illustrative synthetic data, not a real market record.",
-    "bn": "শিক্ষামূলক কাল্পনিক ডেটা, বাস্তব মার্কেটের রেকর্ড নয়।"
+    "bn": "শিক্ষামূলক কাল্পনিক ডেটা, বাস্তব market-এর রেকর্ড নয়।"
   },
   "updatedAt": "2026-11-06T12:00:00Z",
   "annotations": [
@@ -75,7 +75,7 @@
   ],
   "explanation": {
     "en": "Candles 0-6 range under a ceiling; candle 7 breaks out. Candles 13-16 pull back to the old ceiling, now support. Candle 17 is a long-legged doji: almost no body, long wicks both ways. Candle 18 closes above its high and fills the buy stop. The stop sits below the lower wick; price reaches the target just under the swing high (about 1.7R).",
-    "bn": "০-৬ নম্বর candle একটি ceiling-এর নিচে range; ৭ নম্বর তা ভাঙে। ১৩-১৬ নম্বর পুরোনো ceiling-এ ফেরে, যা এখন support। ১৭ নম্বর long-legged doji: body প্রায় নেই, দুই দিকে লম্বা wick। ১৮ নম্বর তার high-এর উপরে close করে buy stop fill করে। Stop নিচের wick-এর নিচে; দাম swing high-এর নিচের target পর্যন্ত যায়।"
+    "bn": "০-৬ নম্বর candle একটি ceiling-এর নিচে range; ৭ নম্বর তা ভাঙে। ১৩-১৬ নম্বর পুরোনো ceiling-এ ফেরে, যা এখন support। ১৭ নম্বর long-legged doji: body প্রায় নেই, দুই দিকে লম্বা wick। ১৮ নম্বর তার high-এর উপরে close করে buy stop fill করে। Stop নিচের wick-এর নিচে; price swing high-এর নিচের target পর্যন্ত যায়।"
   },
   "keyTakeaways": [
     {

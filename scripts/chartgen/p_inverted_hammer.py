@@ -30,9 +30,9 @@ meta = base_meta(
     "EURUSD", "D1", "bullish", "win",
     ["inverted-hammer", "candlestick", "support", "confirmation", "pattern"],
     {"en": "Illustrative synthetic EURUSD D1: price falls back to a support that held once and prints an inverted hammer. The next candle closes above the inverted hammer high; the long is taken on that close. Price rallies to 2R.",
-     "bn": "শিক্ষামূলক কাল্পনিক EURUSD D1: দাম আগে একবার ধরে রাখা support-এ ফিরে একটি inverted hammer দেয়। পরের candle inverted hammer-এর high-এর উপরে close করে; সেই close-এ long। দাম 2R পর্যন্ত ওঠে।"},
+     "bn": "শিক্ষামূলক কাল্পনিক EURUSD D1: price আগে একবার ধরে রাখা support-এ ফিরে একটি inverted hammer দেয়। পরের candle inverted hammer-এর high-এর উপরে close করে; সেই close-এ long। Price 2R পর্যন্ত ওঠে।"},
     {"en": "Candle 4 marks support. Candles 10-14 fall back to it. Candle 15 is an inverted hammer: small body at the bottom, upper wick about five times the body, almost no lower wick. Candle 16 closes above its high, the confirmation. Long on that close, stop under the inverted hammer low; price reaches 2R.",
-     "bn": "৪ নম্বর candle support চিহ্নিত করে। ১০-১৪ নম্বর আবার সেখানে নামে। ১৫ নম্বর inverted hammer: নিচে ছোট body, উপরের wick body-র প্রায় পাঁচ গুণ, নিচে wick প্রায় নেই। ১৬ নম্বর তার high-এর উপরে close করে, এটাই confirmation। সেই close-এ long, stop inverted hammer-এর low-এর নিচে; দাম 2R পর্যন্ত যায়।"},
+     "bn": "৪ নম্বর candle support চিহ্নিত করে। ১০-১৪ নম্বর আবার সেখানে নামে। ১৫ নম্বর inverted hammer: নিচে ছোট body, উপরের wick body-র প্রায় পাঁচ গুণ, নিচে wick প্রায় নেই। ১৬ নম্বর তার high-এর উপরে close করে, এটাই confirmation। সেই close-এ long, stop inverted hammer-এর low-এর নিচে; price 2R পর্যন্ত যায়।"},
     [
         hline(support, "Support", BLUE),
         marker(4, "1st touch"),
@@ -77,6 +77,6 @@ meta = base_meta(
         hline(stop, "Stop", RED),
         hline(target, "Target 2R", GREEN),
     ],
-    {"en": "Mid-downtrend, an upper wick is sellers rejecting higher prices", "bn": "Downtrend-এর মাঝে উপরের wick মানে sellers উপরের দাম ফিরিয়ে দিয়েছে"},
+    {"en": "Mid-downtrend, an upper wick is sellers rejecting higher prices", "bn": "Downtrend-এর মাঝে উপরের wick মানে sellers উপরের price ফিরিয়ে দিয়েছে"},
 )
 save(meta, b, trade=dict(entry=entry, stop=stop, target=target, side="long", trigger_index=9, expect="loss"))

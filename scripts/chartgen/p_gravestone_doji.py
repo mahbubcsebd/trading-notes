@@ -29,9 +29,9 @@ meta = base_meta(
     "GBPUSD", "H1", "bearish", "win",
     ["gravestone-doji", "doji", "candlestick", "resistance", "pattern"],
     {"en": "Illustrative synthetic GBPUSD H1: price rallies back to an old high and prints a gravestone doji whose upper wick pokes above the level. The next candle closes below it, filling a sell stop. Price falls to 2R.",
-     "bn": "শিক্ষামূলক কাল্পনিক GBPUSD H1: দাম আবার পুরোনো high-এ ফিরে একটি gravestone doji দেয়, যার উপরের wick level-এর ওপারে উঁকি দেয়। পরের candle তার নিচে close করে sell stop fill করে। দাম 2R পর্যন্ত নামে।"},
+     "bn": "শিক্ষামূলক কাল্পনিক GBPUSD H1: price আবার পুরোনো high-এ ফিরে একটি gravestone doji দেয়, যার উপরের wick level-এর ওপারে উঁকি দেয়। পরের candle তার নিচে close করে sell stop fill করে। Price 2R পর্যন্ত নামে।"},
     {"en": "Candle 5 makes the old high. Candles 11-15 rally back under it. Candle 16 is a gravestone doji: open, low and close almost equal, a long upper wick above the old high. Candle 17 closes below its low and fills the sell stop. The stop sits above the wick high; price reaches 2R.",
-     "bn": "৫ নম্বর candle পুরোনো high বানায়। ১১-১৫ নম্বর তার নিচে ফিরে আসে। ১৬ নম্বর gravestone doji: open, low আর close প্রায় সমান, পুরোনো high-এর উপরে লম্বা উপরের wick। ১৭ নম্বর তার low-এর নিচে close করে sell stop fill করে। Stop wick-এর high-এর উপরে; দাম 2R পর্যন্ত নামে।"},
+     "bn": "৫ নম্বর candle পুরোনো high বানায়। ১১-১৫ নম্বর তার নিচে ফিরে আসে। ১৬ নম্বর gravestone doji: open, low আর close প্রায় সমান, পুরোনো high-এর উপরে লম্বা উপরের wick। ১৭ নম্বর তার low-এর নিচে close করে sell stop fill করে। Stop wick-এর high-এর উপরে; price 2R পর্যন্ত নামে।"},
     [
         hline(res, "Old high (resistance)", BLUE),
         marker(5, "Old high", below=False),
@@ -70,7 +70,7 @@ meta = base_meta(
     "XAUUSD", "H1", "bearish", "loss",
     ["gravestone-doji", "doji", "candlestick", "fail", "trend", "pattern"],
     {"en": "Illustrative synthetic XAUUSD H1: inside a strong uptrend, a gravestone doji forms at a minor high and the next candle confirms. The short fills, but price holds above the last higher low and the uptrend runs through the stop.",
-     "bn": "শিক্ষামূলক কাল্পনিক XAUUSD H1: শক্তিশালী uptrend-এর ভেতরে একটি ছোট high-এ gravestone doji, পরের candle confirm-ও করে। Short fill হয়, কিন্তু দাম শেষ higher low-এর উপরে টিকে থাকে আর uptrend stop ভেঙে এগোয়।"},
+     "bn": "শিক্ষামূলক কাল্পনিক XAUUSD H1: শক্তিশালী uptrend-এর ভেতরে একটি ছোট high-এ gravestone doji, পরের candle confirm-ও করে। Short fill হয়, কিন্তু price শেষ higher low-এর উপরে টিকে থাকে আর uptrend stop ভেঙে এগোয়।"},
     {"en": "Candles 0-7 are a strong uptrend; candles 8-10 leave a higher low. Candle 14 is a clean gravestone doji at a minor high, and candle 15 closes below it. But the higher low is close below the entry, so the 2R target lies past real support. Candle 16 stalls and the trend resumes through the stop.",
      "bn": "০-৭ নম্বর candle শক্তিশালী uptrend; ৮-১০ নম্বর একটি higher low রেখে যায়। ১৪ নম্বর একটি ছোট high-এ পরিষ্কার gravestone doji, ১৫ নম্বর তার নিচে close করে। কিন্তু higher low entry-র খুব কাছে নিচে, তাই 2R target আসল support-এর ওপারে। ১৬ নম্বর থেমে যায়, trend stop ভেঙে আবার চলে।"},
     [

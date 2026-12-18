@@ -21,11 +21,11 @@
   "lessonSlugs": [],
   "caption": {
     "en": "Illustrative synthetic GBPUSD H4: a hammer forms after five large bearish candles with no support nearby. The next candle pokes above the hammer high and fills the entry, then closes weak. Price breaks the hammer low.",
-    "bn": "শিক্ষামূলক কাল্পনিক GBPUSD H4: কাছে কোনো support নেই, পাঁচটি বড় bearish candle-এর পর hammer। পরের candle-এর wick hammer high ছুঁয়ে entry fill করে, কিন্তু দুর্বল close দেয়। এরপর দাম hammer low ভাঙে।"
+    "bn": "শিক্ষামূলক কাল্পনিক GBPUSD H4: কাছে কোনো support নেই, পাঁচটি বড় bearish candle-এর পর hammer। পরের candle-এর wick hammer high ছুঁয়ে entry fill করে, কিন্তু দুর্বল close দেয়। এরপর price hammer low ভাঙে।"
   },
   "notes": {
     "en": "Illustrative synthetic data, not a real market record.",
-    "bn": "শিক্ষামূলক কাল্পনিক ডেটা, বাস্তব মার্কেটের রেকর্ড নয়।"
+    "bn": "শিক্ষামূলক কাল্পনিক ডেটা, বাস্তব market-এর রেকর্ড নয়।"
   },
   "updatedAt": "2026-11-06T12:00:00Z",
   "annotations": [
@@ -67,7 +67,7 @@
   ],
   "explanation": {
     "en": "Candles 5-9 are large bearish candles: strong selling momentum. Candle 10 is a valid hammer by shape, but it has no level under it. Candle 11 fills the buy stop with a wick and closes below the hammer close. Candle 13 breaks the stop. Price only finds support much lower.",
-    "bn": "৫-৯ নম্বর বড় bearish candle: শক্তিশালী selling momentum। ১০ নম্বর আকারে সঠিক hammer, কিন্তু নিচে কোনো level নেই। ১১ নম্বর wick দিয়ে buy stop fill করে, কিন্তু hammer-এর close-এর নিচে close করে। ১৩ নম্বর stop ভাঙে। দাম অনেক নিচে গিয়ে support পায়।"
+    "bn": "৫-৯ নম্বর বড় bearish candle: শক্তিশালী selling momentum। ১০ নম্বর আকারে সঠিক hammer, কিন্তু নিচে কোনো level নেই। ১১ নম্বর wick দিয়ে buy stop fill করে, কিন্তু hammer-এর close-এর নিচে close করে। ১৩ নম্বর stop ভাঙে। Price অনেক নিচে গিয়ে support পায়।"
   },
   "keyTakeaways": [
     {

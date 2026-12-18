@@ -21,7 +21,7 @@
  ],
  "caption": {
   "en": "Price makes a higher high at bar 55 but RSI makes a lower high. Sell only after price closes below the swing low between the two highs.",
-  "bn": "55 নম্বর bar-এ দাম higher high করে কিন্তু RSI lower high করে। দুই high-এর মাঝের swing low-এর নিচে close হলেই sell।"
+  "bn": "55 নম্বর bar-এ price higher high করে কিন্তু RSI lower high করে। দুই high-এর মাঝের swing low-এর নিচে close হলেই sell।"
  },
  "notes": {
   "en": "Illustrative synthetic data.",

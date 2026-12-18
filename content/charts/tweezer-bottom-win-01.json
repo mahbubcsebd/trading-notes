@@ -21,11 +21,11 @@
   "lessonSlugs": [],
   "caption": {
     "en": "Illustrative synthetic XAUUSD H4: price returns to a support that held once. A bearish candle and the next bullish candle print matching lows just under the level; the second closes above the first one's open. A buy stop above the pair fills and price rallies to 2R.",
-    "bn": "শিক্ষামূলক কাল্পনিক XAUUSD H4: দাম আগে একবার ধরে রাখা support-এ ফেরে। একটি bearish candle আর পরের bullish candle level-এর সামান্য নিচে একই low দেয়; দ্বিতীয়টা প্রথমটার open-এর উপরে close করে। জোড়ার উপরে buy stop fill হয়, দাম 2R পর্যন্ত ওঠে।"
+    "bn": "শিক্ষামূলক কাল্পনিক XAUUSD H4: price আগে একবার ধরে রাখা support-এ ফেরে। একটি bearish candle আর পরের bullish candle level-এর সামান্য নিচে একই low দেয়; দ্বিতীয়টা প্রথমটার open-এর উপরে close করে। জোড়ার উপরে buy stop fill হয়, price 2R পর্যন্ত ওঠে।"
   },
   "notes": {
     "en": "Illustrative synthetic data, not a real market record.",
-    "bn": "শিক্ষামূলক কাল্পনিক ডেটা, বাস্তব মার্কেটের রেকর্ড নয়।"
+    "bn": "শিক্ষামূলক কাল্পনিক ডেটা, বাস্তব market-এর রেকর্ড নয়।"
   },
   "updatedAt": "2026-11-06T12:00:00Z",
   "annotations": [
@@ -81,12 +81,12 @@
   ],
   "explanation": {
     "en": "Candle 4 marks support. Candles 10-13 fall back to it. Candle 14 drops to a low just under support; candle 15 tests the same low within 20 cents and closes above candle 14's open. Two candles rejected the same price: a tweezer bottom. Candle 16 breaks the high and fills the buy stop; the stop sits under the shared low.",
-    "bn": "৪ নম্বর candle support চিহ্নিত করে। ১০-১৩ নম্বর আবার সেখানে নামে। ১৪ নম্বর support-এর সামান্য নিচে একটি low দেয়; ১৫ নম্বর 20 সেন্টের মধ্যে একই low পরীক্ষা করে ১৪ নম্বরের open-এর উপরে close করে। দুটি candle একই দাম প্রত্যাখ্যান করেছে: tweezer bottom। ১৬ নম্বর high ভেঙে buy stop fill করে; stop যৌথ low-এর নিচে।"
+    "bn": "৪ নম্বর candle support চিহ্নিত করে। ১০-১৩ নম্বর আবার সেখানে নামে। ১৪ নম্বর support-এর সামান্য নিচে একটি low দেয়; ১৫ নম্বর 20 সেন্টের মধ্যে একই low পরীক্ষা করে ১৪ নম্বরের open-এর উপরে close করে। দুটি candle একই price প্রত্যাখ্যান করেছে: tweezer bottom। ১৬ নম্বর high ভেঙে buy stop fill করে; stop যৌথ low-এর নিচে।"
   },
   "keyTakeaways": [
     {
       "en": "Two candles rejecting the same price at a level is the signal",
-      "bn": "Level-এ দুটি candle-এর একই দাম প্রত্যাখ্যানই signal"
+      "bn": "Level-এ দুটি candle-এর একই price প্রত্যাখ্যানই signal"
     }
   ],
   "entry": 2384.87,

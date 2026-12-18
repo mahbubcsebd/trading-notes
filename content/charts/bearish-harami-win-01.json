@@ -21,11 +21,11 @@
   "lessonSlugs": [],
   "caption": {
     "en": "Illustrative synthetic GBPUSD H4: a long bullish candle runs into an old high, then a doji forms inside the top of its body: a bearish harami cross. The next candle falls through the mother's midpoint, filling a sell stop; price drops to 2R.",
-    "bn": "শিক্ষামূলক কাল্পনিক GBPUSD H4: একটি লম্বা bullish candle পুরোনো high-এ পৌঁছায়, তারপর তার body-র উপরের দিকে একটি doji: bearish harami cross। পরের candle mother-এর মাঝ ভেদ করে নামে, sell stop fill হয়; দাম 2R পর্যন্ত নামে।"
+    "bn": "শিক্ষামূলক কাল্পনিক GBPUSD H4: একটি লম্বা bullish candle পুরোনো high-এ পৌঁছায়, তারপর তার body-র উপরের দিকে একটি doji: bearish harami cross। পরের candle mother-এর মাঝ ভেদ করে নামে, sell stop fill হয়; price 2R পর্যন্ত নামে।"
   },
   "notes": {
     "en": "Illustrative synthetic data, not a real market record.",
-    "bn": "শিক্ষামূলক কাল্পনিক ডেটা, বাস্তব মার্কেটের রেকর্ড নয়।"
+    "bn": "শিক্ষামূলক কাল্পনিক ডেটা, বাস্তব market-এর রেকর্ড নয়।"
   },
   "updatedAt": "2026-11-06T12:00:00Z",
   "annotations": [

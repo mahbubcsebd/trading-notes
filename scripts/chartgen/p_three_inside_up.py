@@ -35,7 +35,7 @@ meta = base_meta(
     "XAUUSD", "H1", "bullish", "win",
     ["three-inside-up", "harami", "candlestick", "three-candle", "support", "pattern"],
     {"en": "Illustrative synthetic XAUUSD H1: a long bearish candle into a support that held once, a small harami inside it, then a third candle that closes above the first candle's open. Long at the third close, stop under the mother's low; price reaches 2R.",
-     "bn": "শিক্ষামূলক কাল্পনিক XAUUSD H1: আগে একবার ধরে রাখা support-এ একটি লম্বা bearish candle, তার ভেতরে ছোট harami, তারপর তৃতীয় candle প্রথমটার open-এর উপরে close করে। তৃতীয় close-এ long, stop mother-এর low-এর নিচে; দাম 2R পর্যন্ত যায়।"},
+     "bn": "শিক্ষামূলক কাল্পনিক XAUUSD H1: আগে একবার ধরে রাখা support-এ একটি লম্বা bearish candle, তার ভেতরে ছোট harami, তারপর তৃতীয় candle প্রথমটার open-এর উপরে close করে। তৃতীয় close-এ long, stop mother-এর low-এর নিচে; price 2R পর্যন্ত যায়।"},
     {"en": "Candle 4 marks support. Candle 16 is a long bearish mother into it; candle 17 is a small bullish harami inside its body. Candle 18 closes above candle 16's open: the harami has been confirmed, forming three inside up. Long at that close, stop under the mother's low.",
      "bn": "৪ নম্বর candle support চিহ্নিত করে। ১৬ নম্বর সেখানে লম্বা bearish mother; ১৭ নম্বর তার body-র ভেতরে ছোট bullish harami। ১৮ নম্বর ১৬ নম্বরের open-এর উপরে close করে: harami নিশ্চিত হলো, three inside up। সেই close-এ long, stop mother-এর low-এর নিচে।"},
     [
@@ -89,9 +89,9 @@ meta = base_meta(
     "GBPUSD", "H4", "bullish", "loss",
     ["three-inside-up", "harami", "candlestick", "three-candle", "fail", "higher-timeframe", "pattern"],
     {"en": "Illustrative synthetic GBPUSD H4: a clean three inside up forms after a drop, but a daily supply zone that already rejected price sits just under 1.5R above the entry. The long rallies into the zone, is rejected again, and the stop goes.",
-     "bn": "শিক্ষামূলক কাল্পনিক GBPUSD H4: পতনের পর একটি পরিষ্কার three inside up, কিন্তু একটি daily supply zone, যা আগেই দাম ফিরিয়ে দিয়েছে, entry থেকে 1.5R-এর সামান্য কম দূরে। Long zone পর্যন্ত ওঠে, আবার প্রত্যাখ্যাত হয়, stop যায়।"},
+     "bn": "শিক্ষামূলক কাল্পনিক GBPUSD H4: পতনের পর একটি পরিষ্কার three inside up, কিন্তু একটি daily supply zone, যা আগেই price ফিরিয়ে দিয়েছে, entry থেকে 1.5R-এর সামান্য কম দূরে। Long zone পর্যন্ত ওঠে, আবার প্রত্যাখ্যাত হয়, stop যায়।"},
     {"en": "Candles 0-5 rally into a daily supply zone and are rejected there. After a drop, candles 9-11 form a clean three inside up on H4. But the daily zone sits just under 1.5R above the entry, and the 2R target lies inside it. Candle 13 reaches the zone, candle 14 is rejected, and price falls through the stop.",
-     "bn": "০-৫ নম্বর candle একটি daily supply zone পর্যন্ত উঠে প্রত্যাখ্যাত হয়। পতনের পর ৯-১১ নম্বর H4-এ পরিষ্কার three inside up। কিন্তু daily zone entry থেকে 1.5R-এর সামান্য কম দূরে, আর 2R target তার ভেতরে। ১৩ নম্বর zone-এ পৌঁছায়, ১৪ নম্বর প্রত্যাখ্যাত হয়, দাম stop ভেঙে নামে।"},
+     "bn": "০-৫ নম্বর candle একটি daily supply zone পর্যন্ত উঠে প্রত্যাখ্যাত হয়। পতনের পর ৯-১১ নম্বর H4-এ পরিষ্কার three inside up। কিন্তু daily zone entry থেকে 1.5R-এর সামান্য কম দূরে, আর 2R target তার ভেতরে। ১৩ নম্বর zone-এ পৌঁছায়, ১৪ নম্বর প্রত্যাখ্যাত হয়, price stop ভেঙে নামে।"},
     [
         hline(zone_hi, "Daily supply (top)", BLUE, style="dotted"),
         hline(zone_lo, "Daily supply (bottom)", BLUE),

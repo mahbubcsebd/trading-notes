@@ -35,7 +35,7 @@ meta = base_meta(
     "USDJPY", "H1", "bearish", "win",
     ["three-inside-down", "harami", "candlestick", "three-candle", "resistance", "pattern"],
     {"en": "Illustrative synthetic USDJPY H1: a long bullish candle into an old high, a small red harami inside it, then a third candle closing below the first candle's open. Short at the third close, stop above the mother's high; price falls to the target just above the swing low.",
-     "bn": "শিক্ষামূলক কাল্পনিক USDJPY H1: পুরোনো high পর্যন্ত একটি লম্বা bullish candle, তার ভেতরে ছোট লাল harami, তারপর তৃতীয় candle প্রথমটার open-এর নিচে close করে। তৃতীয় close-এ short, stop mother-এর high-এর উপরে; দাম swing low-এর ঠিক উপরের target পর্যন্ত নামে।"},
+     "bn": "শিক্ষামূলক কাল্পনিক USDJPY H1: পুরোনো high পর্যন্ত একটি লম্বা bullish candle, তার ভেতরে ছোট লাল harami, তারপর তৃতীয় candle প্রথমটার open-এর নিচে close করে। তৃতীয় close-এ short, stop mother-এর high-এর উপরে; price swing low-এর ঠিক উপরের target পর্যন্ত নামে।"},
     {"en": "Candle 5 makes the old high. Candle 15 is a long bullish mother into it; candle 16 is a small red harami inside its body. Candle 17 closes below candle 15's open: three inside down. Short at that close, stop above the mother's high.",
      "bn": "৫ নম্বর candle পুরোনো high বানায়। ১৫ নম্বর সেখানে লম্বা bullish mother; ১৬ নম্বর তার body-র ভেতরে ছোট লাল harami। ১৭ নম্বর ১৫ নম্বরের open-এর নিচে close করে: three inside down। সেই close-এ short, stop mother-এর high-এর উপরে।"},
     [
@@ -91,9 +91,9 @@ meta = base_meta(
     "EURUSD", "H1", "bearish", "loss",
     ["three-inside-down", "harami", "candlestick", "three-candle", "fail", "spread", "pattern"],
     {"en": "Illustrative synthetic EURUSD H1: a clean three inside down at an old high, shorted at the third close with a stop only 1 pip above the mother's high. At the daily rollover, spreads widen and a thin spike takes the stop; price then falls as expected.",
-     "bn": "শিক্ষামূলক কাল্পনিক EURUSD H1: পুরোনো high-এ পরিষ্কার three inside down, তৃতীয় close-এ short, stop mother-এর high-এর মাত্র 1 pip উপরে। Daily rollover-এ spread চওড়া হয়, একটি সরু spike stop নেয়; তারপর দাম প্রত্যাশামতো নামে।"},
+     "bn": "শিক্ষামূলক কাল্পনিক EURUSD H1: পুরোনো high-এ পরিষ্কার three inside down, তৃতীয় close-এ short, stop mother-এর high-এর মাত্র 1 pip উপরে। Daily rollover-এ spread চওড়া হয়, একটি সরু spike stop নেয়; তারপর price প্রত্যাশামতো নামে।"},
     {"en": "Candles 14-16 form a clean three inside down at the old high. The stop sat just 1 pip above the mother's high. Candle 18 is the daily rollover hour, when spreads widen sharply: a thin spike touches the stop. Short trades are closed on the ask price, which rises with the spread. A buffer of about 6 pips would have survived and reached 2R.",
-     "bn": "১৪-১৬ নম্বর candle পুরোনো high-এ পরিষ্কার three inside down। Stop ছিল mother-এর high-এর মাত্র 1 pip উপরে। ১৮ নম্বর daily rollover-এর ঘণ্টা, যখন spread হঠাৎ চওড়া হয়: একটি সরু spike stop ছোঁয়। Short trade ask দামে বন্ধ হয়, যা spread-এর সঙ্গে ওঠে। প্রায় 6 pip buffer থাকলে trade টিকে 2R ছুঁত।"},
+     "bn": "১৪-১৬ নম্বর candle পুরোনো high-এ পরিষ্কার three inside down। Stop ছিল mother-এর high-এর মাত্র 1 pip উপরে। ১৮ নম্বর daily rollover-এর ঘণ্টা, যখন spread হঠাৎ চওড়া হয়: একটি সরু spike stop ছোঁয়। Short trade ask price-এ বন্ধ হয়, যা spread-এর সঙ্গে ওঠে। প্রায় 6 pip buffer থাকলে trade টিকে 2R ছুঁত।"},
     [
         hline(res, "Old high (resistance)", BLUE),
         marker(14, "Mother"),

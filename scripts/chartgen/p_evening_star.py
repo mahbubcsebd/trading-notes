@@ -35,7 +35,7 @@ meta = base_meta(
     "USDJPY", "D1", "bearish", "win",
     ["evening-star", "candlestick", "three-candle", "resistance", "pattern"],
     {"en": "Illustrative synthetic USDJPY D1: a long bullish day into an old high, a doji that pokes above it, then a long bearish day closing about 70% down into the first body. Short at the third close, stop above the star; price falls to 2R.",
-     "bn": "শিক্ষামূলক কাল্পনিক USDJPY D1: পুরোনো high পর্যন্ত একটি লম্বা bullish দিন, তার উপরে উঁকি দেওয়া একটি doji, তারপর প্রথম body-র প্রায় 70% পর্যন্ত নামা লম্বা bearish দিন। তৃতীয় close-এ short, stop star-এর উপরে; দাম 2R পর্যন্ত নামে।"},
+     "bn": "শিক্ষামূলক কাল্পনিক USDJPY D1: পুরোনো high পর্যন্ত একটি লম্বা bullish দিন, তার উপরে উঁকি দেওয়া একটি doji, তারপর প্রথম body-র প্রায় 70% পর্যন্ত নামা লম্বা bearish দিন। তৃতীয় close-এ short, stop star-এর উপরে; price 2R পর্যন্ত নামে।"},
     {"en": "Candle 5 makes the old high. Candle 15 is a long bullish candle into it. Candle 16 is a doji that trades above the old high: the star. Candle 17 is a long bearish candle closing about 70% down into candle 15's body. Short at that close, stop above the star's high.",
      "bn": "৫ নম্বর candle পুরোনো high বানায়। ১৫ নম্বর সেখানে লম্বা bullish candle। ১৬ নম্বর একটি doji, পুরোনো high-এর উপরে যায়: star। ১৭ নম্বর লম্বা bearish candle, ১৫ নম্বরের body-র প্রায় 70% পর্যন্ত নেমে close করে। সেই close-এ short, stop star-এর high-এর উপরে।"},
     [
@@ -78,9 +78,9 @@ meta = base_meta(
     "EURUSD", "D1", "bearish", "loss",
     ["evening-star", "candlestick", "three-candle", "fail", "weekend-gap", "pattern"],
     {"en": "Illustrative synthetic EURUSD D1: an evening star completes on Friday and the short is taken at the close. Over the weekend news moves the market; Monday opens above the stop, so the stop fills at the open and the loss is larger than 1R.",
-     "bn": "শিক্ষামূলক কাল্পনিক EURUSD D1: শুক্রবার একটি evening star সম্পূর্ণ হয়, close-এ short। Weekend-এ খবরে বাজার নড়ে; সোমবার stop-এর উপরে open, তাই stop open-এর দামে fill হয় আর লোকসান 1R-এর বেশি।"},
+     "bn": "শিক্ষামূলক কাল্পনিক EURUSD D1: শুক্রবার একটি evening star সম্পূর্ণ হয়, close-এ short। Weekend-এ খবরে market নড়ে; সোমবার stop-এর উপরে open, তাই stop open-এর price-এ fill হয় আর লোকসান 1R-এর বেশি।"},
     {"en": "Candles 7-9 (Wednesday to Friday) form an evening star, and the short is opened at Friday's close. Candle 10, Monday, opens above the stop: Forex rarely gaps during the week, but it can at the weekend open. The stop order fills at the first available price, about 1.4R away instead of 1R.",
-     "bn": "৭-৯ নম্বর candle (বুধবার থেকে শুক্রবার) evening star বানায়, শুক্রবারের close-এ short। ১০ নম্বর, সোমবার, stop-এর উপরে open করে: সপ্তাহের মাঝে Forex-এ gap কম, কিন্তু weekend open-এ হতে পারে। Stop order প্রথম পাওয়া দামে fill হয়, 1R-এর বদলে প্রায় 1.4R।"},
+     "bn": "৭-৯ নম্বর candle (বুধবার থেকে শুক্রবার) evening star বানায়, শুক্রবারের close-এ short। ১০ নম্বর, সোমবার, stop-এর উপরে open করে: সপ্তাহের মাঝে Forex-এ gap কম, কিন্তু weekend open-এ হতে পারে। Stop order প্রথম পাওয়া price-এ fill হয়, 1R-এর বদলে প্রায় 1.4R।"},
     [
         marker(7, "1 (Wed)"),
         marker(8, "Star (Thu)", below=False),

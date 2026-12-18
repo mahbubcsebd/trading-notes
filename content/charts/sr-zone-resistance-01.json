@@ -243,12 +243,12 @@
   ],
   "explanation": {
     "en": "Highs of 1.0848, 1.0862 and 1.0856 never hit the same price, yet each stops inside 25 pips. The zone (1.0840-1.0865) describes where sellers act. Candle 16 closes below candle 15's low, so the short triggers; the stop sits above the zone, not inside it.",
-    "bn": "Highs 1.0848, 1.0862 ও 1.0856 কখনো একই দামে লাগেনি, তবু প্রতিটি ২৫ pip-এর মধ্যে থেমেছে। Zone (1.0840-1.0865) দেখায় sellers কোথায় সক্রিয়। ১৬ নম্বর candle ১৫-এর low-এর নিচে close করায় short ট্রিগার হয়; stop zone-এর উপরে, ভেতরে নয়।"
+    "bn": "Highs 1.0848, 1.0862 ও 1.0856 কখনো একই price-এ লাগেনি, তবু প্রতিটি ২৫ pip-এর মধ্যে থেমেছে। Zone (1.0840-1.0865) দেখায় sellers কোথায় সক্রিয়। ১৬ নম্বর candle ১৫-এর low-এর নিচে close করায় short ট্রিগার হয়; stop zone-এর উপরে, ভেতরে নয়।"
   },
   "keyTakeaways": [
     {
       "en": "Price reacts in an area, not at one exact number",
-      "bn": "দাম এক নির্দিষ্ট সংখ্যায় নয়, একটি এলাকায় সাড়া দেয়"
+      "bn": "Price এক নির্দিষ্ট সংখ্যায় নয়, একটি এলাকায় সাড়া দেয়"
     },
     {
       "en": "Put the stop beyond the zone, not inside it",

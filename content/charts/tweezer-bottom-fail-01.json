@@ -22,11 +22,11 @@
   "lessonSlugs": [],
   "caption": {
     "en": "Illustrative synthetic GBPUSD H1: in a steady downtrend with no support, two candles print matching lows. Bought on the high break, the trade fails when price sweeps below the equal lows, where stops were resting, and keeps falling.",
-    "bn": "শিক্ষামূলক কাল্পনিক GBPUSD H1: কোনো support ছাড়া একটানা downtrend-এ দুটি candle একই low দেয়। High ভাঙলে buy, কিন্তু দাম সমান low-গুলোর নিচে, যেখানে stop জমা ছিল, sweep করে নামতে থাকে।"
+    "bn": "শিক্ষামূলক কাল্পনিক GBPUSD H1: কোনো support ছাড়া একটানা downtrend-এ দুটি candle একই low দেয়। High ভাঙলে buy, কিন্তু price সমান low-গুলোর নিচে, যেখানে stop জমা ছিল, sweep করে নামতে থাকে।"
   },
   "notes": {
     "en": "Illustrative synthetic data, not a real market record.",
-    "bn": "শিক্ষামূলক কাল্পনিক ডেটা, বাস্তব মার্কেটের রেকর্ড নয়।"
+    "bn": "শিক্ষামূলক কাল্পনিক ডেটা, বাস্তব market-এর রেকর্ড নয়।"
   },
   "updatedAt": "2026-11-06T12:00:00Z",
   "annotations": [

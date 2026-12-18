@@ -25,7 +25,7 @@
   },
   "notes": {
     "en": "Illustrative synthetic data (incl. synthetic tick volume), not a real market record.",
-    "bn": "শিক্ষামূলক কাল্পনিক ডেটা (tick volume-ও কাল্পনিক), বাস্তব মার্কেটের রেকর্ড নয়।"
+    "bn": "শিক্ষামূলক কাল্পনিক ডেটা (tick volume-ও কাল্পনিক), বাস্তব market-এর রেকর্ড নয়।"
   },
   "updatedAt": "2026-11-07T12:00:00Z",
   "annotations": [
@@ -73,7 +73,7 @@
   ],
   "explanation": {
     "en": "Indicators summarise price with formulas; they confirm late and whipsaw in ranges.",
-    "bn": "Indicator সূত্র দিয়ে দামকে সংক্ষেপ করে; দেরিতে নিশ্চিত করে, range-এ whipsaw দেয়।"
+    "bn": "Indicator সূত্র দিয়ে price-কে সংক্ষেপ করে; দেরিতে নিশ্চিত করে, range-এ whipsaw দেয়।"
   },
   "keyTakeaways": [
     {

@@ -2,7 +2,7 @@
   "id": "bullish-engulfing-02",
   "title": {
     "en": "EURUSD H1 — Bullish Engulfing at Major Support",
-    "bn": "EURUSD H1 — মেজর সাপোর্টে বুলিশ এনগালফিং রিভার্সাল"
+    "bn": "EURUSD H1 — মেজর support-এ bullish এনগালফিং reversal"
   },
   "symbol": "EURUSD",
   "timeframe": "H1",
@@ -22,11 +22,11 @@
   ],
   "caption": {
     "en": "Classic EURUSD rejection at key support resulting in a 110-pip upward surge.",
-    "bn": "EURUSD-এর গুরুত্বপূর্ণ সাপোর্টে বায়ারদের রিজেকশন যা পরবর্তীতে ১১০ পিপস আপট্রেন্ড তৈরি করে।"
+    "bn": "EURUSD-এর গুরুত্বপূর্ণ support-এ বায়ারদের rejection যা পরবর্তীতে ১১০ pips uptrend তৈরি করে।"
   },
   "notes": {
     "en": "Strong buyer rejection at demand zone with full body engulfing. Ideal entry on next bar open.",
-    "bn": "ডিমান্ড জোনে শক্তিশালী রিজেকশন এবং ফুল বডি এনগালফিং। পরবর্তী বারের শুরুতে এন্ট্রি নেওয়া আদর্শ।"
+    "bn": "Demand zone-এ শক্তিশালী rejection এবং ফুল body এনগালফিং। পরবর্তী বারের শুরুতে entry নেওয়া আদর্শ।"
   },
   "updatedAt": "2026-10-05T10:00:00Z",
   "candles": [
@@ -147,16 +147,16 @@
   ],
   "explanation": {
     "en": "On EURUSD H1, price descended smoothly into a prior swing low liquidity pool. Sellers attempted a continuation breakdown, but institutional buyers absorbed the liquidity, printing an outsized green candle. The failure of sellers to maintain new lows signals that the path of least resistance is now upward.",
-    "bn": "EURUSD চার্টে প্রাইস একটি পুরোনো সুইং লো-এর লিকুইডিটি পুলে নেমে আসে। সেলাররা ব্রেকডাউন ঘটানোর চেষ্টা করলেও প্রাতিষ্ঠানিক বায়াররা সমস্ত সেল অর্ডার লুফে নিয়ে বড় গ্রিন ক্যান্ডেলে রূপ দেয়, যা আপট্রেন্ড কনফার্ম করে।"
+    "bn": "EURUSD chart-এ price একটি পুরোনো swing লো-এর liquidity পুলে নেমে আসে। Seller-রা breakdown ঘটানোর চেষ্টা করলেও প্রাতিষ্ঠানিক বায়াররা সমস্ত সেল অর্ডার লুফে নিয়ে বড় গ্রিন candle-এ রূপ দেয়, যা uptrend কনফার্ম করে।"
   },
   "keyTakeaways": [
     {
       "en": "High probability when forming directly at session opens (London / New York overlap).",
-      "bn": "লন্ডন বা নিউইয়র্ক সেশন শুরুর মুহূর্তে এই প্যাটার্ন গঠিত হলে সফলতার হার সবচেয়ে বেশি থাকে।"
+      "bn": "লন্ডন বা নিউইয়র্ক session শুরুর মুহূর্তে এই pattern গঠিত হলে সফলতার হার সবচেয়ে বেশি থাকে।"
     },
     {
       "en": "Keep stops strictly below the engulfing candle wick with a small spread buffer.",
-      "bn": "এনগালফিং ক্যান্ডেলের লো এর কিছুটা নিচে স্প্রেড বাফার রেখে স্টপ লস সেট করুন।"
+      "bn": "এনগালফিং candle-এর লো এর কিছুটা নিচে spread বাফার রেখে stop loss সেট করুন।"
     }
   ],
   "entry": 1.082,

@@ -7,52 +7,52 @@ export const MODULE_DEFINITIONS: Record<
 > = {
   '01-foundations': {
     en: '1. Market Foundations',
-    bn: '১. মার্কেট ভিত্তি ও পরিচিতি',
+    bn: '১. Market ভিত্তি ও পরিচিতি',
     order: 1,
   },
   '02-broker-platform-setup': {
     en: '2. Broker & Platform Setup',
-    bn: '২. ব্রোকার ও প্ল্যাটফর্ম সেটআপ',
+    bn: '২. Broker ও প্ল্যাটফর্ম setup',
     order: 2,
   },
   '03-market-structure': {
     en: '3. Market Structure',
-    bn: '৩. মার্কেট স্ট্রাকচার',
+    bn: '৩. Market structure',
     order: 3,
   },
   '04-candlesticks': {
     en: '4. Candlestick Anatomy',
-    bn: '৪. ক্যান্ডেলস্টিক অ্যানাটমি',
+    bn: '৪. Candlestick অ্যানাটমি',
     order: 4,
   },
   '05-support-resistance': {
     en: '5. Support & Resistance',
-    bn: '৫. সাপোর্ট ও রেজিস্ট্যান্স',
+    bn: '৫. Support ও resistance',
     order: 5,
   },
   '06-trend-chart-patterns': {
     en: '6. Trend & Chart Patterns',
-    bn: '৬. চার্ট ও ট্রেন্ড প্যাটার্ন',
+    bn: '৬. Chart ও trend pattern',
     order: 6,
   },
   '07-technical-indicators': {
     en: '7. Technical Indicators',
-    bn: '৭. টেকনিক্যাল ইন্ডিকেটরস',
+    bn: '৭. টেকনিক্যাল indicators',
     order: 7,
   },
   '09-price-action-entries-strategies': {
     en: '9. Price Action Entries',
-    bn: '৯. প্রাইস অ্যাকশন ও এন্ট্রি কৌশল',
+    bn: '৯. Price অ্যাকশন ও entry কৌশল',
     order: 9,
   },
   '08-risk-management': {
     en: '8. Risk Management',
-    bn: '৮. রিস্ক ম্যানেজমেন্ট',
+    bn: '৮. Risk ম্যানেজমেন্ট',
     order: 8,
   },
   '10-trade-management-execution': {
     en: '10. Trade Execution & Management',
-    bn: '১০. ট্রেড ম্যানেজমেন্ট ও এক্সিকিউশন',
+    bn: '১০. Trade ম্যানেজমেন্ট ও এক্সিকিউশন',
     order: 10,
   },
   '11-fundamental-intermarket-analysis': {
@@ -62,7 +62,7 @@ export const MODULE_DEFINITIONS: Record<
   },
   '12-trading-psychology': {
     en: '12. Trading Psychology',
-    bn: '১২. ট্রেডিং সাইকোলজি',
+    bn: '১২. Trading সাইকোলজি',
     order: 12,
   },
   '13-gold-xauusd': {
@@ -72,12 +72,12 @@ export const MODULE_DEFINITIONS: Record<
   },
   '14-trading-plan-system': {
     en: '14. Trading Plan & System',
-    bn: '১৪. ট্রেডিং প্ল্যান ও সিস্টেম',
+    bn: '১৪. Trading প্ল্যান ও সিস্টেম',
     order: 14,
   },
   '15-backtesting-journal': {
     en: '15. Backtesting & Journal',
-    bn: '১৫. ব্যাকটেস্টিং ও জার্নাল',
+    bn: '১৫. Backtesting ও journal',
     order: 15,
   },
   '16-trading-methodologies': {
@@ -87,7 +87,7 @@ export const MODULE_DEFINITIONS: Record<
   },
   '17-case-studies-trade-reviews': {
     en: '17. Trade Reviews & Cases',
-    bn: '১৭. ট্রেড রিভিউ ও কেস স্টাডি',
+    bn: '১৭. Trade রিভিউ ও কেস স্টাডি',
     order: 17,
   },
   '18-notes-library': {

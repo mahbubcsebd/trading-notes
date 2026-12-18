@@ -15,11 +15,11 @@
   ],
   "title": {
     "en": "Uptrend: HH and HL",
-    "bn": "আপট্রেন্ড: HH ও HL"
+    "bn": "Uptrend: HH ও HL"
   },
   "caption": {
     "en": "Each swing high (HH) and swing low (HL) is higher than the one before.",
-    "bn": "প্রতিটি সুইং হাই (HH) ও সুইং লো (HL) আগেরটির চেয়ে উঁচু।"
+    "bn": "প্রতিটি swing হাই (HH) ও swing লো (HL) আগেরটির চেয়ে উঁচু।"
   },
   "notes": {
     "en": "Illustrative synthetic data.",
@@ -347,12 +347,12 @@
   ],
   "explanation": {
     "en": "Higher highs and higher lows in sequence define an uptrend.",
-    "bn": "পরপর HH ও HL মিলে আপট্রেন্ড তৈরি করে।"
+    "bn": "পরপর HH ও HL মিলে uptrend তৈরি করে।"
   },
   "keyTakeaways": [
     {
       "en": "Uptrend = HH + HL",
-      "bn": "আপট্রেন্ড = HH + HL"
+      "bn": "Uptrend = HH + HL"
     }
   ]
 }

@@ -22,11 +22,11 @@
   ],
   "caption": {
     "en": "XAUUSD H1 (synthetic): one bar's wick pokes above the previous high but closes below it. No BOS; price falls back.",
-    "bn": "XAUUSD H1 (কাল্পনিক): একটি bar-এর wick আগের high ছাড়ায় কিন্তু নিচে close হয়। BOS নয়; দাম নেমে যায়।"
+    "bn": "XAUUSD H1 (কাল্পনিক): একটি bar-এর wick আগের high ছাড়ায় কিন্তু নিচে close হয়। BOS নয়; price নেমে যায়।"
   },
   "notes": {
     "en": "Illustrative synthetic data (incl. synthetic tick volume), not a real market record.",
-    "bn": "শিক্ষামূলক কাল্পনিক ডেটা (tick volume-ও কাল্পনিক), বাস্তব মার্কেটের রেকর্ড নয়।"
+    "bn": "শিক্ষামূলক কাল্পনিক ডেটা (tick volume-ও কাল্পনিক), বাস্তব market-এর রেকর্ড নয়।"
   },
   "updatedAt": "2026-11-07T18:00:00Z",
   "annotations": [

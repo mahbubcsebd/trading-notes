@@ -21,7 +21,7 @@
   ],
   "caption": {
     "en": "Synthetic EURUSD M5. Skip the spike. After 7 candles price holds above the release area, retests it and a buy is taken at 1.0928 with the stop under the retest. Target 1.0960 hit.",
-    "bn": "কাল্পনিক EURUSD M5। Spike এড়িয়ে যান। 7 candle পরে দাম release-এর জায়গার ওপরে টিকে retest করে। 1.0928-এ buy, stop retest-এর নিচে। Target 1.0960 লাগে।"
+    "bn": "কাল্পনিক EURUSD M5। Spike এড়িয়ে যান। 7 candle পরে price release-এর জায়গার ওপরে টিকে retest করে। 1.0928-এ buy, stop retest-এর নিচে। Target 1.0960 লাগে।"
   },
   "notes": {
     "en": "Illustrative synthetic data.",

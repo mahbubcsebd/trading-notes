@@ -22,11 +22,11 @@
   "lessonSlugs": [],
   "caption": {
     "en": "Illustrative synthetic XAUUSD H1: a long bearish candle into a support that held once, a small harami inside it, then a third candle that closes above the first candle's open. Long at the third close, stop under the mother's low; price reaches 2R.",
-    "bn": "শিক্ষামূলক কাল্পনিক XAUUSD H1: আগে একবার ধরে রাখা support-এ একটি লম্বা bearish candle, তার ভেতরে ছোট harami, তারপর তৃতীয় candle প্রথমটার open-এর উপরে close করে। তৃতীয় close-এ long, stop mother-এর low-এর নিচে; দাম 2R পর্যন্ত যায়।"
+    "bn": "শিক্ষামূলক কাল্পনিক XAUUSD H1: আগে একবার ধরে রাখা support-এ একটি লম্বা bearish candle, তার ভেতরে ছোট harami, তারপর তৃতীয় candle প্রথমটার open-এর উপরে close করে। তৃতীয় close-এ long, stop mother-এর low-এর নিচে; price 2R পর্যন্ত যায়।"
   },
   "notes": {
     "en": "Illustrative synthetic data, not a real market record.",
-    "bn": "শিক্ষামূলক কাল্পনিক ডেটা, বাস্তব মার্কেটের রেকর্ড নয়।"
+    "bn": "শিক্ষামূলক কাল্পনিক ডেটা, বাস্তব market-এর রেকর্ড নয়।"
   },
   "updatedAt": "2026-11-06T12:00:00Z",
   "annotations": [

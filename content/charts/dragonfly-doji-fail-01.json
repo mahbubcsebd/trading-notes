@@ -26,7 +26,7 @@
   },
   "notes": {
     "en": "Illustrative synthetic data, not a real market record.",
-    "bn": "শিক্ষামূলক কাল্পনিক ডেটা, বাস্তব মার্কেটের রেকর্ড নয়।"
+    "bn": "শিক্ষামূলক কাল্পনিক ডেটা, বাস্তব market-এর রেকর্ড নয়।"
   },
   "updatedAt": "2026-11-06T12:00:00Z",
   "annotations": [
@@ -68,7 +68,7 @@
   ],
   "explanation": {
     "en": "Candles 0-8 rally hard. Candle 9 has the dragonfly shape, but it sits at the top of a run, not at support: the long lower wick shows sellers were already able to drive price far down. Candle 10 fills the buy stop and closes lower. Candle 11 hits the stop.",
-    "bn": "০-৮ নম্বর candle জোরে ওঠে। ৯ নম্বরের আকার dragonfly, কিন্তু এটা support-এ নয়, দৌড়ের চূড়ায়: লম্বা নিচের wick দেখায় sellers ইতিমধ্যে দাম অনেক নিচে নামাতে পেরেছে। ১০ নম্বর buy stop fill করে নিচে close করে। ১১ নম্বর stop ছোঁয়।"
+    "bn": "০-৮ নম্বর candle জোরে ওঠে। ৯ নম্বরের আকার dragonfly, কিন্তু এটা support-এ নয়, দৌড়ের চূড়ায়: লম্বা নিচের wick দেখায় sellers ইতিমধ্যে price অনেক নিচে নামাতে পেরেছে। ১০ নম্বর buy stop fill করে নিচে close করে। ১১ নম্বর stop ছোঁয়।"
   },
   "keyTakeaways": [
     {

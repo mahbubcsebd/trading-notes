@@ -35,7 +35,7 @@ meta = base_meta(
     "GBPUSD", "H1", "bullish", "win",
     ["bullish-engulfing", "engulfing", "candlestick", "retest", "trend", "pattern"],
     {"en": "Illustrative synthetic GBPUSD H1: after a range breakout, price pulls back to the old ceiling and prints a bullish engulfing there. A buy limit at 50% of the engulfing body fills two candles later and price rallies to 2R.",
-     "bn": "শিক্ষামূলক কাল্পনিক GBPUSD H1: range breakout-এর পর দাম পুরোনো ceiling-এ ফিরে সেখানে একটি bullish engulfing দেয়। Engulfing body-র 50%-এ buy limit দুই candle পরে fill হয়, দাম 2R পর্যন্ত ওঠে।"},
+     "bn": "শিক্ষামূলক কাল্পনিক GBPUSD H1: range breakout-এর পর price পুরোনো ceiling-এ ফিরে সেখানে একটি bullish engulfing দেয়। Engulfing body-র 50%-এ buy limit দুই candle পরে fill হয়, price 2R পর্যন্ত ওঠে।"},
     {"en": "Candles 0-6 range; candle 7 breaks out. Candles 13-17 pull back to the old ceiling, now support; candle 17 is a clear bearish candle. Candle 18's body engulfs it completely, about 2.3× its size, closing near the high. The buy limit at 50% of that body fills on candle 20; the stop sits under the engulfing low.",
      "bn": "০-৬ নম্বর candle range; ৭ নম্বর তা ভাঙে। ১৩-১৭ নম্বর পুরোনো ceiling-এ ফেরে, যা এখন support; ১৭ নম্বর একটি স্পষ্ট bearish candle। ১৮ নম্বরের body সেটাকে পুরো ঢেকে দেয়, আকারে প্রায় ২.৩ গুণ, close high-এর কাছে। সেই body-র 50%-এর buy limit ২০ নম্বরে fill হয়; stop engulfing-এর low-এর নিচে।"},
     [

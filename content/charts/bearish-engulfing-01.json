@@ -2,7 +2,7 @@
   "id": "bearish-engulfing-01",
   "title": {
     "en": "Bearish Engulfing at Daily Supply Zone",
-    "bn": "কী-রেজিস্ট্যান্স ও সাপ্লাই জোনে বিয়ারিশ এনগালফিং"
+    "bn": "কী-resistance ও supply zone-এ bearish এনগালফিং"
   },
   "symbol": "XAUUSD",
   "timeframe": "H4",
@@ -22,11 +22,11 @@
   ],
   "caption": {
     "en": "Institutional sellers overwhelm buyers at major 2310 resistance with heavy body engulfing.",
-    "bn": "২৩১০ কী-রেজিস্ট্যান্সে শক্তিশালী বডি এনগালফিংয়ের মাধ্যমে সেলাররা বায়ারদের পরাস্ত করে রিভার্সাল ঘটায়।"
+    "bn": "২৩১০ কী-resistance-এ শক্তিশালী body এনগালফিংয়ের মাধ্যমে seller-রা buyer-দের পরাস্ত করে reversal ঘটায়।"
   },
   "notes": {
     "en": "Sellers decisively overpower buyers at a major supply level. The second candle completely covers the real body of the prior bullish candle. Enter on the break of the engulfing low with SL buffered above the high.",
-    "bn": "মেজর সাপ্লাই জোনে বায়ারদের শক্তি শেষ হয়ে সেলাররা পূর্ণ নিয়ন্ত্রণ নিয়েছে। দ্বিতীয় ক্যান্ডেলের বডি আগের ক্যান্ডেলকে সম্পূর্ণ ঢেকে ফেলেছে। এনগালফিং ক্যান্ডেলের লো ব্রেক করলে কনফার্মেশন সহ এন্ট্রি নেওয়া আদর্শ।"
+    "bn": "মেজর supply zone-এ buyer-দের শক্তি শেষ হয়ে seller-রা পূর্ণ নিয়ন্ত্রণ নিয়েছে। দ্বিতীয় candle-এর body আগের candle-কে সম্পূর্ণ ঢেকে ফেলেছে। এনগালফিং candle-এর লো ব্রেক করলে confirmation সহ entry নেওয়া আদর্শ।"
   },
   "updatedAt": "2026-10-06T10:00:00Z",
   "candles": [
@@ -213,20 +213,20 @@
   ],
   "explanation": {
     "en": "Price rallied into a high-timeframe supply zone where institutional liquidity rested. The initial bullish push (Candle 10) was met with immediate, aggressive selling on Candle 11. The large bearish real body reflects strong displacement, trapping late breakout buyers and initiating a swift reversal downward.",
-    "bn": "প্রাইস দীর্ঘ আপট্রেন্ডের পর একটি হাইয়ার টাইমফ্রেম সাপ্লাই জোনে প্রবেশ করে যেখানে প্রাতিষ্ঠানিক সেল অর্ডার রক্ষিত ছিল। দশম ক্যান্ডেলে বায়াররা ওঠার চেষ্টা করলেও একাদশ ক্যান্ডেলে আগ্রাসী সেলিং প্রেশার এসে পুরো বডি গ্রাস করে। এটি রিটেইল বায়ারদের ট্র্যাপ করে এবং নতুন ডাউনট্রেন্ড শুরু করে।"
+    "bn": "Price দীর্ঘ uptrend-এর পর একটি হাইয়ার timeframe supply zone-এ প্রবেশ করে যেখানে প্রাতিষ্ঠানিক সেল অর্ডার রক্ষিত ছিল। দশম candle-এ buyer-রা ওঠার চেষ্টা করলেও একাদশ candle-এ আগ্রাসী সেলিং প্রেশার এসে পুরো body গ্রাস করে। এটি রিটেইল buyer-দের trap করে এবং নতুন downtrend শুরু করে।"
   },
   "keyTakeaways": [
     {
       "en": "Location is critical: Only trade this pattern at verified supply zones or HTF resistance.",
-      "bn": "লোকেশন সবচেয়ে গুরুত্বপূর্ণ: প্যাটার্নটি কেবল ভেরিফায়েড সাপ্লাই জোন বা রেজিস্ট্যান্সে ট্রেড করুন।"
+      "bn": "লোকেশন সবচেয়ে গুরুত্বপূর্ণ: pattern-টি কেবল ভেরিফায়েড supply zone বা resistance-এ trade করুন।"
     },
     {
       "en": "Wait for the official close: Never execute mid-candle; confirmation requires Candle 2 close below Candle 1 open.",
-      "bn": "ক্যান্ডেল ক্লোজের অপেক্ষা করুন: লাইভ ক্যান্ডেলে কখনোই ট্রেড নেবেন না; ক্লোজ হওয়া পর্যন্ত ধৈর্য ধরুন।"
+      "bn": "Candle close-এর অপেক্ষা করুন: লাইভ candle-এ কখনোই trade নেবেন না; close হওয়া পর্যন্ত ধৈর্য ধরুন।"
     },
     {
       "en": "Buffer your stop loss: Add 1-2 points buffer above the highest wick to avoid liquidity sweeps.",
-      "bn": "স্টপ লসে বাফার দিন: উইক সুইপ এড়াতে সর্বোচ্চ হাইয়ের কিছুটা ওপরে স্টপ লস সেট করুন।"
+      "bn": "Stop loss-এ বাফার দিন: wick sweep এড়াতে সর্বোচ্চ হাইয়ের কিছুটা ওপরে stop loss সেট করুন।"
     }
   ],
   "entry": 2300,

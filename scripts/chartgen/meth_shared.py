@@ -17,7 +17,7 @@ MODULE = "16-trading-methodologies"
 UPDATED = "2026-11-07T12:00:00Z"
 NOTES = {
     "en": "Illustrative synthetic data (incl. synthetic tick volume), not a real market record.",
-    "bn": "শিক্ষামূলক কাল্পনিক ডেটা (tick volume-ও কাল্পনিক), বাস্তব মার্কেটের রেকর্ড নয়।",
+    "bn": "শিক্ষামূলক কাল্পনিক ডেটা (tick volume-ও কাল্পনিক), বাস্তব market-এর রেকর্ড নয়।",
 }
 
 # (close, upper_wick, lower_wick, tick_volume); open = previous close.
@@ -241,7 +241,7 @@ def shared_charts():
          T("EMA 20 crosses above EMA 50 about ten bars after the breakout; RSI makes a lower high at the final price high (bearish divergence); after the drop the EMAs have still not crossed down.",
            "EMA 20, EMA 50-কে পেরোয় breakout-এর প্রায় দশ bar পরে; শেষ price high-এ RSI lower high দেয় (bearish divergence); নামার পরও EMA দুটি এখনো নিচে cross করেনি।"),
          T("Indicators summarise price with formulas; they confirm late and whipsaw in ranges.",
-           "Indicator সূত্র দিয়ে দামকে সংক্ষেপ করে; দেরিতে নিশ্চিত করে, range-এ whipsaw দেয়।"),
+           "Indicator সূত্র দিয়ে price-কে সংক্ষেপ করে; দেরিতে নিশ্চিত করে, range-এ whipsaw দেয়।"),
          [mk(57, "EMA cross up"), mk(IX["w3"], "RSI high", below=False),
           mk(IX["w5"], "RSI lower high", below=False), mk(103, "EMA still bullish", below=False),
           zone(IX["sc"], range_top, IX["test"] + 1, sc_low, "Range (EMA 50 not formed yet)", GREY)],
@@ -280,12 +280,12 @@ def shared_charts():
          T(f"Range profile (bars {IX['sc']}–{IX['test'] + 1}): POC {poc}, value area {val}–{vah}. The fast rally above left a low-volume area.",
            f"Range profile (bar {IX['sc']}–{IX['test'] + 1}): POC {poc}, value area {val}–{vah}। ওপরের দ্রুত rally একটি low-volume এলাকা রেখে গেছে।"),
          T("Volume Profile asks where trading was accepted (high volume) and where price moved through fast (low volume).",
-           "Volume Profile জিজ্ঞেস করে কোথায় trading গৃহীত হয়েছে (বেশি volume) আর কোথায় দাম দ্রুত পার হয়েছে (কম volume)।"),
+           "Volume Profile জিজ্ঞেস করে কোথায় trading গৃহীত হয়েছে (বেশি volume) আর কোথায় price দ্রুত পার হয়েছে (কম volume)।"),
          [hline(poc, f"POC {poc}", GOLD, "solid"), hline(vah, f"VAH {vah}", GREY),
           hline(val, f"VAL {val}", GREY),
           zone(IX["w3"] - 12, 2405, IX["w3"] - 7, 2380, "LVN (fast move)", BLUE),
           mk(IX["spring"], "Below VAL, back in")],
-         T("Value area = where the market agreed on price", "Value area = যেখানে মার্কেট দামে একমত"),
+         T("Value area = where the market agreed on price", "Value area = যেখানে market price-এ একমত"),
          "05-volume-profile")
 
     fvg_lo, fvg_hi = c[IX["sos"] - 1]["h"], c[IX["sos"] + 1]["l"]
@@ -293,9 +293,9 @@ def shared_charts():
     emit("meth-smc-shared",
          T("SMC/ICT reading of the shared chart", "Shared chart: SMC/ICT-এর চোখে"),
          T("Sell-side liquidity below the range is swept, a bullish break of structure leaves a fair value gap, price returns to it; at the top buy-side liquidity is swept and a bearish CHoCH follows.",
-           "Range-এর নিচের sell-side liquidity sweep, bullish BOS একটি FVG রেখে যায়, দাম তাতে ফেরে; চূড়ায় buy-side liquidity sweep, তারপর bearish CHoCH।"),
+           "Range-এর নিচের sell-side liquidity sweep, bullish BOS একটি FVG রেখে যায়, price তাতে ফেরে; চূড়ায় buy-side liquidity sweep, তারপর bearish CHoCH।"),
          T("SMC tells a story of liquidity: where stops rest, who takes them, and where price is 'delivered' next.",
-           "SMC liquidity-র গল্প বলে: stop কোথায় জমে, কে নেয়, আর দাম এরপর কোথায় 'deliver' হয়।"),
+           "SMC liquidity-র গল্প বলে: stop কোথায় জমে, কে নেয়, আর price এরপর কোথায় 'deliver' হয়।"),
          [mk(IX["spring"], "SSL sweep"), mk(IX["sos"], "BOS", below=False),
           zone(IX["sos"] - 1, fvg_hi, IX["lps"] + 2, fvg_lo, "FVG", BLUE),
           zone(IX["test"], ob["h"], IX["sos"] - 2, ob["l"], "OB", GREEN),
@@ -405,12 +405,12 @@ def harmonic_examples():
     path(b, vols, [(3, D - 8, 0), (9, X + 20, 0)], rng)
     i = {"X": 5, "A": 17, "B": 25, "C": 31, "D": d_i}
     print("bat B C D", B, C, D)
-    m = meta("meth-harm-fail-01", T("Bearish Bat fails: price runs through X", "Bearish Bat ব্যর্থ: দাম X পেরিয়ে যায়"), "bearish", "loss",
+    m = meta("meth-harm-fail-01", T("Bearish Bat fails: price runs through X", "Bearish Bat ব্যর্থ: price X পেরিয়ে যায়"), "bearish", "loss",
              ["XAUUSD", "harmonic", "bat", "failure"],
              T(f"XAUUSD H1 (synthetic): textbook Bat ratios, sell at D ({D}), but buying keeps going; price breaks X and the stop at {stop} is hit.",
-               f"XAUUSD H1 (কাল্পনিক): বইয়ের মতো Bat ratio, D-তে ({D}) sell, কিন্তু কেনা থামে না; দাম X ভাঙে, {stop}-এ stop লাগে।"),
+               f"XAUUSD H1 (কাল্পনিক): বইয়ের মতো Bat ratio, D-তে ({D}) sell, কিন্তু কেনা থামে না; price X ভাঙে, {stop}-এ stop লাগে।"),
              T("Perfect ratios are not a reason for price to turn. The trend context was strongly up.",
-               "নিখুঁত ratio দাম ঘোরার কারণ নয়। Trend-এর প্রেক্ষাপট ছিল জোরালো ওপরে।"),
+               "নিখুঁত ratio price ঘোরার কারণ নয়। Trend-এর প্রেক্ষাপট ছিল জোরালো ওপরে।"),
              [tline(i["X"], X, i["A"], A, "XA"), tline(i["A"], A, i["B"], B, "0.5"),
               tline(i["B"], B, i["C"], C, "0.618"), tline(i["C"], C, i["D"], D, "D 0.886 XA"),
               mk(i["D"], "Sell at D", below=False), hline(stop, f"Stop {stop}", RED)],

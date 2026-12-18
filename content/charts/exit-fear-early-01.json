@@ -21,7 +21,7 @@
   ],
   "caption": {
     "en": "Buy 1.0900, stop 1.0870, target 1.0990. At +12 pips the trader panics and closes. Nothing in the plan said to exit. Price later reaches the target.",
-    "bn": "Buy 1.0900, stop 1.0870, target 1.0990। +12 pip-এ ঘাবড়ে বন্ধ। Plan-এ exit-এর কোনো নিয়ম ছিল না। দাম পরে target-এ পৌঁছেছে।"
+    "bn": "Buy 1.0900, stop 1.0870, target 1.0990। +12 pip-এ ঘাবড়ে বন্ধ। Plan-এ exit-এর কোনো নিয়ম ছিল না। Price পরে target-এ পৌঁছেছে।"
   },
   "notes": {
     "en": "Illustrative synthetic data.",

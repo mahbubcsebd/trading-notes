@@ -32,7 +32,7 @@ meta = base_meta(
     "GBPUSD", "H4", "bullish", "win",
     ["three-white-soldiers", "candlestick", "three-candle", "breakout", "pattern"],
     {"en": "Illustrative synthetic GBPUSD H4: after a decline and a flat base, three long bullish candles each open at the previous close and close near their highs, breaking out of the base. Instead of chasing, a buy limit at 50% of the third body fills on the pullback; price reaches 2R.",
-     "bn": "শিক্ষামূলক কাল্পনিক GBPUSD H4: পতন আর সমতল base-এর পর তিনটি লম্বা bullish candle, প্রতিটি আগের close-এ open করে high-এর কাছে close, base থেকে বেরিয়ে যায়। তাড়া না করে তৃতীয় body-র 50%-এ buy limit pullback-এ fill হয়; দাম 2R পর্যন্ত যায়।"},
+     "bn": "শিক্ষামূলক কাল্পনিক GBPUSD H4: পতন আর সমতল base-এর পর তিনটি লম্বা bullish candle, প্রতিটি আগের close-এ open করে high-এর কাছে close, base থেকে বেরিয়ে যায়। তাড়া না করে তৃতীয় body-র 50%-এ buy limit pullback-এ fill হয়; price 2R পর্যন্ত যায়।"},
     {"en": "Candles 4-11 form a flat base after the decline. Candles 12-14 are three white soldiers: each opens at the prior close and closes near its high, with no long upper wicks. The third closes well above the base. A buy limit at 50% of the third body fills on candle 16; the stop sits below the second soldier's open.",
      "bn": "৪-১১ নম্বর candle পতনের পর সমতল base। ১২-১৪ নম্বর three white soldiers: প্রতিটি আগের close-এ open করে high-এর কাছে close করে, লম্বা upper wick নেই। তৃতীয়টা base-এর অনেক উপরে close করে। তৃতীয় body-র 50%-এ buy limit ১৬ নম্বরে fill হয়; stop দ্বিতীয় soldier-এর open-এর নিচে।"},
     [
@@ -79,7 +79,7 @@ meta = base_meta(
     "XAUUSD", "H4", "bullish", "loss",
     ["three-white-soldiers", "advance-block", "candlestick", "three-candle", "fail", "pattern"],
     {"en": "Illustrative synthetic XAUUSD H4: three bullish candles rise into an old high, but each body is smaller than the last and the upper wicks grow: an advance block. Bought at the third close, the trade reverses and the stop below the first candle goes.",
-     "bn": "শিক্ষামূলক কাল্পনিক XAUUSD H4: তিনটি bullish candle পুরোনো high-এর দিকে ওঠে, কিন্তু প্রতিটির body আগেরটার চেয়ে ছোট আর upper wick বড় হতে থাকে: advance block। তৃতীয় close-এ buy, দাম উল্টে প্রথম candle-এর নিচের stop নেয়।"},
+     "bn": "শিক্ষামূলক কাল্পনিক XAUUSD H4: তিনটি bullish candle পুরোনো high-এর দিকে ওঠে, কিন্তু প্রতিটির body আগেরটার চেয়ে ছোট আর upper wick বড় হতে থাকে: advance block। তৃতীয় close-এ buy, price উল্টে প্রথম candle-এর নিচের stop নেয়।"},
     {"en": "Candle 5 leaves an old high. Candles 11-13 are three bullish candles, but the bodies shrink ($14, $9, $4) and the upper wicks grow, the third reaching the old high and closing far below it. Nison calls this an advance block: buyers are tiring. Bought at the third close, the stop sits under the first candle; candles 14-17 fall through it.",
      "bn": "৫ নম্বর candle একটি পুরোনো high রেখে যায়। ১১-১৩ নম্বর তিনটি bullish candle, কিন্তু body ছোট হতে থাকে ($14, $9, $4) আর upper wick বড়; তৃতীয়টা পুরোনো high ছুঁয়ে তার অনেক নিচে close করে। Nison একে advance block বলেছেন: buyers ক্লান্ত। তৃতীয় close-এ buy, stop প্রথম candle-এর নিচে; ১৪-১৭ নম্বর তা ভেঙে নামে।"},
     [

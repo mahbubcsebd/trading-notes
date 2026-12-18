@@ -21,11 +21,11 @@
   ],
   "caption": {
     "en": "Sell-side liquidity below the range is swept, a bullish break of structure leaves a fair value gap, price returns to it; at the top buy-side liquidity is swept and a bearish CHoCH follows.",
-    "bn": "Range-এর নিচের sell-side liquidity sweep, bullish BOS একটি FVG রেখে যায়, দাম তাতে ফেরে; চূড়ায় buy-side liquidity sweep, তারপর bearish CHoCH।"
+    "bn": "Range-এর নিচের sell-side liquidity sweep, bullish BOS একটি FVG রেখে যায়, price তাতে ফেরে; চূড়ায় buy-side liquidity sweep, তারপর bearish CHoCH।"
   },
   "notes": {
     "en": "Illustrative synthetic data (incl. synthetic tick volume), not a real market record.",
-    "bn": "শিক্ষামূলক কাল্পনিক ডেটা (tick volume-ও কাল্পনিক), বাস্তব মার্কেটের রেকর্ড নয়।"
+    "bn": "শিক্ষামূলক কাল্পনিক ডেটা (tick volume-ও কাল্পনিক), বাস্তব market-এর রেকর্ড নয়।"
   },
   "updatedAt": "2026-11-07T12:00:00Z",
   "annotations": [
@@ -86,7 +86,7 @@
   ],
   "explanation": {
     "en": "SMC tells a story of liquidity: where stops rest, who takes them, and where price is 'delivered' next.",
-    "bn": "SMC liquidity-র গল্প বলে: stop কোথায় জমে, কে নেয়, আর দাম এরপর কোথায় 'deliver' হয়।"
+    "bn": "SMC liquidity-র গল্প বলে: stop কোথায় জমে, কে নেয়, আর price এরপর কোথায় 'deliver' হয়।"
   },
   "keyTakeaways": [
     {

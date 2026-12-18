@@ -22,11 +22,11 @@
   "lessonSlugs": [],
   "caption": {
     "en": "Illustrative synthetic XAUUSD H1: inside a strong uptrend, a gravestone doji forms at a minor high and the next candle confirms. The short fills, but price holds above the last higher low and the uptrend runs through the stop.",
-    "bn": "শিক্ষামূলক কাল্পনিক XAUUSD H1: শক্তিশালী uptrend-এর ভেতরে একটি ছোট high-এ gravestone doji, পরের candle confirm-ও করে। Short fill হয়, কিন্তু দাম শেষ higher low-এর উপরে টিকে থাকে আর uptrend stop ভেঙে এগোয়।"
+    "bn": "শিক্ষামূলক কাল্পনিক XAUUSD H1: শক্তিশালী uptrend-এর ভেতরে একটি ছোট high-এ gravestone doji, পরের candle confirm-ও করে। Short fill হয়, কিন্তু price শেষ higher low-এর উপরে টিকে থাকে আর uptrend stop ভেঙে এগোয়।"
   },
   "notes": {
     "en": "Illustrative synthetic data, not a real market record.",
-    "bn": "শিক্ষামূলক কাল্পনিক ডেটা, বাস্তব মার্কেটের রেকর্ড নয়।"
+    "bn": "শিক্ষামূলক কাল্পনিক ডেটা, বাস্তব market-এর রেকর্ড নয়।"
   },
   "updatedAt": "2026-11-06T12:00:00Z",
   "annotations": [

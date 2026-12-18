@@ -19,7 +19,7 @@ sources:
 updated: 2026-11-06
 ---
 
-পুরোনো high-এ নিখুঁত three inside down, short নিলেন, stop রাখলেন mother-এর high-এর ঠিক 1 pip উপরে। রাতে daily rollover-এর সময় spread হঠাৎ কয়েক গুণ চওড়া হলো, আর একটা সরু spike-এ stop কেটে গেল। সকালে দেখলেন দাম আপনার target-এর দিকেই নামছে। ধারণা ঠিক ছিল, buffer ছিল না। এই পাতা [Three Inside Up](/bn/patterns/three-inside-up)-এর mirror; বিস্তারিত নিয়ম সেখানে।
+পুরোনো high-এ নিখুঁত three inside down, short নিলেন, stop রাখলেন mother-এর high-এর ঠিক 1 pip উপরে। রাতে daily rollover-এর সময় spread হঠাৎ কয়েক গুণ চওড়া হলো, আর একটা সরু spike-এ stop কেটে গেল। সকালে দেখলেন price আপনার target-এর দিকেই নামছে। ধারণা ঠিক ছিল, buffer ছিল না। এই পাতা [Three Inside Up](/bn/patterns/three-inside-up)-এর mirror; বিস্তারিত নিয়ম সেখানে।
 
 ## এক নজরে
 
@@ -43,7 +43,7 @@ updated: 2026-11-06
 ## কেন জরুরি
 
 - **নিশ্চিত হওয়া bearish harami।** তৃতীয় candle mother-এর open-এর নিচে close করলে mother-এ যারা কিনেছিল, সবাই লোকসানে।
-- **Short-এর stop ask দামে।** Chart সাধারণত bid দেখায়। Short trade ask দামে বন্ধ হয়, যা bid + spread। Spread চওড়া হলে chart-এ না দেখা দামেও stop কাটতে পারে।
+- **Short-এর stop ask price-এ।** Chart সাধারণত bid দেখায়। Short trade ask price-এ বন্ধ হয়, যা bid + spread। Spread চওড়া হলে chart-এ না দেখা price-এও stop কাটতে পারে।
 - **Rollover-এর ঘণ্টা আলাদা।** দিনের শেষে broker-দের rollover-এর সময় liquidity কমে, spread প্রায়ই অনেক বাড়ে। বিস্তারিত: [Spread, Commission ও Swap](/bn/learn/01-foundations/04-spread-commission-swap)।
 
 পূর্বশর্ত: Three Inside Up পাতা (উপরে link)।
@@ -141,7 +141,7 @@ Three inside up-এর গল্পই উল্টো দিকে। একট
 - Rollover বা বড় news-এর আগে খুব tight stop"
 />
 
-## 24 ঘণ্টার বাজারে gap
+## 24 ঘণ্টার market-এ gap
 
 <Callout type="note">
   Three inside up-এর মতোই: gap লাগে না, দ্বিতীয় candle mother-এর close থেকে
@@ -213,12 +213,12 @@ Stop = mother-এর high + **স্বাভাবিক spread + অতির�
 <Chart
   id="three-inside-down-fail-01"
   height={420}
-  caption="EURUSD H1 (শিক্ষামূলক, কাল্পনিক উদাহরণ) — সঠিক three inside down, কিন্তু stop mother-এর high-এর মাত্র 1 pip উপরে। Rollover-এর spike-এ stop, তারপর দাম নিচে।"
+  caption="EURUSD H1 (শিক্ষামূলক, কাল্পনিক উদাহরণ) — সঠিক three inside down, কিন্তু stop mother-এর high-এর মাত্র 1 pip উপরে। Rollover-এর spike-এ stop, তারপর price নিচে।"
 />
 
 - **কী দেখা যাচ্ছিল:** ৫ নম্বর candle প্রায় 1.0964-এ পুরোনো high রেখে গেছে। ১৪-১৬ নম্বর সেখানে three inside down: mother 1.0943 থেকে 1.0961 (high 1.0963), harami 1.09538-এ close, তৃতীয় 1.0940-এ close।
 - **সিদ্ধান্ত:** তৃতীয় close-এ sell 1.0940। Stop 1.0964, mother high-এর মাত্র 1 pip উপরে, ঝুঁকি 24 pip।
-- **কী হলো:** ১৮ নম্বর daily rollover-এর ঘণ্টা। Spread চওড়া হয়, একটি সরু spike 1.09655 পর্যন্ত গিয়ে stop নেয়। তারপর দাম নামতে থাকে; প্রায় 6 pip buffer-এর stop (1.0969) টিকে থাকত, আর ২৪ নম্বর candle সেই stop-এর 2R target ছুঁত।
+- **কী হলো:** ১৮ নম্বর daily rollover-এর ঘণ্টা। Spread চওড়া হয়, একটি সরু spike 1.09655 পর্যন্ত গিয়ে stop নেয়। তারপর price নামতে থাকে; প্রায় 6 pip buffer-এর stop (1.0969) টিকে থাকত, আর ২৪ নম্বর candle সেই stop-এর 2R target ছুঁত।
 - **কেন ব্যর্থ:** Pattern আর জায়গা ঠিক ছিল; buffer-এ spread আর rollover ধরা হয়নি। Checklist-এর তৃতীয় ঘরেই এটা ধরা পড়ত।
 
 **শিক্ষা:** Stop-এর buffer-এ spread ধরুন, বিশেষ করে rollover-এর সময়। ছোট stop কোনো দক্ষতা নয়।
@@ -227,7 +227,7 @@ Stop = mother-এর high + **স্বাভাবিক spread + অতির�
 
 | ভুল                                            | কেন হয়                  | কী করবেন                                   |
 | :--------------------------------------------- | :----------------------- | :----------------------------------------- |
-| Short-এর stop bid chart দেখে বসানো             | Ask দামের কথা না জানা    | Spread যোগ করে stop বসান                   |
+| Short-এর stop bid chart দেখে বসানো             | Ask price-এর কথা না জানা    | Spread যোগ করে stop বসান                   |
 | Rollover পার হবে এমন trade-এ tight stop        | Rollover spread না জানা  | Buffer বাড়ান বা rollover-এর আগে size কমান |
 | Mother body-র মাঝ ভাঙাকে three inside down ধরা | নিয়ম গুলিয়ে ফেলা       | Mother-এর **open**-এর নিচে close লাগে      |
 | Demand zone-এর ঠিক উপরে short                  | Higher timeframe না দেখা | এক ধাপ বড় timeframe-এর zone আগে আঁকুন     |
@@ -258,7 +258,7 @@ TradingView-এ USDJPY H1 বা EURUSD H1 খুলুন। অন্তত �
 ## কুইজ
 
 1. Three inside down আর bearish harami-র তফাত কী?
-2. Short trade কোন দামে বন্ধ হয়, bid না ask?
+2. Short trade কোন price-এ বন্ধ হয়, bid না ask?
 3. Rollover পার হবে এমন trade-এ stop নিয়ে কী করবেন?
 
 <details>
@@ -266,7 +266,7 @@ TradingView-এ USDJPY H1 বা EURUSD H1 খুলুন। অন্তত �
 
 **১.** Bearish harami দুই candle-এর বিরতি। Three inside down-এ তৃতীয় candle mother-এর open-এর নিচে close করে harami নিশ্চিত করে।
 
-**২.** Ask দামে। Chart সাধারণত bid দেখায়, তাই short-এর stop-এ spread যোগ করতে হয়।
+**২.** Ask price-এ। Chart সাধারণত bid দেখায়, তাই short-এর stop-এ spread যোগ করতে হয়।
 
 **৩.** Buffer বাড়ান (আর size সেই অনুযায়ী কমান), বা rollover-এর আগে size কমান। মাত্র 1-2 pip buffer রাখবেন না।
 

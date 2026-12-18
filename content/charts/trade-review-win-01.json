@@ -2,7 +2,7 @@
   "id": "trade-review-win-01",
   "title": {
     "en": "Trade Review — London Judas Swing on Gold (Win)",
-    "bn": "ট্রেড রিভিউ — গোল্ডে লন্ডন জুডাস সুইং (১:৪ R:R উইন ট্রেড)"
+    "bn": "Trade রিভিউ — গোল্ডে লন্ডন জুডাস swing (১:৪ R:R উইন trade)"
   },
   "symbol": "XAUUSD",
   "timeframe": "M15",
@@ -23,11 +23,11 @@
   ],
   "caption": {
     "en": "London open sweeps Asian session low (SSL) and explodes 120 pips upward into target.",
-    "bn": "লন্ডন সেশন ওপেনে এশিয়ান লো সুইপ করে লিকুইডিটি তুলে ১২০ পিপসের বিশাল প্রফিট টার্গেট স্পর্শ করে।"
+    "bn": "লন্ডন session open-এ এশিয়ান লো sweep করে liquidity তুলে ১২০ pips-এর বিশাল profit target স্পর্শ করে।"
   },
   "notes": {
     "en": "Trade executed after Asian Low was swept with strong displacement. Risked 15 pips for a 60 pip TP at Asian High (1:4 RR achieved).",
-    "bn": "এশিয়ান লো সুইপের পর স্ট্রং ডিসপ্লেসমেন্ট দেখে এন্ট্রি। ১৫ পিপস রিস্কে ৬০ পিপস প্রফিট বুকিং (১:৪ R:R অর্জিত)।"
+    "bn": "এশিয়ান লো sweep-এর পর স্ট্রং ডিসপ্লেসমেন্ট দেখে entry। ১৫ pips risk-এ ৬০ pips profit বুকিং (১:৪ R:R অর্জিত)।"
   },
   "updatedAt": "2026-10-09T14:30:00Z",
   "candles": [
@@ -161,16 +161,16 @@
   ],
   "explanation": {
     "en": "A flawless execution of the London Open protocol on Gold (XAUUSD). The Asian session established equal lows around 2308. At 07:15 GMT, a sharp spike swept the Asian lows by 8 pips, followed by an immediate massive displacement candle closing back inside the range. The trade was triggered on the 1-minute FVG pullback with target at the Asian High.",
-    "bn": "গোল্ডে লন্ডন ওপেন স্ট্র্যাটেজির একটি নিখুঁত উইনিং এক্সিকিউশন। এশিয়ান সেশনে ২৩০৮ লেভেলে ইকুয়াল লো তৈরি হয়েছিল। লন্ডন ওপেনের পরপরই ৮ পিপসের একটি স্পাইক দিয়ে লো সুইপ করা হয় এবং সাথে সাথে বড় ক্যান্ডেল রেঞ্জের ভেতরে ক্লোজ দেয়। ১ মিনিটের FVG রিটেস্টে এন্ট্রি নিয়ে পুরো এশিয়ান হাই পর্যন্ত ১:৪ রিস্ক রিওয়ার্ডে ফুল প্রফিট বুক করা হয়।"
+    "bn": "গোল্ডে লন্ডন open স্ট্র্যাটেজির একটি নিখুঁত উইনিং এক্সিকিউশন। এশিয়ান session-এ ২৩০৮ level-এ ইকুয়াল লো তৈরি হয়েছিল। লন্ডন open-এর পরপরই ৮ pips-এর একটি স্পাইক দিয়ে লো sweep করা হয় এবং সাথে সাথে বড় candle range-এর ভেতরে close দেয়। ১ মিনিটের FVG retest-এ entry নিয়ে পুরো এশিয়ান হাই পর্যন্ত ১:৪ risk রিওয়ার্ডে ফুল profit বুক করা হয়।"
   },
   "keyTakeaways": [
     {
       "en": "Wait for the sweep: Liquidity sweeps provide the fuel for explosive high-R:R moves.",
-      "bn": "সুইপের অপেক্ষা করুন: লিকুইডিটি সুইপই বড় হাই-রিওয়ার্ড মুভের প্রধান জ্বালানি।"
+      "bn": "Sweep-এর অপেক্ষা করুন: liquidity sweep-ই বড় হাই-রিওয়ার্ড মুভের প্রধান জ্বালানি।"
     },
     {
       "en": "Take partial profits at TP1 (previous range midpoint) and move stop loss to breakeven.",
-      "bn": "TP1 (রেঞ্জের ৫০%) এ পৌঁছালে পারশিয়াল প্রফিট তুলে স্টপ লস ব্রেক-ইভেনে নিয়ে আসুন।"
+      "bn": "TP1 (range-এর ৫০%) এ পৌঁছালে পারশিয়াল profit তুলে stop loss breakeven-এ নিয়ে আসুন।"
     }
   ],
   "entry": 2311,

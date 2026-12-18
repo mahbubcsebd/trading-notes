@@ -2,7 +2,7 @@
   "id": "london-open-01",
   "title": {
     "en": "London Open Judas Swing — Asian Range Liquidity Run",
-    "bn": "লন্ডন ওপেন জুডাস সুইং — এশিয়ান রেঞ্জ লিকুইডিটি ট্র্যাপ ও এক্সপ্যানশন"
+    "bn": "লন্ডন open জুডাস swing — এশিয়ান range liquidity trap ও এক্সপ্যানশন"
   },
   "symbol": "XAUUSD",
   "timeframe": "M15",
@@ -23,11 +23,11 @@
   ],
   "caption": {
     "en": "London open sweeps Asian session lows to trap breakout sellers, then rockets 150 pips bullish.",
-    "bn": "লন্ডন সেশন খোলার সাথে সাথে এশিয়ান লো সুইপ করে ফেক ব্রেকডাউন তৈরি করে এবং পরবর্তীতে ১৫০ পিপস ওপরে ওঠে।"
+    "bn": "লন্ডন session খোলার সাথে সাথে এশিয়ান লো sweep করে ফেক breakdown তৈরি করে এবং পরবর্তীতে ১৫০ pips ওপরে ওঠে।"
   },
   "notes": {
     "en": "Classic Judas Swing: The initial fake move at 07:00–08:00 GMT engineered to induce wrong-side retail traders before the true trend begins.",
-    "bn": "ক্লাসিক জুডাস সুইং: লন্ডন সেশনের প্রথম ১ ঘণ্টায় ভুয়া ব্রেকডাউন তৈরি করে রিটেইলারদের ট্র্যাপ করা হয়, তারপর আসল মুভ শুরু হয়।"
+    "bn": "ক্লাসিক জুডাস swing: লন্ডন session-এর প্রথম ১ ঘণ্টায় ভুয়া breakdown তৈরি করে রিটেইলারদের trap করা হয়, তারপর আসল মুভ শুরু হয়।"
   },
   "updatedAt": "2026-10-10T08:00:00Z",
   "candles": [
@@ -127,16 +127,16 @@
   ],
   "explanation": {
     "en": "During the Asian session, volatility is low, establishing clear highs and lows with accumulated liquidity above and below. At the London open (07:00–08:00 GMT / 1pm–2pm BST), algorithms engineer a deceptive fake move (Judas Swing) in the opposite direction of the daily bias. Once retail breakout traders jump in and stop losses are triggered, the real institutional expansion begins.",
-    "bn": "এশিয়ান সেশনে মার্কেট তুলনামূলক শান্ত থাকে এবং একটি নির্দিষ্ট রেঞ্জে বন্দি থাকে। লন্ডন ওপেনে স্মার্ট মানি ইচ্ছা করে দিনের আসল ট্রেন্ডের উল্টো দিকে একটি দ্রুত ফেক মুভ (জুডাস সুইং) তৈরি করে। রিটেইল ট্রেডাররা ব্রেকডাউন ভেবে সেল দিলে তাদের লিকুইডিটি কাজে লাগিয়ে প্রাতিষ্ঠানিক বায়াররা দিনের মূল আপট্রেন্ড চালু করে।"
+    "bn": "এশিয়ান session-এ market তুলনামূলক শান্ত থাকে এবং একটি নির্দিষ্ট range-এ বন্দি থাকে। লন্ডন open-এ স্মার্ট মানি ইচ্ছা করে দিনের আসল trend-এর উল্টো দিকে একটি দ্রুত ফেক মুভ (জুডাস swing) তৈরি করে। রিটেইল trader-রা breakdown ভেবে সেল দিলে তাদের liquidity কাজে লাগিয়ে প্রাতিষ্ঠানিক বায়াররা দিনের মূল uptrend চালু করে।"
   },
   "keyTakeaways": [
     {
       "en": "Never chase the initial 15-minute spike at London Open; wait for the liquidity sweep and displacement.",
-      "bn": "লন্ডন সেশনের প্রথম ১৫ মিনিটের ভোলাটাইল মুভে অন্ধের মতো ঢুকবেন না; সুইপ ও ডিসপ্লেসমেন্টের অপেক্ষা করুন।"
+      "bn": "লন্ডন session-এর প্রথম ১৫ মিনিটের ভোলাটাইল মুভে অন্ধের মতো ঢুকবেন না; sweep ও ডিসপ্লেসমেন্টের অপেক্ষা করুন।"
     },
     {
       "en": "Target the Asian High once the Asian Low has been swept with an impulsive bullish engulfing bar.",
-      "bn": "এশিয়ান লো সুইপ হয়ে বুলিশ রিভার্সাল দিলে নিশ্চিন্তে এশিয়ান হাইকে টেক প্রফিট টার্গেট করুন।"
+      "bn": "এশিয়ান লো sweep হয়ে bullish reversal দিলে নিশ্চিন্তে এশিয়ান হাইকে take profit target করুন।"
     }
   ],
   "entry": 2318,

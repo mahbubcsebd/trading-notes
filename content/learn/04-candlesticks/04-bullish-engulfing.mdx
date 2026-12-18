@@ -19,7 +19,7 @@ updated: 2026-11-05
 
 # Bullish Engulfing: শক্তিশালী না দুর্বল, কীভাবে বুঝবেন
 
-দুটি bullish engulfing পাশাপাশি রাখুন। দুটোই নিয়মের বইয়ে "engulfing"। অথচ একটির পর দাম ওঠে, অন্যটির পর stop লাগে। নাম এক, মান আলাদা। এই পাঠে শিখবেন কীভাবে মান মাপতে হয় এবং কোথায় entry নিলে ঝুঁকি কমে।
+দুটি bullish engulfing পাশাপাশি রাখুন। দুটোই নিয়মের বইয়ে "engulfing"। অথচ একটির পর price ওঠে, অন্যটির পর stop লাগে। নাম এক, মান আলাদা। এই পাঠে শিখবেন কীভাবে মান মাপতে হয় এবং কোথায় entry নিলে ঝুঁকি কমে।
 
 ## এই লেখা পড়ে আপনি যা পারবেন
 
@@ -65,7 +65,7 @@ updated: 2026-11-05
 <Chart
   id="engulfing-retest-entry-01"
   height={420}
-  caption="EURUSD H4 (শিক্ষামূলক, কাল্পনিক উদাহরণ) — Support-এ শক্তিশালী bullish engulfing। দাম body-র মাঝামাঝি ফিরে আসে, সেখানে entry"
+  caption="EURUSD H4 (শিক্ষামূলক, কাল্পনিক উদাহরণ) — Support-এ শক্তিশালী bullish engulfing। Price body-র মাঝামাঝি ফিরে আসে, সেখানে entry"
 />
 
 তিন প্রশ্নে এই engulfing:
@@ -76,13 +76,13 @@ updated: 2026-11-05
 
 ## তিনটি entry: কোনটি কোথায়
 
-একই pattern, তিন জায়গায় entry নেওয়া যায়। প্রতিটির দাম আছে।
+একই pattern, তিন জায়গায় entry নেওয়া যায়। প্রতিটির price আছে।
 
 | Entry                  | কোথায়                                    | সুবিধা             | অসুবিধা                       |
 | :--------------------- | :---------------------------------------- | :----------------- | :---------------------------- |
 | **Close entry**        | Engulfing candle বন্ধ হতেই                | সুযোগ মিস হয় না   | Confirmation নেই, আগেই ঢুকছেন |
 | **Confirmation entry** | পরের candle engulfing-এর high ছাড়ালে     | প্রমাণ বেশি        | Stop অনেক দূরে, R:R ছোট       |
-| **50% retest entry**   | দাম engulfing body-র মাঝামাঝি ফিরলে limit | Stop ছোট, R:R ভালো | দাম না ফিরলে trade মিস        |
+| **50% retest entry**   | Price engulfing body-র মাঝামাঝি ফিরলে limit | Stop ছোট, R:R ভালো | Price না ফিরলে trade মিস        |
 
 50% retest-এ body-র মাঝামাঝি বের করা সহজ: engulfing candle-এর open ও close যোগ করে দুই দিয়ে ভাগ।
 
@@ -125,7 +125,7 @@ Stop-এর দূরত্ব দেখে [position size](/bn/learn/08-risk-ma
 
 আবার উপরের chart।
 
-- **কী দেখা যাচ্ছিল:** টানা downtrend, দাম 1.0700 support ছুঁয়ে একবার উঠে আবার নেমেছে। ৭ নম্বর bearish, low 1.0690 (support সামান্য ভেঙেছে)। ৮ নম্বর engulfing।
+- **কী দেখা যাচ্ছিল:** টানা downtrend, price 1.0700 support ছুঁয়ে একবার উঠে আবার নেমেছে। ৭ নম্বর bearish, low 1.0690 (support সামান্য ভেঙেছে)। ৮ নম্বর engulfing।
 - **মান যাচাই:** তিন প্রশ্নই পাস।
 - **সিদ্ধান্ত:** Confirmation entry নিলে buy 1.0764, stop 1.0682: ঝুঁকি 82 pip। Target 1.0810 হলে লাভ মাত্র 46 pip। R:R প্রায় 0.56, ঝুঁকির চেয়ে কম। তাই body-র 50% (1.0725) -এ limit বসানো হলো।
 - **ফল:** ৯ নম্বর candle ঠিক 1.0725 ছুঁয়ে উঠল। Entry 1.0725, stop 1.0682 (ঝুঁকি 43 pip), target 1.0810 (লাভ 85 pip), R:R প্রায় 2। ১১ নম্বর candle target ছুঁল।
@@ -146,7 +146,7 @@ Stop-এর দূরত্ব দেখে [position size](/bn/learn/08-risk-ma
 <Chart
   id="engulfing-weak-quality-01"
   height={420}
-  caption="EURUSD H4 (শিক্ষামূলক, কাল্পনিক উদাহরণ) — ছোট candle ঢেকেছে, কিন্তু লম্বা upper wick। Close range-এর নিচের অংশে, তারপর দাম নামে"
+  caption="EURUSD H4 (শিক্ষামূলক, কাল্পনিক উদাহরণ) — ছোট candle ঢেকেছে, কিন্তু লম্বা upper wick। Close range-এর নিচের অংশে, তারপর price নামে"
 />
 
 - **কী দেখা যাচ্ছিল:** ৬ নম্বর candle-এর body মাত্র 6 pip। ৭ নম্বর তা ঢেকেছে: body 12 pip। নিয়ম মিলছে, body-র অনুপাতও দ্বিগুণ।
@@ -184,7 +184,7 @@ Stop-এর দূরত্ব দেখে [position size](/bn/learn/08-risk-ma
 
 <Callout type="warning">
   কোনো pattern-এর "সাফল্যের হার" নিয়ে নির্দিষ্ট শতাংশ শুনলে যাচাই ছাড়া মানবেন
-  না। হার নির্ভর করে বাজার, timeframe ও আপনি কীভাবে গুনছেন তার ওপর।
+  না। হার নির্ভর করে market, timeframe ও আপনি কীভাবে গুনছেন তার ওপর।
 </Callout>
 
 ## কখন এটা কাজ করে না
@@ -208,7 +208,7 @@ Stop-এর দূরত্ব দেখে [position size](/bn/learn/08-risk-ma
 
 ## অনুশীলন
 
-TradingView-এ EUR/USD-এর H4 chart খুলুন। শেষ ৩ মাসে ৫টি bullish engulfing খুঁজুন। প্রতিটির জন্য তিন প্রশ্নের উত্তর লিখুন: আগের candle, close কোথায়, body-র অনুপাত। এরপর দেখুন, যে দুটি তিনটিই পাস করেছিল, সেগুলোর পরে দাম কী করেছে। তারপর যে দুটি ব্যর্থ হয়েছিল, সেগুলো মেলান।
+TradingView-এ EUR/USD-এর H4 chart খুলুন। শেষ ৩ মাসে ৫টি bullish engulfing খুঁজুন। প্রতিটির জন্য তিন প্রশ্নের উত্তর লিখুন: আগের candle, close কোথায়, body-র অনুপাত। এরপর দেখুন, যে দুটি তিনটিই পাস করেছিল, সেগুলোর পরে price কী করেছে। তারপর যে দুটি ব্যর্থ হয়েছিল, সেগুলো মেলান।
 
 ## কুইজ
 
@@ -222,11 +222,11 @@ TradingView-এ EUR/USD-এর H4 chart খুলুন। শেষ ৩ মা�
 
 **১.** নিয়ম শুধু body ঢাকা দেখে, শক্তি মাপে না। আগের candle ছোট হলে বা close দুর্বল হলে সংকেত দুর্বল।
 
-**২.** Buyers উঠেছিল, কিন্তু sellers সেখান থেকে দামকে ফিরিয়ে এনেছে। Close range-এর নিচের অংশে পড়ে।
+**২.** Buyers উঠেছিল, কিন্তু sellers সেখান থেকে price-কে ফিরিয়ে এনেছে। Close range-এর নিচের অংশে পড়ে।
 
-**৩.** সুবিধা: stop ছোট, R:R ভালো। অসুবিধা: দাম না ফিরলে trade মিস হয়।
+**৩.** সুবিধা: stop ছোট, R:R ভালো। অসুবিধা: price না ফিরলে trade মিস হয়।
 
-**৪.** Pattern-এর সবচেয়ে নিচের low-এর সামান্য নিচে। Wick সহ, কারণ wick-ই দেখায় দাম আসলে কতদূর নেমেছিল।
+**৪.** Pattern-এর সবচেয়ে নিচের low-এর সামান্য নিচে। Wick সহ, কারণ wick-ই দেখায় price আসলে কতদূর নেমেছিল।
 
 </details>
 

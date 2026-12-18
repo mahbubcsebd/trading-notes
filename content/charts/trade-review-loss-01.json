@@ -2,7 +2,7 @@
   "id": "trade-review-loss-01",
   "title": {
     "en": "Trade Review — FOMO Premature Entry on EURUSD (Loss)",
-    "bn": "ট্রেড রিভিউ — EURUSD-তে FOMO প্রিম্যাচিওর এন্ট্রি (লস ট্রেড পোস্টমর্টেম)"
+    "bn": "Trade রিভিউ — EURUSD-তে FOMO প্রিম্যাচিওর entry (লস trade পোস্টমর্টেম)"
   },
   "symbol": "EURUSD",
   "timeframe": "H1",
@@ -25,11 +25,11 @@
   "rr": "2.0",
   "caption": {
     "en": "FOMO entry before official candle close. Price swept the stop before eventually moving to target.",
-    "bn": "ক্যান্ডেল ক্লোজের আগে তাড়াহুড়ো করে FOMO এন্ট্রি। প্রাইস স্টপ লস সুইপ করে পরে কাঙ্ক্ষিত টার্গেটে যায়।"
+    "bn": "Candle close-এর আগে তাড়াহুড়ো করে FOMO entry। Price stop loss sweep করে পরে কাঙ্ক্ষিত target-এ যায়।"
   },
   "notes": {
     "en": "Entered prematurely without waiting for candle close confirmation. Price dipped into liquidity pool to tag the stop before reversing to original target. Core lesson: always wait for candle close!",
-    "bn": "ক্যান্ডেল ক্লোজের অপেক্ষা না করে আগেভাগে ঢোকার মারাত্মক পরিণতি। প্রাইস স্টপ লস হান্ট করে তবেই টার্গেটে গেছে। শিক্ষা: সব সময় ক্যান্ডেল ক্লোজের অপেক্ষা করুন!"
+    "bn": "Candle close-এর অপেক্ষা না করে আগেভাগে ঢোকার মারাত্মক পরিণতি। Price stop loss হান্ট করে তবেই target-এ গেছে। শিক্ষা: সব সময় candle close-এর অপেক্ষা করুন!"
   },
   "updatedAt": "2026-10-10T16:00:00Z",
   "candles": [
@@ -129,16 +129,16 @@
   ],
   "explanation": {
     "en": "Post-mortem analysis of an execution mistake. The trader identified the correct market direction (bullish), but acted on fear of missing out (FOMO) and bought mid-candle before the 1-hour bar closed. Market makers used the last 10 minutes of the hour to sweep the low, hitting the traders stop loss before immediately rocketing 60 pips toward the planned profit target.",
-    "bn": "একটি বাস্তব ভুলের ট্রেড পোস্টমর্টেম বিশ্লেষণ। ট্রেডারের মার্কেট ডিরেকশন সঠিক ছিল (বুলিশ), কিন্তু ক্যান্ডেল ক্লোজ হওয়ার আগেই FOMO-এর বশবর্তী হয়ে তাড়াহুড়ো করে বাই নেন। স্মার্ট মানি ঘণ্টার শেষ ১০ মিনিটে নিচের লিকুইডিটি পুলে ডাইভ দিয়ে ট্রেডারের স্টপ লস খেয়ে ফেলে, এবং তারপর চোখের পলকে ৬০ পিপস টার্গেটে পৌঁছে যায়।"
+    "bn": "একটি বাস্তব ভুলের trade পোস্টমর্টেম বিশ্লেষণ। Trader-এর market ডিরেকশন সঠিক ছিল (bullish), কিন্তু candle close হওয়ার আগেই FOMO-এর বশবর্তী হয়ে তাড়াহুড়ো করে বাই নেন। স্মার্ট মানি ঘণ্টার শেষ ১০ মিনিটে নিচের liquidity পুলে ডাইভ দিয়ে trader-এর stop loss খেয়ে ফেলে, এবং তারপর চোখের পলকে ৬০ pips target-এ পৌঁছে যায়।"
   },
   "keyTakeaways": [
     {
       "en": "Direction alone is not enough; timing and waiting for the official candle close protects your capital.",
-      "bn": "শুধু দিক ঠিক থাকলেই হয় না; নিখুঁত টাইমিং এবং ক্যান্ডেল ক্লোজের অপেক্ষা করাই আসল পুঁজি রক্ষা করে।"
+      "bn": "শুধু দিক ঠিক থাকলেই হয় না; নিখুঁত টাইমিং এবং candle close-এর অপেক্ষা করাই আসল পুঁজি রক্ষা করে।"
     },
     {
       "en": "Always place your stop loss behind the structural liquidity pool, not right on it.",
-      "bn": "স্টপ লস কখনোই স্পষ্ট সুইং পয়েন্টের ঠিক ওপরে রাখবেন না; বাফার দিয়ে কাঠামোর বাইরে রাখুন।"
+      "bn": "Stop loss কখনোই স্পষ্ট swing পয়েন্টের ঠিক ওপরে রাখবেন না; বাফার দিয়ে কাঠামোর বাইরে রাখুন।"
     }
   ]
 }

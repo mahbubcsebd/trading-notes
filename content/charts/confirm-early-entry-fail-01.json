@@ -21,7 +21,7 @@
   ],
   "caption": {
     "en": "The trader buys as soon as price touches the demand zone. Price keeps falling through it and the stop hits.",
-    "bn": "Demand zone ছোঁয়ামাত্র buy। দাম zone ভেদ করে পড়তে থাকে ও stop লাগে।"
+    "bn": "Demand zone ছোঁয়ামাত্র buy। Price zone ভেদ করে পড়তে থাকে ও stop লাগে।"
   },
   "notes": {
     "en": "Illustrative synthetic data.",
@@ -29,7 +29,7 @@
   },
   "explanation": {
     "en": "A zone is only an area of interest. Price later rebounded, but the trade was already closed.",
-    "bn": "Zone শুধু আগ্রহের এলাকা। দাম পরে ফিরেছে, কিন্তু trade ততক্ষণে বন্ধ।"
+    "bn": "Zone শুধু আগ্রহের এলাকা। Price পরে ফিরেছে, কিন্তু trade ততক্ষণে বন্ধ।"
   },
   "keyTakeaways": [
     {
