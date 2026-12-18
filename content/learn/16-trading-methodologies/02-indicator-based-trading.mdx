@@ -234,14 +234,14 @@ Indicator trade-এর শক্তি, নিয়ম **আগে থেকে
 - **একই তথ্য বহুবার গোনা।** RSI, MACD, Stochastic: তিনটিই একই price-এর গতি মাপে। তিনটি একমত হলে মনে হয় তিনগুণ নিশ্চিত, আসলে একই সাক্ষী তিনবার ডাকা। দেখুন [Indicator overload](/bn/learn/07-technical-indicators/07-indicator-overload)।
 - **Volume indicator:** Spot Forex ও Gold-এ volume আসলে tick volume (প্রকৃত লেনদেন নয়)। এর ওপর তৈরি indicator-ও আনুমানিক।
 
-**প্রমাণের অবস্থা:** Technical trading rule নিয়ে গবেষণা মিশ্র। Park ও Irwin (2007)-এর পর্যালোচনা বলে, আধুনিক গবেষণার অনেকটাই technical rule-এ লাভ দেখিয়েছে, কিন্তু data snooping, লেনদেন খরচ আর পরে-বাছাই করা setting-এর সমস্যার কারণে সেই ফল নিয়ে সংশয় থেকে যায়। Setting বাছাই করার প্রক্রিয়াই overfitting তৈরি করে, এটি এই ক্ষেত্রের পরিচিত সমস্যা। **কোনো indicator নিশ্চিত লাভ দেয় না।**
+**প্রমাণের অবস্থা:** Technical trading rule নিয়ে গবেষণা মিশ্র। Park ও Irwin (2007)-এর পর্যালোচনা বলে, আধুনিক গবেষণার অনেকটাই technical rule-এ profit দেখিয়েছে, কিন্তু data snooping, লেনদেন খরচ আর পরে-বাছাই করা setting-এর সমস্যার কারণে সেই ফল নিয়ে সংশয় থেকে যায়। Setting বাছাই করার প্রক্রিয়াই overfitting তৈরি করে, এটি এই ক্ষেত্রের পরিচিত সমস্যা। **কোনো indicator নিশ্চিত profit দেয় না।**
 
 ব্যর্থ উদাহরণ দেখুন। একই ধরনের নিয়ম, কিন্তু sideways market-এ:
 
 <Chart
   id="ma-chop-whipsaw-01"
   height={420}
-  caption="EURUSD H4 (শিক্ষামূলক কাল্পনিক ডেটা) — price sideways ঘোরে; EMA 9 বারবার EMA 21 কাটে। প্রতিটি cross একটি signal, কিন্তু লাভ আসার আগেই উল্টে যায়।"
+  caption="EURUSD H4 (শিক্ষামূলক কাল্পনিক ডেটা) — price sideways ঘোরে; EMA 9 বারবার EMA 21 কাটে। প্রতিটি cross একটি signal, কিন্তু profit আসার আগেই উল্টে যায়।"
 />
 
 এই chart শেখায়: indicator নিজে জানে না market trending না ranging। সেই সিদ্ধান্ত আপনাকে নিতে হবে, আর সেজন্যই শুধু indicator যথেষ্ট নয়।
@@ -320,7 +320,7 @@ XAUUSD H4-এর গত ছয় মাস ভাগ করুন: trending ন
 - তিন ধরন: trend (MA), momentum (RSI, MACD), volatility (ATR, Bollinger)।
 - সব indicator কিছুটা lagging; দ্রুত করলে noise বাড়ে, ধীর করলে দেরি।
 - Range-এ whipsaw, setting ঘোরালে overfitting: এই দুই trap চিনে রাখুন।
-- নিয়ম যান্ত্রিক বলে backtest সহজ; subjectivity low, তবু শূন্য নয়। নিশ্চিত লাভ নেই।
+- নিয়ম যান্ত্রিক বলে backtest সহজ; subjectivity low, তবু শূন্য নয়। নিশ্চিত profit নেই।
 
 </KeyTakeaways>
 
@@ -375,7 +375,7 @@ XAUUSD H4-এর গত ছয় মাস ভাগ করুন: trending ন
 
 <Disclaimer>
   এই লেখাটি শুধুমাত্র শিক্ষামূলক উদ্দেশ্যে। এটি কোনো financial advice নয়। কোনো
-  trading পদ্ধতিই নিশ্চিত লাভ দেয় না। Forex ও Gold trading-এ উল্লেখযোগ্য আর্থিক
+  trading পদ্ধতিই নিশ্চিত profit দেয় না। Forex ও Gold trading-এ উল্লেখযোগ্য আর্থিক
   ঝুঁকি রয়েছে এবং আপনি আপনার বিনিয়োগের পুরোটাই হারাতে পারেন। Real money দিয়ে
   trade করার আগে demo account-এ যথেষ্ট অনুশীলন করুন।
 </Disclaimer>

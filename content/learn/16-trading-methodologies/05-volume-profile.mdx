@@ -184,14 +184,14 @@ Shared chart-এর failed break-এ:
 | Stop loss | ব্যর্থ break-এর extreme-এর নিচে            | 2285                      |
 | Target    | Value Area-র উল্টো প্রান্ত (VAH), মাঝে POC | VAH 2330, POC 2313 আংশিক  |
 
-হিসাব: risk 2305 − 2285 = 20, VAH পর্যন্ত লাভ 2330 − 2305 = 25। অনুপাত প্রায় **1:1.25**। সৎ কথা: এই setup-এর অনুপাত বড় নয়; POC পর্যন্ত গেলে লাভ আরও কম (8)। তাই অনেকে এটি বড় ছবির (যেমন Wyckoff-এর spring) signal-এর সাথে মেলান।
+হিসাব: risk 2305 − 2285 = 20, VAH পর্যন্ত profit 2330 − 2305 = 25। অনুপাত প্রায় **1:1.25**। সৎ কথা: এই setup-এর অনুপাত বড় নয়; POC পর্যন্ত গেলে profit আরও কম (8)। তাই অনেকে এটি বড় ছবির (যেমন Wyckoff-এর spring) signal-এর সাথে মেলান।
 
 EURUSD H1 উদাহরণ (কাল্পনিক), পরিষ্কার failed break:
 
 <Chart
   id="vp-failed-break-win-01"
   height={440}
-  caption="EURUSD H1 (শিক্ষামূলক কাল্পনিক ডেটা) — প্রথম session-এর profile: POC 1.0930, VAH 1.0945, VAL 1.0920। Price VAH-এর ওপরে উঠে ভেতরে ফিরে এলে 1.0944-এ sell, stop 1.0960, target VAL 1.0920 (risk 16 pip, লাভ 24 pip)।"
+  caption="EURUSD H1 (শিক্ষামূলক কাল্পনিক ডেটা) — প্রথম session-এর profile: POC 1.0930, VAH 1.0945, VAL 1.0920। Price VAH-এর ওপরে উঠে ভেতরে ফিরে এলে 1.0944-এ sell, stop 1.0960, target VAL 1.0920 (risk 16 pip, profit 24 pip)।"
 />
 
 <Callout type="warning">
@@ -215,7 +215,7 @@ EURUSD H1 উদাহরণ (কাল্পনিক), পরিষ্কা�
 - **পরিবর্তনশীল।** Session শেষ না হওয়া পর্যন্ত profile বদলায়। চলতি session-এর POC মাঝে সরে যেতে পারে।
 - **Acceptance বনাম failed break আগে জানা যায় না।** শুধু পরে বোঝা যায়। Entry তাই ঝুঁকিপূর্ণ।
 
-**প্রমাণের অবস্থা:** Market Profile নিয়ে practitioner-দের বই অনেক, কিন্তু স্বাধীন, বড় মাপের গবেষণা কম। Technical analysis নিয়ে সাধারণ গবেষণার ফল মিশ্র (Park ও Irwin, 2007)। **কোনো পদ্ধতিই নিশ্চিত লাভ দেয় না।** নিজের backtest-এ যাচাই করুন।
+**প্রমাণের অবস্থা:** Market Profile নিয়ে practitioner-দের বই অনেক, কিন্তু স্বাধীন, বড় মাপের গবেষণা কম। Technical analysis নিয়ে সাধারণ গবেষণার ফল মিশ্র (Park ও Irwin, 2007)। **কোনো পদ্ধতিই নিশ্চিত profit দেয় না।** নিজের backtest-এ যাচাই করুন।
 
 ব্যর্থ উদাহরণ দেখুন। একই level, কিন্তু এবার price VAH-এর ওপরে টিকে গেল (acceptance), আর fade sell stop খেল:
 
@@ -300,7 +300,7 @@ Failed break-এর নিয়ম লিখুন (entry, stop, target)। অ
 - POC সর্বোচ্চ লেনদেনের price; Value Area প্রায় ৭০% লেনদেন (VAH-VAL)।
 - HVN-এ price থামে, LVN-এ দ্রুত পেরোয়।
 - Value Area-র বাইরে টিকলে acceptance, ফিরলে failed break; আগে জানা যায় না।
-- Spot Forex/Gold-এ volume tick-ভিত্তিক; level দিক বলে না। নিশ্চিত লাভ নেই।
+- Spot Forex/Gold-এ volume tick-ভিত্তিক; level দিক বলে না। নিশ্চিত profit নেই।
 
 </KeyTakeaways>
 
@@ -349,7 +349,7 @@ Failed break-এর নিয়ম লিখুন (entry, stop, target)। অ
 
 <Disclaimer>
   এই লেখাটি শুধুমাত্র শিক্ষামূলক উদ্দেশ্যে। এটি কোনো financial advice নয়। কোনো
-  trading পদ্ধতিই নিশ্চিত লাভ দেয় না। Forex ও Gold trading-এ উল্লেখযোগ্য আর্থিক
+  trading পদ্ধতিই নিশ্চিত profit দেয় না। Forex ও Gold trading-এ উল্লেখযোগ্য আর্থিক
   ঝুঁকি রয়েছে এবং আপনি আপনার বিনিয়োগের পুরোটাই হারাতে পারেন। Real money দিয়ে
   trade করার আগে demo account-এ যথেষ্ট অনুশীলন করুন।
 </Disclaimer>

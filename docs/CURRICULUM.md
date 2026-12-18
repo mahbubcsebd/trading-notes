@@ -138,7 +138,7 @@ Chapter title: Trade Management Execution
 |---|---|---|---|---|
 | 00 | Trade Management ও Execution: Entry-র পরের কাজ (চ্যাপ্টার পরিচিতি) | intermediate | done | `/bn/learn/10-trade-management-execution/00-overview` |
 | 01 | Stop Loss Placement: কোথায় বসালে idea ভুল প্রমাণ হয় | beginner | done | `/bn/learn/10-trade-management-execution/01-stop-loss-placement` |
-| 02 | Take Profit ও Partial Close: লাভ কোথায় ও কতটা নেবেন | intermediate | done | `/bn/learn/10-trade-management-execution/02-take-profit-partial-close` |
+| 02 | Take Profit ও Partial Close: profit কোথায় ও কতটা নেবেন | intermediate | done | `/bn/learn/10-trade-management-execution/02-take-profit-partial-close` |
 | 03 | Trailing Stop: চলমান profit রক্ষার নিয়ম | intermediate | done | `/bn/learn/10-trade-management-execution/03-trailing-stop` |
 | 04 | Slippage, Requote ও Spread Widening: Order আসলে কোন price-এ পূরণ হয় | intermediate | done | `/bn/learn/10-trade-management-execution/04-slippage-requote-spread-widening` |
 | 05 | কখন Exit করবেন: লিখিত কারণ ছাড়া trade বন্ধ নয় | intermediate | done | `/bn/learn/10-trade-management-execution/05-trade-kokhon-exit-korbo` |
